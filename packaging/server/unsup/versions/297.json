@@ -1,0 +1,551 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "88942c648c6d732d21ebefb329e8b74ea12ff3485f461ad36b7b0ce983bd4737",
+            "from_size": 209,
+            "to_hash": "4ef269668a0dfec8d0ae1825eee66d625f31237310b3c5c0c97ed05b3964b5c4",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "18996cc9a508e754bf5f5f20961548e39b9366542af4bf1fa190a7d9f27e0ba5",
+            "from_size": 6289,
+            "to_hash": "b3d80229fac5ee703ad7cb9a2716b96af45b0f10faba43382134d6c64489174f",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/BerryMedley-AAAAAAAAAAAAAAAAAAAB1g==.json",
+            "from_hash": "63b91def4e2afe0021c512aa31f431a64408626e18ed31f721110dc01fb41f8e",
+            "from_size": 109,
+            "to_hash": "ddcb844a7e7e525a87021488433ad8083d8329e6acd75bb66edf0ed92643a78e",
+            "to_size": 109,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/BerryMedley-AAAAAAAAAAAAAAAAAAAB1g==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CaughtintheWeb-AAAAAAAAAAAAAAAAAAAHMw==.json",
+            "from_hash": "e32dd59453fe2e36aa882ffda19d735925041786e10874183dce2e329274aefc",
+            "from_size": 110,
+            "to_hash": "1d8dd16fdbbc0cbf6501a77e89d8d14e326c1494534b4e572ba670439960da4a",
+            "to_size": 110,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CaughtintheWeb-AAAAAAAAAAAAAAAAAAAHMw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CollectingSomeBe-AAAAAAAAAAAAAAAAAAAB1Q==.json",
+            "from_hash": "faa85324746a7e14f95fafa2d92461872afc490156cf6c700664d0420b9f625c",
+            "from_size": 109,
+            "to_hash": "a7fcf3cbbb97ceac5f1843fe908122ed15d77df844868265ec622b8c4e3339a3",
+            "to_size": 109,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CollectingSomeBe-AAAAAAAAAAAAAAAAAAAB1Q==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CreepingDread-AAAAAAAAAAAAAAAAAAAHMg==.json",
+            "from_hash": "41883fd1a515d6ab0985ef7a1049720263b84f14f6baa9acd53f6254f71e10e1",
+            "from_size": 110,
+            "to_hash": "e0aa9389a99d761e07039113074e5eb7250a57f5a2154c4bae79591ca6058cd0",
+            "to_size": 110,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/CreepingDread-AAAAAAAAAAAAAAAAAAAHMg==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/IngameGuide-pcDIaSYHTkuVTBkdRwWWJw==.json",
+            "from_hash": "87b5a2e707dafdae9d5678a9bc19c87795d6a8a32bba0c9579c99b2565700825",
+            "from_size": 144,
+            "to_hash": "4aec8e68649a9faff20792b1817e425b25b91bf31e67ff2e70caa3cd066bb477",
+            "to_size": 144,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/IngameGuide-pcDIaSYHTkuVTBkdRwWWJw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/MoronsManualforM-AAAAAAAAAAAAAAAAAAAHMQ==.json",
+            "from_hash": "237d5e2a192033bbb44d4ad5b86c03859910755f28c461af310c5e130643f910",
+            "from_size": 110,
+            "to_hash": "3b098ac13acac2114a52099adfe0377300c92dfe263b1db0c2c5db8af8562b52",
+            "to_size": 110,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/MoronsManualforM-AAAAAAAAAAAAAAAAAAAHMQ==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/PorkchopsWithAtt-AAAAAAAAAAAAAAAAAAAHNA==.json",
+            "from_hash": "a09c1f8f1cc6c82c330f9b4d020dc90403b7d3a222293cb7e7f2e8158b91cdfe",
+            "from_size": 110,
+            "to_hash": "9f5a287427444d85081684a5b35725341bce822986b2836b6a0742e075f74f08",
+            "to_size": 110,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/PorkchopsWithAtt-AAAAAAAAAAAAAAAAAAAHNA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/ShieldUpdate-AAAAAAAAAAAAAAAAAAABwA==.json",
+            "from_hash": "1a74a8a314d95dd56fe525982d5a5e37e197b3b55f66750df95112e5e5089134",
+            "from_size": 109,
+            "to_hash": "f54bd74d6f0150f12d23d51b5e803b4b736c1aa7f9fb3e32d6fd0b5bce2a0cca",
+            "to_size": 109,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/ShieldUpdate-AAAAAAAAAAAAAAAAAAABwA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/ShieldsUP-AAAAAAAAAAAAAAAAAAABvg==.json",
+            "from_hash": "c1014a47bc008bf7f9ce3f1063377a161ac2eba8c4553a34222c00f2da519eb5",
+            "from_size": 109,
+            "to_hash": "fd31eb18d50fa500080aae87cc024d638aefb0f605ad3aa99f85c8a5154febc0",
+            "to_size": 109,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/ShieldsUP-AAAAAAAAAAAAAAAAAAABvg==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/StayingCoolinthe-AAAAAAAAAAAAAAAAAAAHQA==.json",
+            "from_hash": "883138b40d0c4d7a72820805d97f3235b546b7c90ab77fab93e8d34d0fff7a7d",
+            "from_size": 110,
+            "to_hash": "3fde4ac2787731f97fad8bb96d0812213ba21a07a7f5c2d5b34ef9ac544fde85",
+            "to_size": 110,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/StayingCoolinthe-AAAAAAAAAAAAAAAAAAAHQA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/WhatYouSow-AAAAAAAAAAAAAAAAAAAABw==.json",
+            "from_hash": "499423cad6ad84d4855217ad396fb9adf4a83814b70ad63cdad960979a8e587d",
+            "from_size": 106,
+            "to_hash": "b63fe4e8b36c1cfd928847ed9286a6a9587490c6e929d572e6eb24280edc6ac4",
+            "to_size": 106,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/WhatYouSow-AAAAAAAAAAAAAAAAAAAABw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/WhatsThat-AAAAAAAAAAAAAAAAAAAADg==.json",
+            "from_hash": "a664788e51f1d465a1d2f5f1bef355258a614dd0aafbdb16cec3f876568a6147",
+            "from_size": 107,
+            "to_hash": "5263937537a4abbc7c5b0096627f83a789f3e955190a32f251c2e68a434a876e",
+            "to_size": 108,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/WhatsThat-AAAAAAAAAAAAAAAAAAAADg==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/YourFirstLongRan-AAAAAAAAAAAAAAAAAAABwg==.json",
+            "from_hash": "5fe176ae49040898a0e2e64933b4c06ba176683a31790b19e73e42d5e56e1e45",
+            "from_size": 109,
+            "to_hash": "d466b0c4bfc8ba1166634fa38c52acd4f64ba0e0bd7a33c3028616c380aea9c3",
+            "to_size": 109,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/YourFirstLongRan-AAAAAAAAAAAAAAAAAAABwg==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SmartCables-AAAAAAAAAAAAAAAAAAAIRw==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "aa481def75940467fee73bdc964233ec596b4a5122478e1494e50e9db028c69c",
+            "to_size": 110,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SmartCables-AAAAAAAAAAAAAAAAAAAIRw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DenseCables-AAAAAAAAAAAAAAAAAAAISA==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "8ac3ce6a50d2970fc37a0e4a622689b1c7cd8ae23a9452c5fa505c3d5c87efdb",
+            "to_size": 110,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DenseCables-AAAAAAAAAAAAAAAAAAAISA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Densecables-AAAAAAAAAAAAAAAAAAAISA==.json",
+            "from_hash": "8ac3ce6a50d2970fc37a0e4a622689b1c7cd8ae23a9452c5fa505c3d5c87efdb",
+            "from_size": 110,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Smartcables-AAAAAAAAAAAAAAAAAAAIRw==.json",
+            "from_hash": "aa481def75940467fee73bdc964233ec596b4a5122478e1494e50e9db028c69c",
+            "from_size": 110,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/UsingthatAlgae-eur7SqfIT8GEE_NxscJj8Q==.json",
+            "from_hash": "b71c5df64919d6eaf1bc621ecabbb75913e4473a38cbd2fffc9413070af5f8b4",
+            "from_size": 144,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/UsingThatAlgae-eur7SqfIT8GEE_NxscJj8Q==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b71c5df64919d6eaf1bc621ecabbb75913e4473a38cbd2fffc9413070af5f8b4",
+            "to_size": 144,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/UsingThatAlgae-eur7SqfIT8GEE_NxscJj8Q==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/TimeWoodTree-LjblTeS1RdGLz6IeIq5oWw==.json",
+            "from_hash": "dae2372bd196a914fb4bf1b1f7c0e5ecbaff734e89153049e42f213309a18c67",
+            "from_size": 144,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/TimewoodTree-LjblTeS1RdGLz6IeIq5oWw==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "dae2372bd196a914fb4bf1b1f7c0e5ecbaff734e89153049e42f213309a18c67",
+            "to_size": 144,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/TimewoodTree-LjblTeS1RdGLz6IeIq5oWw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Universalpickaxe-VoQ7oLYhTjuomLCz_ddOhA==.json",
+            "from_hash": "6a345b9c60ce94339e2e1eb64dc3ccb049d957b58b7fa64d9faecdd8fdd31f5f",
+            "from_size": 144,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/BronzeArmor-AAAAAAAAAAAAAAAAAAACrw==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "86ead0175d7739a4f1e6d7b257981aab449d297f2e2ed7dcefc5c77bf4045fe9",
+            "to_size": 109,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/BronzeArmor-AAAAAAAAAAAAAAAAAAACrw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/UniversalPickaxe-VoQ7oLYhTjuomLCz_ddOhA==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "6a345b9c60ce94339e2e1eb64dc3ccb049d957b58b7fa64d9faecdd8fdd31f5f",
+            "to_size": 144,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestLines/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/UniversalPickaxe-VoQ7oLYhTjuomLCz_ddOhA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestLines/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/Bronzearmor-AAAAAAAAAAAAAAAAAAACrw==.json",
+            "from_hash": "86ead0175d7739a4f1e6d7b257981aab449d297f2e2ed7dcefc5c77bf4045fe9",
+            "from_size": 109,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/QuestSettings.json",
+            "from_hash": "53f382e339d4e43dc6583b87f8d1ff3dbf9bbf37b2dfa0d26054e23f7429cc09",
+            "from_size": 404,
+            "to_hash": "af6343ede66ddf3d93f70314a531e7207d75866d798f81b42deda6bf449aa469",
+            "to_size": 404,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/QuestSettings.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/IngameGuide-pcDIaSYHTkuVTBkdRwWWJw==.json",
+            "from_hash": "0c351ae91b5d3587a5e5e9c4f0565ec0759bb8ff23855c53bda5b721192a1243",
+            "from_size": 2132,
+            "to_hash": "191ea6c9d81a4fe9c157b64c0278aa69158d29e32b98ea7eab314b0b5e38f1b3",
+            "to_size": 2431,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/IngameGuide-pcDIaSYHTkuVTBkdRwWWJw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/SOTIREDMUSTSLEEP-AAAAAAAAAAAAAAAAAAAADQ==.json",
+            "from_hash": "9aa214f492b5383e8741bae6b358f395b66a0a5bf7d08f0cc4652ee6f285f96d",
+            "from_size": 3347,
+            "to_hash": "e1e770c468720d2be9bcd4ebebc44665c68c479677154e6f2aaa217d51af3c16",
+            "to_size": 3499,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/AndSoItBegins-AAAAAAAAAAAAAAAAAAAAAA==/SOTIREDMUSTSLEEP-AAAAAAAAAAAAAAAAAAAADQ==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DenseCables-AAAAAAAAAAAAAAAAAAAISA==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7a06d44c5288e80115ed99c47bf1f994babbbbd04eadd84e14d9c212a15cd391",
+            "to_size": 2814,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/DenseCables-AAAAAAAAAAAAAAAAAAAISA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Densecables-AAAAAAAAAAAAAAAAAAAISA==.json",
+            "from_hash": "7a06d44c5288e80115ed99c47bf1f994babbbbd04eadd84e14d9c212a15cd391",
+            "from_size": 2814,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SmartCables-AAAAAAAAAAAAAAAAAAAIRw==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "bed8f6c93dd21cf8b2d55c83012de7eed558349714bb7935caa254ed12b9f92e",
+            "to_size": 2959,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/SmartCables-AAAAAAAAAAAAAAAAAAAIRw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/Smartcables-AAAAAAAAAAAAAAAAAAAIRw==.json",
+            "from_hash": "bed8f6c93dd21cf8b2d55c83012de7eed558349714bb7935caa254ed12b9f92e",
+            "from_size": 2959,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/UsingThatAlgae-eur7SqfIT8GEE_NxscJj8Q==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "66e4009dfce90c4fcb293fb081d074bd7d01c90d5fea316c181743abd81b1d92",
+            "to_size": 4156,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/UsingThatAlgae-eur7SqfIT8GEE_NxscJj8Q==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/UsingthatAlgae-eur7SqfIT8GEE_NxscJj8Q==.json",
+            "from_hash": "66e4009dfce90c4fcb293fb081d074bd7d01c90d5fea316c181743abd81b1d92",
+            "from_size": 4156,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/DiggingDeeper-AAAAAAAAAAAAAAAAAAAF2Q==.json",
+            "from_hash": "fa58a554b2a50b6ad52251e13c1a41512f277d30f3de566891fff7a123bb6b4c",
+            "from_size": 2410,
+            "to_hash": "6ae915133330e4723c3b162da222fbb732f590a45edc87b5b880ec1ae4d0303e",
+            "to_size": 2411,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/DiggingDeeper-AAAAAAAAAAAAAAAAAAAF2Q==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MushroomBiomesWh-AAAAAAAAAAAAAAAAAAAHKg==.json",
+            "from_hash": "2e21b4e51ac3d5a84a109e82eaaf0e4057bfa5eb86f14f472635f92792fe4192",
+            "from_size": 2493,
+            "to_hash": "c8555a19ef97c50cbdd2999904092e060f24d0333b090e61625572a022cca931",
+            "to_size": 2492,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/MushroomBiomesWh-AAAAAAAAAAAAAAAAAAAHKg==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/PowerfailNotific-a59175-ZS16kxwUW_BCuEQ==.json",
+            "from_hash": "72418cc5968416394f276b6c4e65c559d541ec563ee58bee90fb83e05eeef925",
+            "from_size": 3081,
+            "to_hash": "b98f3e68f27a7d9d5cab60112a4a0983252bd7c63ac060b063eabb8cba3115fe",
+            "to_size": 3374,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/PowerfailNotific-a59175-ZS16kxwUW_BCuEQ==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/TimeWoodTree-LjblTeS1RdGLz6IeIq5oWw==.json",
+            "from_hash": "481488f977f0e1239fb29b9ed4ad52b4cc0d3c12f0ba450bbfda5afb8596e343",
+            "from_size": 3673,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/TimewoodTree-LjblTeS1RdGLz6IeIq5oWw==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "481488f977f0e1239fb29b9ed4ad52b4cc0d3c12f0ba450bbfda5afb8596e343",
+            "to_size": 3673,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/NoviceThaumaturg-AAAAAAAAAAAAAAAAAAAAFg==/TimewoodTree-LjblTeS1RdGLz6IeIq5oWw==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YouShallProceed-AAAAAAAAAAAAAAAAAAAAKA==.json",
+            "from_hash": "d6e5cc82f82e4e58580797d0c98677eeaea69d0527faeaa8befee23e1cd04bf0",
+            "from_size": 6894,
+            "to_hash": "08b8bc0ee40253774bb52dc82210f106861f9a331aed14e47b98e0b487e0dc25",
+            "to_size": 7046,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/YouShallProceed-AAAAAAAAAAAAAAAAAAAAKA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Universalpickaxe-VoQ7oLYhTjuomLCz_ddOhA==.json",
+            "from_hash": "0c8a88de94edd68641dcd94290c0372cfc0f6bb21fb47269674cd4d512699d07",
+            "from_size": 3113,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/UniversalPickaxe-VoQ7oLYhTjuomLCz_ddOhA==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "0c8a88de94edd68641dcd94290c0372cfc0f6bb21fb47269674cd4d512699d07",
+            "to_size": 3113,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/UniversalPickaxe-VoQ7oLYhTjuomLCz_ddOhA==.json"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/BronzeArmor-AAAAAAAAAAAAAAAAAAACrw==.json",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "0018db8c1a4ebe4c4d1940814155398784116f8fd1b6d1c258f335a92574287d",
+            "to_size": 4172,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/BronzeArmor-AAAAAAAAAAAAAAAAAAACrw==.json"
+        },
+        {
+            "path": "mods/GTNH-TC-Wands-1.5.0.jar",
+            "from_hash": "c647f515e856c1fe18b4c0fa6de44cb1d7d5467249e6c044dd47ed22de08fd39",
+            "from_size": 30444,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests/Quests/WithoutDying-AAAAAAAAAAAAAAAAAAAACw==/Bronzearmor-AAAAAAAAAAAAAAAAAAACrw==.json",
+            "from_hash": "0018db8c1a4ebe4c4d1940814155398784116f8fd1b6d1c258f335a92574287d",
+            "from_size": 4172,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/GTNH-TC-Wands-1.5.1.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "bd85320a9401a7ed5e8ecd4deabd21557036e66c92cdcb8038a82e90faa5f1f2",
+            "to_size": 40466,
+            "url": "https://github.com/GTNewHorizons/GTNH-TC-Wands/releases/download/1.5.1/GTNH-TC-Wands-1.5.1.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/GTNH-TC-Wands-1.5.1.jar"
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.21-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "4e987fddb1c15b0f803f53bd04e964c525b9946ebac62d3f00fd1fbd5c16cadb",
+            "to_size": 1853111,
+            "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.21-GTNH/NotEnoughItems-2.9.21-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/NotEnoughItems-2.9.21-GTNH.jar"
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.18-GTNH.jar",
+            "from_hash": "0475aebf654fa632be0b38aa77c2bb8fecd3c4de93feae401932cc13b512ea5f",
+            "from_size": 1841477,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ThaumicTinkerer-2.13.4.jar",
+            "from_hash": "c6899f0dac250e0df9d07112365edc27d4938b2f99b6dc8f00c7e585c483ca1a",
+            "from_size": 1979263,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/WitcheryExtras-1.5.0.jar",
+            "from_hash": "ac7295e453283f6cef0abc199bc5fd0a2b3aae4e626a7ac303e1ff89fc1f3d22",
+            "from_size": 119215,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/WitcheryExtras-1.5.1.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "2c06554ca7417ccc7af6e5bb0697d64ac6cb9174880e5c34197dec24cdeb0c8f",
+            "to_size": 120749,
+            "url": "https://github.com/GTNewHorizons/WitcheryExtras/releases/download/1.5.1/WitcheryExtras-1.5.1.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/WitcheryExtras-1.5.1.jar"
+        },
+        {
+            "path": "mods/ThaumicTinkerer-2.13.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "664eca7988329aaac6e0b6ef7167f7a9a39a91ebc18d2f0f0ae3ab3089ffb0ab",
+            "to_size": 1979262,
+            "url": "https://github.com/GTNewHorizons/ThaumicTinkerer/releases/download/2.13.5/ThaumicTinkerer-2.13.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/ThaumicTinkerer-2.13.5.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.20.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "c8786134a2ae5ec2a251bf0c5c6b2a437f703722d02ae8de344d61a2432b0606",
+            "to_size": 48446025,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.20/GTNewHorizonsCoreMod-2.10.20.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/GTNewHorizonsCoreMod-2.10.20.jar"
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.4.jar",
+            "from_hash": "7599bcec94a51aa61ed96c58905ceb40c1c9947c3093509caf3bd0af2f805a36",
+            "from_size": 169556,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b44a6892af09d37b6968daa3ede7737be5e5dd6d77549043abe4709cb4a9a8e3",
+            "to_size": 169258,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.5/aspectrecipeindex-1.2.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/aspectrecipeindex-1.2.5.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.14.jar",
+            "from_hash": "383348bbb979e515fc1f9d9d4ccd7d46148e35015d4bafd83c5dbf7fed753257",
+            "from_size": 8064552,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.16.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "079e0425c7abdacac08d42f681f1a81cffde93d76c28c7f02c18e04f1eceb65f",
+            "to_size": 8074050,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/appliedenergistics2-1.0.16.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.19.jar",
+            "from_hash": "078b210e23dfab48d0be0c7075a6b609a5ee4102b6f8e4165446e2750dcf1989",
+            "from_size": 48445862,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/guidenh-1.4.13.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "4cd6ca7236526c0e3f05e36c2dea1ddea495f3a0599bc1eccdf077aa6320c555",
+            "to_size": 33204233,
+            "url": "https://github.com/GTNewHorizons/GuideNH/releases/download/1.4.13/guidenh-1.4.13.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/guidenh-1.4.13.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.13.jar",
+            "from_hash": "4227f25fa4314f26a91a045c684e77723fb93848c2c90137b38498054dc1bca2",
+            "from_size": 1324416,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/hodgepodge-2.8.14.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "a99adec71b14432d640b883320a5b9fdb38fc66200530995fd43681490f61cc7",
+            "to_size": 1320916,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.14/hodgepodge-2.8.14.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/hodgepodge-2.8.14.jar"
+        },
+        {
+            "path": "mods/salisarcana-v2.10.0.jar",
+            "from_hash": "d24e266c2abe782b147321e830e026032a81b765b5cbd421e91cd9e5dd877451",
+            "from_size": 745374,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/guidenh-1.4.12.jar",
+            "from_hash": "f5c9650d1d6aafc036c6b19925a5dd6f2564973580b705ab5966fb80b1645a21",
+            "from_size": 32857363,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/vendingmachine-0.5.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "58d6102b20444ee20e796a6463a860e289b85accbaf81d28e8168f58c3dddd20",
+            "to_size": 2489122,
+            "url": "https://github.com/GTNewHorizons/VendingMachine/releases/download/0.5.5/vendingmachine-0.5.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/vendingmachine-0.5.5.jar"
+        },
+        {
+            "path": "mods/vendingmachine-0.5.4.jar",
+            "from_hash": "dedfa190e43bec051238d81b499b23015799f61a4df7ba1a8ae2efe280aa83cf",
+            "from_size": 2475125,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gregtech-5.09.55.46.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "49c5a7200d95ab7bee1fef040e87a9086c928bf0138618b511b2c099e0d9b615",
+            "to_size": 67743428,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.46/gregtech-5.09.55.46.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4413caf4cf2cf9afe32445fea201a00eef9fa708/.minecraft/mods/gregtech-5.09.55.46.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.43.jar",
+            "from_hash": "8bce7ca961438390042dbbca5533d2cf7f2b9630b992d4da6979579a65a9bb77",
+            "from_size": 67676056,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
