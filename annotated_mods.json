@@ -4442,7 +4442,7 @@
         }
     },
     "gravisuiteneo": {
-        "file_path": "./.minecraft/mods/gravisuiteneo-1.4.0.jar",
+        "file_path": "./.minecraft/mods/gravisuiteneo-1.4.1.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
@@ -4457,14 +4457,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.4.0",
+            "version": "1.4.1",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "OTHER",
             "file_pattern": "",
-            "sha256_sum": "b162ed9d23be59bdb022c8132c8e52afe67f8f13f87a8ec93d2ffb772f307790"
+            "sha256_sum": "b16f4c1c392b809dd1f5807c367fd4d5604cf1a4a14f8dcb1b6ca816631d424a"
         }
     },
     "gregtech": {
@@ -5729,6 +5729,31 @@
             "source_type": "OTHER",
             "file_pattern": "",
             "sha256_sum": "1bab3e2ea4518689d03b88e71f3746b988bbe9a05d6613ef0b9cc91495614889"
+        }
+    },
+    "salisarcana": {
+        "file_path": "./.minecraft/mods/salisarcana-1.1.72-GTNH.jar",
+        "tags": [
+            "SIDE.CLIENT",
+            "SIDE.SERVER"
+        ],
+        "source": "https://github.com/GTNewHorizons/Salis-Arcana/releases/download/1.1.72-GTNH/salisarcana-1.1.72-GTNH.jar",
+        "notes": "",
+        "wanted_by": [],
+        "wants": [
+            "Thaumcraft"
+        ],
+        "enabled": true,
+        "other_mod_ids": [],
+        "update_state": {
+            "version": "1.1.72-GTNH",
+            "disable_check": false,
+            "frequency": "EOL",
+            "last_status": "200",
+            "last_updated_at": "",
+            "source_type": "GITHUB",
+            "file_pattern": "",
+            "sha256_sum": "14a2340abf0dc9ab9e6eb691f30148b3726503825da8155c82bb45666e815ce8"
         }
     },
     "serverutilities": {
