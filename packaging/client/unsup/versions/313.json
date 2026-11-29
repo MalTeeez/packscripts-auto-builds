@@ -1,0 +1,61 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": ".minecraft/config/DreamCoreMod.properties",
+            "from_hash": "4ef269668a0dfec8d0ae1825eee66d625f31237310b3c5c0c97ed05b3964b5c4",
+            "from_size": 209,
+            "to_hash": "0306380f43ab5f9f53750327a153a05134f336e9826b5760b737236aa091a7d4",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d0d090e96bfb0c45e4a4cf51a7465e89c489ea6d/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": ".minecraft/config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "b3d80229fac5ee703ad7cb9a2716b96af45b0f10faba43382134d6c64489174f",
+            "from_size": 6289,
+            "to_hash": "568e5936ea6e33c977ad99333fcd236eb6bfe096b70bef56482f8e895712dfcc",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d0d090e96bfb0c45e4a4cf51a7465e89c489ea6d/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/mainmenu/version.txt",
+            "from_hash": "f8cd59e193d8868a34318b5b179f859f59ade69cc7fdfc6a5b5b7df439ec0b22",
+            "from_size": 36,
+            "to_hash": "88486de216c6dba1b277ed5af8d7eef1c5f7433ec74c57ebb01df47949108e6c",
+            "to_size": 36,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d0d090e96bfb0c45e4a4cf51a7465e89c489ea6d/.minecraft/config/txloader/load/mainmenu/version.txt"
+        },
+        {
+            "path": ".minecraft/mods/gravisuiteneo-1.4.0.jar",
+            "from_hash": "b162ed9d23be59bdb022c8132c8e52afe67f8f13f87a8ec93d2ffb772f307790",
+            "from_size": 979021,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/gravisuiteneo-1.4.1.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b16f4c1c392b809dd1f5807c367fd4d5604cf1a4a14f8dcb1b6ca816631d424a",
+            "to_size": 978808,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d0d090e96bfb0c45e4a4cf51a7465e89c489ea6d/.minecraft/mods/gravisuiteneo-1.4.1.jar"
+        },
+        {
+            "path": ".minecraft/mods/salisarcana-1.1.72-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "14a2340abf0dc9ab9e6eb691f30148b3726503825da8155c82bb45666e815ce8",
+            "to_size": 747925,
+            "url": "https://github.com/GTNewHorizons/Salis-Arcana/releases/download/1.1.72-GTNH/salisarcana-1.1.72-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d0d090e96bfb0c45e4a4cf51a7465e89c489ea6d/.minecraft/mods/salisarcana-1.1.72-GTNH.jar"
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
