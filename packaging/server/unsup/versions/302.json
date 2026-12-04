@@ -1,0 +1,187 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "167741fd58143d18ecd479619e8a7e204f267c145b2736c609e484872f30345c",
+            "from_size": 209,
+            "to_hash": "c7700173770b9e561162e7c7d6333358ed631071759571beba0885f5a1e600ca",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "e4780c19bb661ff1cdaa82c498b94bcd559a22a24068322a940ce540285feed4",
+            "from_size": 6289,
+            "to_hash": "121495eb7c7c54e877941508228c321b9c8b7c615d3dfd39fb23c2e7aaf10fbc",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/BetterQuesting-3.9.6-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e4aa1ba01259f419140f0d3ba651a49f6d151964b9662f7b614c69aabd37299b",
+            "to_size": 2074893,
+            "url": "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.9.6-GTNH/BetterQuesting-3.9.6-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/BetterQuesting-3.9.6-GTNH.jar"
+        },
+        {
+            "path": "mods/BetterQuesting-3.9.5-GTNH.jar",
+            "from_hash": "c8b1a66a3f080cd32dac3ae754f155bad1418b0182be3bdba19d483e953cf5d0",
+            "from_size": 2061304,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/EMT-1.8.2.jar",
+            "from_hash": "b3e6dea718b5f1ab2ee1b1b2be55b19b0db7fa4fcb3e5cbd71eaf51c98b75bff",
+            "from_size": 1474441,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/BloodMagic-1.10.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "752e77532d8a93658723c622aefd8bb7ddc6a92d20d6976eb7ad2ab2262cb5d0",
+            "to_size": 9571149,
+            "url": "https://github.com/GTNewHorizons/BloodMagic/releases/download/1.10.3/BloodMagic-1.10.3.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/BloodMagic-1.10.3.jar"
+        },
+        {
+            "path": "mods/EMT-1.8.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "ef2623dbbbd829ef1ecdbb0157c54c67d874f3b1831f7ce816d64b40379d6e3c",
+            "to_size": 1474592,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/EMT-1.8.3.jar"
+        },
+        {
+            "path": "mods/BloodMagic-1.10.2.jar",
+            "from_hash": "d32d84b4901da46619e332c74ddc7a4c4933ca45ff824b2539abb75b67a3bf42",
+            "from_size": 9571300,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/TConstruct-1.15.5-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "4d4c511d8ae6efafc7452e89b553301614887a9fa1518c67e08923fafe822cd5",
+            "to_size": 5611966,
+            "url": "https://github.com/GTNewHorizons/TinkersConstruct/releases/download/1.15.5-GTNH/TConstruct-1.15.5-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/TConstruct-1.15.5-GTNH.jar"
+        },
+        {
+            "path": "mods/TConstruct-1.15.4-GTNH.jar",
+            "from_hash": "b48ad3ee3684c53237ebf5604bb8fb7438e9f075591b4f58f7972e11ebd5cd35",
+            "from_size": 5611962,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/OpenComputers-1.13.3-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "cdc7d0a845096cb0cf2552272918430694a436319304424e89627463f465ee18",
+            "to_size": 17094652,
+            "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.3-GTNH/OpenComputers-1.13.3-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/OpenComputers-1.13.3-GTNH.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.18.jar",
+            "from_hash": "e79d926780e64ea9280866e746ef13e2ef89ebf369ec3a802f6dabe5d1e01898",
+            "from_size": 8073495,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/OpenComputers-1.13.2-GTNH.jar",
+            "from_hash": "4bfaf7fc935b4892cb553d1190416673344c4990fff938dd594216bf559fe095",
+            "from_size": 17037055,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.20.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e1667428e1bd5ed6e0834926e76677a02128e393861d2320441f2663e7415c28",
+            "to_size": 8074123,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/appliedenergistics2-1.0.20.jar"
+        },
+        {
+            "path": "mods/gtnhlib-0.12.13.jar",
+            "from_hash": "ae9a2c2846d56ed76714b707d0a52b7fa1c1e14ae6325837fb1d0d0d1fca5947",
+            "from_size": 1508809,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.14.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b270fcd0d49db05f30ce2529bd0a4688888439a84fe7e5d684b4fb358c7f7afb",
+            "to_size": 1508819,
+            "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.14/gtnhlib-0.12.14.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/gtnhlib-0.12.14.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.17.jar",
+            "from_hash": "aa234b2cd7fdc4f80af2ee5bea2b640ab77226caf5ab27d063fac6f6c3d36040",
+            "from_size": 1320625,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/hodgepodge-2.8.18.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "eb6a9f7317955fccd016b4e0f39cbb7d82fd603939278d9acf0f08b5084a4a33",
+            "to_size": 1329144,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.18/hodgepodge-2.8.18.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/hodgepodge-2.8.18.jar"
+        },
+        {
+            "path": "mods/matter-manipulator-0.2.7-GTNH.jar",
+            "from_hash": "ea451d3850eb680ad50589d69800af541a90887b143432ac3d47c6f899b7a8b5",
+            "from_size": 874228,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/matter-manipulator-0.2.8-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e563bce788d393bf10203c6066c2296d3e5f91d9a66587ba0e34a1a7833c5e44",
+            "to_size": 874348,
+            "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.8-GTNH/matter-manipulator-0.2.8-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/matter-manipulator-0.2.8-GTNH.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.52.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "8e327a26f48a4157cbca84e9a793be5770e57b66325c3c2933b1e787ae0e748d",
+            "to_size": 67770449,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.52/gregtech-5.09.55.52.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1ee4fccb7059a8f3aee0b9254461fd83489c8103/.minecraft/mods/gregtech-5.09.55.52.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.51.jar",
+            "from_hash": "806ea67c7fd442a7546ea3589ea54e94b0ffbb4ca70bf1e2c6381b8d9dcd64f2",
+            "from_size": 67729544,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
