@@ -1,0 +1,133 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "c7700173770b9e561162e7c7d6333358ed631071759571beba0885f5a1e600ca",
+            "from_size": 209,
+            "to_hash": "698689973bcdcdf308ae458e546c7785e53b6bdc4664296299db7ff04134211a",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "121495eb7c7c54e877941508228c321b9c8b7c615d3dfd39fb23c2e7aaf10fbc",
+            "from_size": 6289,
+            "to_hash": "62c193e0148d53a8f50ad075b7e765371966f23383fbbedb0d6f18f507a31b1a",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "config/InGameInfoXML/InGameInfo.xml",
+            "from_hash": "7f7b47d333759014b589af9fa5d6b02143d6b1445b9543f237240e6997dd500d",
+            "from_size": 58663,
+            "to_hash": "2a2338795f2a03ca9a24c750a839cbdb5f254dc0b20e5f476a361fb8cbb5603a",
+            "to_size": 31549,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/config/InGameInfoXML/InGameInfo.xml"
+        },
+        {
+            "path": "config/OpenBlocks.cfg",
+            "from_hash": "7063a8ee27fca2cb4374e76d00dd5d7702f4844d40c027ac6c8c0dce08a33266",
+            "from_size": 11346,
+            "to_hash": "161ec931231ea25007e9e2879b21e1bfedcf66e13fd5023f1ccaf3f9a1d4dd1a",
+            "to_size": 11347,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/config/OpenBlocks.cfg"
+        },
+        {
+            "path": "config/hodgepodge.cfg",
+            "from_hash": "699160ca3ce5371d70cadba481be4643fa906db1c5e0cfe24388cf68babdfc61",
+            "from_size": 72351,
+            "to_hash": "53f021be8d92626c7f2c71919cc6996b67af2e8f2b3d3b6ee9a9814d5769e74a",
+            "to_size": 72471,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/config/hodgepodge.cfg"
+        },
+        {
+            "path": "mods/InGameInfoXML-2.10.3.jar",
+            "from_hash": "3afd9d2d24e039689fc16d1b1f973e9beae659b160f02033d90f20122c725c58",
+            "from_size": 330203,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/InGameInfoXML-2.10.4.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "414006c1b1e0ccead07565b5a7a324931496c42f55130cf05ed8fd0ccbaa0646",
+            "to_size": 331174,
+            "url": "https://github.com/GTNewHorizons/InGame-Info-XML/releases/download/2.10.4/InGameInfoXML-2.10.4.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/mods/InGameInfoXML-2.10.4.jar"
+        },
+        {
+            "path": "mods/Galacticraft-3.5.4-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "067e7ae768cac5aa67cd6cfd567cd9c76e5bdb8a92a86617cc02617d075e1db9",
+            "to_size": 12343955,
+            "url": "https://github.com/GTNewHorizons/Galacticraft/releases/download/3.5.4-GTNH/Galacticraft-3.5.4-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/mods/Galacticraft-3.5.4-GTNH.jar"
+        },
+        {
+            "path": "mods/Galacticraft-3.5.3-GTNH.jar",
+            "from_hash": "06326653bff1107684872b2efb5e2db720228241a7902e37cfd16500a362acbd",
+            "from_size": 12343840,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ProjRed-4.13.4-GTNH.jar",
+            "from_hash": "acd2063e6d2fee3e998d2577cbad5afcb04ad0a50c22d649b99e3eef01635f9c",
+            "from_size": 10354065,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/hodgepodge-2.8.18.jar",
+            "from_hash": "eb6a9f7317955fccd016b4e0f39cbb7d82fd603939278d9acf0f08b5084a4a33",
+            "from_size": 1329144,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ProjRed-4.13.5-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7ddc43d71174efbd5444a7dd7ef4cbbeebd5eba045c27f8cbd55a424678e5ce4",
+            "to_size": 10354219,
+            "url": "https://github.com/GTNewHorizons/ProjectRed/releases/download/4.13.5-GTNH/ProjRed-4.13.5-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/mods/ProjRed-4.13.5-GTNH.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.19.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "5df13a11b74c2a6e1cbe485d399bf4d3e70cf97e2b077eca4f37f5bbee4e5385",
+            "to_size": 1341391,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.19/hodgepodge-2.8.19.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/mods/hodgepodge-2.8.19.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.54.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "277d3782af1985d7a2a6edfe8e7849cee36508e11d325fabd0a830226ffc8134",
+            "to_size": 67656114,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.54/gregtech-5.09.55.54.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/6d7301ee1df477df37a391d8293486f60be8e438/.minecraft/mods/gregtech-5.09.55.54.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.52.jar",
+            "from_hash": "8e327a26f48a4157cbca84e9a793be5770e57b66325c3c2933b1e787ae0e748d",
+            "from_size": 67770449,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
