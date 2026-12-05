@@ -1,0 +1,252 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": ".minecraft/config/DreamCoreMod.properties",
+            "from_hash": "698689973bcdcdf308ae458e546c7785e53b6bdc4664296299db7ff04134211a",
+            "from_size": 209,
+            "to_hash": "8f78f4327d1819d9a36c76bb4aa78c68eb4d8edd74b323a6008c4e103353ca70",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": ".minecraft/config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "62c193e0148d53a8f50ad075b7e765371966f23383fbbedb0d6f18f507a31b1a",
+            "from_size": 6289,
+            "to_hash": "c8e5a8ea9aa733c29c961569d915cf87bcd4d974bd53343bc37bbbc7a7672747",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": ".minecraft/config/betterquesting/DefaultQuests.json.gz",
+            "from_hash": "8d57c8104989e0b253aaff67e4a8dffa045719b00e550dd27b6f8db19cbd2adb",
+            "from_size": 1298313,
+            "to_hash": "d4b1b8603941e27fe74dd805caba8220eecf55c9d32086630c403fbe48f50bd6",
+            "to_size": 1298378,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/config/betterquesting/DefaultQuests.json.gz"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/mainmenu/version.txt",
+            "from_hash": "5ece15383530615edb51a8415cbb797b580344c273215df729b1d738922e9686",
+            "from_size": 36,
+            "to_hash": "c2f9c94da5d186bebd26172437741441b5d686e8d2057a1c2e091ec787d984d0",
+            "to_size": 36,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/config/txloader/load/mainmenu/version.txt"
+        },
+        {
+            "path": ".minecraft/mods/BetterQuesting-3.9.7-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b0edc6565ee2a8866196b0aa3b997e8e9d863e0d1b0b49864deedd41d0f44361",
+            "to_size": 2074924,
+            "url": "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.9.7-GTNH/BetterQuesting-3.9.7-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/BetterQuesting-3.9.7-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/config/txloader/forceload/betterquesting/lang/template.lang",
+            "from_hash": "6f5d410f19f65a170d695012232acc4a07a82abd7053a776cda2c1f08ecf5739",
+            "from_size": 2126617,
+            "to_hash": "70ee9095eb40fc838ef5c975aa208e55140857b5bb817e28590d97b355d33500",
+            "to_size": 2126820,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/config/txloader/forceload/betterquesting/lang/template.lang"
+        },
+        {
+            "path": ".minecraft/mods/BetterQuesting-3.9.6-GTNH.jar",
+            "from_hash": "e4aa1ba01259f419140f0d3ba651a49f6d151964b9662f7b614c69aabd37299b",
+            "from_size": 2074893,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/BloodMagic-1.10.4.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7662ad1d42c5575c8681c0833c8a902405f9f7120ac6648f653aadc35bf5b020",
+            "to_size": 9570980,
+            "url": "https://github.com/GTNewHorizons/BloodMagic/releases/download/1.10.4/BloodMagic-1.10.4.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/BloodMagic-1.10.4.jar"
+        },
+        {
+            "path": ".minecraft/mods/BloodMagic-1.10.3.jar",
+            "from_hash": "752e77532d8a93658723c622aefd8bb7ddc6a92d20d6976eb7ad2ab2262cb5d0",
+            "from_size": 9571149,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/NotEnoughItems-2.9.25-GTNH.jar",
+            "from_hash": "70f424fd4a7a22a9c59ffb3d65c185c6644d2c60bfe0a4ee04caaef2e495f02d",
+            "from_size": 1885876,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/Thaumic-Based-1.10.1.jar",
+            "from_hash": "52081f9291e2a5c3131349e03d87584a8bf8da5bca531c30c2b1c522ee53f52a",
+            "from_size": 1639382,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/NotEnoughItems-2.9.27-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "2600866d0a0a392736111b8e2f8943efb6023b14c1fa4d7ffd593e02525e0d27",
+            "to_size": 1886314,
+            "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.27-GTNH/NotEnoughItems-2.9.27-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/NotEnoughItems-2.9.27-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/Botania-1.14.3-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7f79e461f4ff808b186d854702d71423b1dcd4ba92a1a3d9ba9997d1f809412e",
+            "to_size": 16900795,
+            "url": "https://github.com/GTNewHorizons/Botania/releases/download/1.14.3-GTNH/Botania-1.14.3-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/Botania-1.14.3-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/WAILAPlugins-0.8.0.jar",
+            "from_hash": "3fd7b3415e71c44bee1c4108580a1f45786623397001240be10800f97c7fe29b",
+            "from_size": 69810,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/Thaumic-Based-1.10.2.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "bcdb0abf4888009cb1c54a9176c5f6fa3dda237cc410004bb65b6c321bb5eab5",
+            "to_size": 1639658,
+            "url": "https://github.com/GTNewHorizons/ThaumicBases/releases/download/1.10.2/Thaumic-Based-1.10.2.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/Thaumic-Based-1.10.2.jar"
+        },
+        {
+            "path": ".minecraft/mods/alchgrate-1.4.1-GTNH.jar",
+            "from_hash": "83f731d1530ffe93eaba64b367e24e91718646cb680cf82831891178f60f7a24",
+            "from_size": 16134,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/WAILAPlugins-0.8.1.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f2e76a81a57952da9d6b21bcfffc0f7c680b91d8c17c9f240b95455bccb9946d",
+            "to_size": 64479,
+            "url": "https://github.com/GTNewHorizons/WAILAPlugins/releases/download/0.8.1/WAILAPlugins-0.8.1.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/WAILAPlugins-0.8.1.jar"
+        },
+        {
+            "path": ".minecraft/mods/alchgrate-1.4.2-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "c8332ba3ccdaa2feac83023fe020fd38d0434cf7153b3e1b2487d37768d89cc0",
+            "to_size": 17867,
+            "url": "https://github.com/GTNewHorizons/AlchemyGrate/releases/download/1.4.2-GTNH/alchgrate-1.4.2-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/alchgrate-1.4.2-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/Botania-1.14.2-GTNH.jar",
+            "from_hash": "83ab8a8a695d4100fb1d627fb5262f5b24244d0904ba464abf8e0b5f5be442a4",
+            "from_size": 16899507,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/bogosorter-1.4.1-GTNH.jar",
+            "from_hash": "8eb51f38379726b96e0217267483f3a6a5150626333bc4987a20c19ff5353eef",
+            "from_size": 485702,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/bogosorter-1.4.2-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f1315295cc34b3d1fd6d52ed3c30fd00ff40b5dfcad7198275a433133e2ac5b3",
+            "to_size": 485706,
+            "url": "https://github.com/GTNewHorizons/InventoryBogoSorter/releases/download/1.4.2-GTNH/bogosorter-1.4.2-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/bogosorter-1.4.2-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/endercore-0.6.0.jar",
+            "from_hash": "a2a8a912614cc04185154053e7522e51467d14579ccc98fd7fc73ad075293358",
+            "from_size": 440732,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/endercore-0.6.1.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "1e44ad06543b68899e784dbcf631e4ca48ba59d99d980bbc8636990e9ec376ae",
+            "to_size": 440731,
+            "url": "https://github.com/GTNewHorizons/EnderCore/releases/download/0.6.1/endercore-0.6.1.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/endercore-0.6.1.jar"
+        },
+        {
+            "path": ".minecraft/mods/appliedenergistics2-1.0.20.jar",
+            "from_hash": "e1667428e1bd5ed6e0834926e76677a02128e393861d2320441f2663e7415c28",
+            "from_size": 8074123,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/appliedenergistics2-1.0.21.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "1f49be5ed96f126ef264aee5418ef4314026e18cdcd2e3e994d1e6231f5fe934",
+            "to_size": 8074226,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/appliedenergistics2-1.0.21.jar"
+        },
+        {
+            "path": ".minecraft/mods/modularui2-2.4.5-1.7.10.jar",
+            "from_hash": "68c22fabf06af61fdf9fa70410979f1e77dc172c1249d4bf0adb8e0a1aa752c5",
+            "from_size": 1633009,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/modularui2-2.4.6-1.7.10.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "22e07e4cce1e5191c69c683b18c50472fc50c9d50ee3cd4af1e8696043b55b50",
+            "to_size": 1633080,
+            "url": "https://github.com/GTNewHorizons/ModularUI2/releases/download/2.4.6-1.7.10/modularui2-2.4.6-1.7.10.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/modularui2-2.4.6-1.7.10.jar"
+        },
+        {
+            "path": ".minecraft/serverutilities/serverutilities.cfg",
+            "from_hash": "6be27f61852ec9bd43835460e96522a5b4c84ff614e8a70c4ec07a8e8895cbf0",
+            "from_size": 20911,
+            "to_hash": "e14e90734cca0edf25072f07c45ae415e21260753893af01bf63584ed1a96468",
+            "to_size": 21072,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/serverutilities/serverutilities.cfg"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.57.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "6f3d67b4fe6cf480baf15e640aae117bc5012a51fe0997e69e7bf8a87d4ba597",
+            "to_size": 67771515,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.57/gregtech-5.09.55.57.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/d48188cb07a770d37f1c0c3763ffec71b80af611/.minecraft/mods/gregtech-5.09.55.57.jar"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.54.jar",
+            "from_hash": "277d3782af1985d7a2a6edfe8e7849cee36508e11d325fabd0a830226ffc8134",
+            "from_size": 67656114,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
