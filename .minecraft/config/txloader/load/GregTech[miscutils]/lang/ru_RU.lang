@@ -3937,9 +3937,9 @@ gtpp.infodata.energy_buffer.eu_capacity=Ёмкость: %s EU
 gtpp.infodata.tiered_chest.name=Суперхранилище
 gtpp.tiered_tank.desc.capacity=Хранит %s жидкости
 gtpp.tiered_tank.desc.portable=Переносной резервуар.
-gtpp.tiered_tank.desc.fluid=Жидкость: %s %s Л
+gtpp.tiered_tank.desc.fluid=Жидкость: %s %s
 gtpp.tiered_tank.tooltip.contains=Содержит жидкость: §e%s§7
-gtpp.tiered_tank.tooltip.amount=Количество жидкости: §a%s§7 Л
+gtpp.tiered_tank.tooltip.amount=Количество жидкости: §a%s§7
 gtpp.infodata.tiered_tank.name=%s Резервуар
 gtpp.tiered_tank.infodata.amount=%s Л
 gtpp.tiered_tank.infodata.capacity=%s Л
@@ -4238,8 +4238,8 @@ gt.blockmachines.advancedgenerator.geothermalfuel.desc=Требуется баз
 gt.blockmachines.advancedgenerator.rocketfuel.desc=Требуется GT++ ракетное топливо\nЭффективность топлива: %1$s%%\nПроизводит от %2$s до %3$s загрязнения в секунду
 gt.blockmachines.hatch.extrusion.machine=Экструдер
 gt.blockmachines.hatch.extrusion.desc=Входной люк с формой для %1$s\nВместимость: %2$s слотов
-gt.blockmachines.hatch.custom_fluid.desc=Для ввода жидкости в мультиблоки\nЁмкость: %1$sЛ\nПринимаемая жидкость: %2$s
-gt.blockmachines.hatch.custom_fluid.steam.desc=Для ввода жидкости в паровые мультиблоки\nЁмкость: %1$sЛ\nПринимаемая жидкость: %2$s
+gt.blockmachines.hatch.custom_fluid.desc=Для ввода жидкости в мультиблоки\nЁмкость: %1$s\nПринимаемая жидкость: %2$s
+gt.blockmachines.hatch.custom_fluid.steam.desc=Для ввода жидкости в паровые мультиблоки\nЁмкость: %1$s\nПринимаемая жидкость: %2$s
 gt.blockmachines.hatch.custom_fluid.empty=Пусто
 
 # GT++ items
