@@ -1,0 +1,77 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "28b06b15d16618be1833d91a9879aaa695b969ec08ea2b94fd7e6ee572f92bf7",
+            "from_size": 209,
+            "to_hash": "7e28acfbc8f1413be1bf05252cf06183685b75b825fddb51a08d923ab3866cfa",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/67a414e0b7da445e0be151156f8f22fbcd1a4070/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "e61fc642c85a6220fd9d29369f74587fe5b80a77e5cbed7e8f0e317d96b21654",
+            "from_size": 6289,
+            "to_hash": "9b3c78cbf2b149b3e9691fa80ed673c55e899125c11ee1c3d7d3a7e643a143f2",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/67a414e0b7da445e0be151156f8f22fbcd1a4070/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/TConstruct-1.15.7-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "5634f71e25c0e8d47b7cc88ee823c24cb031fc0d5a9d507c366e56a64ef4ee4c",
+            "to_size": 5612050,
+            "url": "https://github.com/GTNewHorizons/TinkersConstruct/releases/download/1.15.7-GTNH/TConstruct-1.15.7-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/67a414e0b7da445e0be151156f8f22fbcd1a4070/.minecraft/mods/TConstruct-1.15.7-GTNH.jar"
+        },
+        {
+            "path": "mods/TConstruct-1.15.6-GTNH.jar",
+            "from_hash": "d06cb1ce7275e5b43d24c2451ed9309defe0123d77ef9853489b6b2bd7a7a6c0",
+            "from_size": 5611987,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.22.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "ac152c7d65258cfe5081facb1c90e9a4aaa83fafc983f1323e9d8cedf11994bd",
+            "to_size": 48446572,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.22/GTNewHorizonsCoreMod-2.10.22.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/67a414e0b7da445e0be151156f8f22fbcd1a4070/.minecraft/mods/GTNewHorizonsCoreMod-2.10.22.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.21.jar",
+            "from_hash": "f87f6c23bee03c76661139e11b765f68c5025305c929d0fcc60a44c8970a4e55",
+            "from_size": 48446474,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gregtech-5.09.55.63.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "5ad9ab79f57230ec66d04891488ec073910df07dd6da7725bba015233e6982e1",
+            "to_size": 67774032,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.63/gregtech-5.09.55.63.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/67a414e0b7da445e0be151156f8f22fbcd1a4070/.minecraft/mods/gregtech-5.09.55.63.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.62.jar",
+            "from_hash": "706d9e9189536359ff1d39503d538ee44b7f1767efffbf7d4e926a5b83637571",
+            "from_size": 67773857,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
