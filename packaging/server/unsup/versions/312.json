@@ -1,0 +1,45 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "e7776f1f675c828cdadf2d5fe00c4369c97d2d5f5ca590e8023f7334ad1120de",
+            "from_size": 209,
+            "to_hash": "4856d21ea56d641ab312368fc54d451012745ca73bdfe0cf767f2e229dd8b7c1",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1556f53fd27ad65521ca17b9451381b2978f4112/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "63a866199e01345f867c5cf50e3238268034d3b3a20e8a60f21cb28134708220",
+            "from_size": 6289,
+            "to_hash": "811ef360c1bf7445a11c362e19f774afee7daccb34285c2ca70e43e8127f9eae",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1556f53fd27ad65521ca17b9451381b2978f4112/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/battlegear2-1.7.2-backhand.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "cfdb0661d370cbe942c4fcd4e6238faabaeac42ab0ff2ae0db7792fbc5e5efc7",
+            "to_size": 967741,
+            "url": "https://github.com/GTNewHorizons/Battlegear2-for-Backhand/releases/download/1.7.2-backhand/battlegear2-1.7.2-backhand.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/1556f53fd27ad65521ca17b9451381b2978f4112/.minecraft/mods/battlegear2-1.7.2-backhand.jar"
+        },
+        {
+            "path": "mods/battlegear2-1.7.1-backhand.jar",
+            "from_hash": "ac62d84442677ad16c713dc1530797ae2d258f39f26b4c1744e68a86a942f9f9",
+            "from_size": 963486,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
