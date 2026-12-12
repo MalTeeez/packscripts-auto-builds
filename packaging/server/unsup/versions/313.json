@@ -1,0 +1,124 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "4856d21ea56d641ab312368fc54d451012745ca73bdfe0cf767f2e229dd8b7c1",
+            "from_size": 209,
+            "to_hash": "89a537f3a5d07fa4549d42f2a8551edc14612722a6a2d5a0a994ffc41f93dde8",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "811ef360c1bf7445a11c362e19f774afee7daccb34285c2ca70e43e8127f9eae",
+            "from_size": 6289,
+            "to_hash": "552e6a2d65896a091a7069fcda6d4e0a279a6ba10aa80cea2cc5d136fb6b996d",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/ServerUtilities-2.5.11.jar",
+            "from_hash": "fa88b74ef91722c5e65108c73d34855fbdd7614366088c94d03de68def05dab9",
+            "from_size": 2116688,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ServerUtilities-2.5.12.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7ba8797a0385d30ea21ac3c29fcbbfb02b1e63b083c0d90d15af66c10acfffe7",
+            "to_size": 2116977,
+            "url": "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.5.12/ServerUtilities-2.5.12.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/mods/ServerUtilities-2.5.12.jar"
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.4-GTNH.jar",
+            "from_hash": "21ff7414d62f4634560f6518d2454941a0a0a82d35d096f5332c984e96ae0e00",
+            "from_size": 19621662,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.23.jar",
+            "from_hash": "f9a1862db4763ada306e61c2e5a107b3f2e275d06438f3014737e9f48949aa13",
+            "from_size": 8080208,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.5-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "2c3f02d2fe6cb7c0222105ea36acab78ed626257f09e0ba469343c39fdd0a854",
+            "to_size": 19622234,
+            "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.5-GTNH/HardcoreEnderExpansion-1.14.5-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/mods/HardcoreEnderExpansion-1.14.5-GTNH.jar"
+        },
+        {
+            "path": "mods/liquidlogged-0.2.6.jar",
+            "from_hash": "ce4b5729627bf129bee3a8caa45d314064bcfa094d46cf29c8bb24189a445d8c",
+            "from_size": 103802,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.24.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "072266b2bbc5afab8a1004e0ede187c41e3e01f1e159f90d7ce186a96465c025",
+            "to_size": 8080129,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/mods/appliedenergistics2-1.0.24.jar"
+        },
+        {
+            "path": "mods/liquidlogged-0.2.7.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "d4f4c1dc3843268e134c1375e737f04487da1f5f858a6311492a97e1d7a3aa2a",
+            "to_size": 104280,
+            "url": "https://github.com/GTNewHorizons/LiquidLogged/releases/download/0.2.7/liquidlogged-0.2.7.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/mods/liquidlogged-0.2.7.jar"
+        },
+        {
+            "path": "mods/tasknh-0.15.4.jar",
+            "from_hash": "b1d8dfa1f9c3b52d405979f04d19e11127742ea1a627e3f90c6b152ee6243696",
+            "from_size": 206833,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/tasknh-0.16.0.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "0c0beb026ccba78cff611db5b09f1b1259ede625bd11acf3a80a5a4ca121b456",
+            "to_size": 207952,
+            "url": "https://github.com/GTNewHorizons/TaskNH/releases/download/0.16.0/tasknh-0.16.0.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/mods/tasknh-0.16.0.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.74.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "4405133bb54ccf7c740ed29c6a4c559116d400b75d705e6c3d6e81eec97a283e",
+            "to_size": 67942261,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.74/gregtech-5.09.55.74.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/5cfd6e9493d134839c060c837ab145c70ece401e/.minecraft/mods/gregtech-5.09.55.74.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.72.jar",
+            "from_hash": "d1a4d6d55705cdd8e3a8e53bfbb51956b81d3641b431884369a97307336cc50f",
+            "from_size": 67924963,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
