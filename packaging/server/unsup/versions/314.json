@@ -1,0 +1,101 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "89a537f3a5d07fa4549d42f2a8551edc14612722a6a2d5a0a994ffc41f93dde8",
+            "from_size": 209,
+            "to_hash": "33c0b2b1d44144dadb21a1b1096fcf4bfa62dc35c94cface0cb7ac177f2b3756",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c011e1769958e3b35db30a206ea85a6d5a3e876b/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "552e6a2d65896a091a7069fcda6d4e0a279a6ba10aa80cea2cc5d136fb6b996d",
+            "from_size": 6289,
+            "to_hash": "755b504c9812f9cec4eb401e8e785dc5b3b74a8cab756ab745287b4b38b79b48",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c011e1769958e3b35db30a206ea85a6d5a3e876b/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.29-GTNH.jar",
+            "from_hash": "a584cc9b96f328f4819281ef16c0088ba270a70a9b82ed5eddb2cc48b683990e",
+            "from_size": 1901661,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.31-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "60564167ec25d82ebe8f0e25b3b265f4935a5824e4c6c2385fb1519c936ab501",
+            "to_size": 1903040,
+            "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.31-GTNH/NotEnoughItems-2.9.31-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c011e1769958e3b35db30a206ea85a6d5a3e876b/.minecraft/mods/NotEnoughItems-2.9.31-GTNH.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.25.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "d75da21601d83db5beab4b7f483c7e1094a0aaaa1c4326be04e9c57bbeab5679",
+            "to_size": 48448144,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.25/GTNewHorizonsCoreMod-2.10.25.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c011e1769958e3b35db30a206ea85a6d5a3e876b/.minecraft/mods/GTNewHorizonsCoreMod-2.10.25.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.24.jar",
+            "from_hash": "287dcf26ba0ec32083a858154f6f78a51647d9186bbe3b1440bf37895341cc39",
+            "from_size": 48448144,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/vendingmachine-0.5.5.jar",
+            "from_hash": "58d6102b20444ee20e796a6463a860e289b85accbaf81d28e8168f58c3dddd20",
+            "from_size": 2489122,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/guidenh/DefaultGuide.zip",
+            "from_hash": "88045cc499aa61f54151271288f28a0b21d881cebb98a367eb3117c7ddf3fc72",
+            "from_size": 46273099,
+            "to_hash": "cca0b7b2e56c9aab89012392193863fc692a2aae9617e463a39b05229cca350f",
+            "to_size": 46273291,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c011e1769958e3b35db30a206ea85a6d5a3e876b/.minecraft/config/guidenh/DefaultGuide.zip"
+        },
+        {
+            "path": "mods/vendingmachine-0.5.6.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f0e04924f0e50138aa853a2a82fd65065d6a6e94ecd39e39fd7b7fdddd4dfbca",
+            "to_size": 2489114,
+            "url": "https://github.com/GTNewHorizons/VendingMachine/releases/download/0.5.6/vendingmachine-0.5.6.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c011e1769958e3b35db30a206ea85a6d5a3e876b/.minecraft/mods/vendingmachine-0.5.6.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.77.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b1d0cf1799b17d92496d22604ad1fa57c5ce71829a7869890cc293b84563a1c2",
+            "to_size": 67942876,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.77/gregtech-5.09.55.77.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c011e1769958e3b35db30a206ea85a6d5a3e876b/.minecraft/mods/gregtech-5.09.55.77.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.74.jar",
+            "from_hash": "4405133bb54ccf7c740ed29c6a4c559116d400b75d705e6c3d6e81eec97a283e",
+            "from_size": 67942261,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
