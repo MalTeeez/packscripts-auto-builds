@@ -1633,12 +1633,12 @@
         }
     },
     "NotEnoughItems": {
-        "file_path": "./.minecraft/mods/NotEnoughItems-2.9.29-GTNH.jar",
+        "file_path": "./.minecraft/mods/NotEnoughItems-2.9.31-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.29-GTNH/NotEnoughItems-2.9.29-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.31-GTNH/NotEnoughItems-2.9.31-GTNH.jar",
         "notes": "",
         "wanted_by": [
             "beebetteratbees",
@@ -1664,14 +1664,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.9.29-GTNH",
+            "version": "2.9.31-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "a584cc9b96f328f4819281ef16c0088ba270a70a9b82ed5eddb2cc48b683990e"
+            "sha256_sum": "60564167ec25d82ebe8f0e25b3b265f4935a5824e4c6c2385fb1519c936ab501"
         }
     },
     "OilTweak": {
@@ -4060,12 +4060,12 @@
         }
     },
     "dreamcraft": {
-        "file_path": "./.minecraft/mods/GTNewHorizonsCoreMod-2.10.24.jar",
+        "file_path": "./.minecraft/mods/GTNewHorizonsCoreMod-2.10.25.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.24/GTNewHorizonsCoreMod-2.10.24.jar",
+        "source": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.25/GTNewHorizonsCoreMod-2.10.25.jar",
         "notes": "",
         "wanted_by": [
             "WitchingGadgets",
@@ -4080,14 +4080,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.10.24",
+            "version": "2.10.25",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "287dcf26ba0ec32083a858154f6f78a51647d9186bbe3b1440bf37895341cc39"
+            "sha256_sum": "d75da21601d83db5beab4b7f483c7e1094a0aaaa1c4326be04e9c57bbeab5679"
         }
     },
     "duradisplay": {
@@ -4468,12 +4468,12 @@
         }
     },
     "gregtech": {
-        "file_path": "./.minecraft/mods/gregtech-5.09.55.74.jar",
+        "file_path": "./.minecraft/mods/gregtech-5.09.55.77.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.74/gregtech-5.09.55.74.jar",
+        "source": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.77/gregtech-5.09.55.77.jar",
         "notes": "",
         "wanted_by": [
             "botanichorizons",
@@ -4543,14 +4543,14 @@
             "gtnhintergalactic"
         ],
         "update_state": {
-            "version": "5.09.55.74",
+            "version": "5.09.55.77",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "4405133bb54ccf7c740ed29c6a4c559116d400b75d705e6c3d6e81eec97a283e"
+            "sha256_sum": "b1d0cf1799b17d92496d22604ad1fa57c5ce71829a7869890cc293b84563a1c2"
         }
     },
     "gtnhcredits": {
@@ -6273,26 +6273,26 @@
         }
     },
     "vendingmachine": {
-        "file_path": "./.minecraft/mods/vendingmachine-0.5.5.jar",
+        "file_path": "./.minecraft/mods/vendingmachine-0.5.6.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/VendingMachine/releases/download/0.5.5/vendingmachine-0.5.5.jar",
+        "source": "https://github.com/GTNewHorizons/VendingMachine/releases/download/0.5.6/vendingmachine-0.5.6.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "0.5.5",
+            "version": "0.5.6",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "58d6102b20444ee20e796a6463a860e289b85accbaf81d28e8168f58c3dddd20"
+            "sha256_sum": "f0e04924f0e50138aa853a2a82fd65065d6a6e94ecd39e39fd7b7fdddd4dfbca"
         }
     },
     "visualprospecting": {
