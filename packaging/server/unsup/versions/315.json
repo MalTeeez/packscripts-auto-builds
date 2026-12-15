@@ -1,0 +1,172 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "33c0b2b1d44144dadb21a1b1096fcf4bfa62dc35c94cface0cb7ac177f2b3756",
+            "from_size": 209,
+            "to_hash": "e22e20453a28e07b76916d557bb26349cae9b196c7ed255d389070a197cf313c",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "755b504c9812f9cec4eb401e8e785dc5b3b74a8cab756ab745287b4b38b79b48",
+            "from_size": 6289,
+            "to_hash": "e58493624d03458643b69c9c5f28caa12b5885bca8a7ab53c67804338fa198c4",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/Botania-1.14.5-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "cd4b141726140438fb59cf5ba35d413ddedb26371a2f242c02cc8a68837bb94c",
+            "to_size": 16900735,
+            "url": "https://github.com/GTNewHorizons/Botania/releases/download/1.14.5-GTNH/Botania-1.14.5-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/Botania-1.14.5-GTNH.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.26.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "efe3c8a91efdc89178a5a0be3a54091ff0039cb3a62f2f967fcde4b40ee85e84",
+            "to_size": 48447875,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.26/GTNewHorizonsCoreMod-2.10.26.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/GTNewHorizonsCoreMod-2.10.26.jar"
+        },
+        {
+            "path": "mods/Botania-1.14.4-GTNH.jar",
+            "from_hash": "2b687aa931bea2662de3e8187cc3e06189fed91d60e31a148471a8e423d8783f",
+            "from_size": 16901239,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ThaumicTinkerer-2.13.7.jar",
+            "from_hash": "10b3d89b6ec85533b0b13c0840e1ae48ec102addf671f6b06d6fba2ff464a45c",
+            "from_size": 1984219,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.25.jar",
+            "from_hash": "d75da21601d83db5beab4b7f483c7e1094a0aaaa1c4326be04e9c57bbeab5679",
+            "from_size": 48448144,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.5-GTNH.jar",
+            "from_hash": "2c3f02d2fe6cb7c0222105ea36acab78ed626257f09e0ba469343c39fdd0a854",
+            "from_size": 19622234,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ThaumicTinkerer-2.13.8.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7e8a163c677ee9dce28cb13507ba6b904378a4f580d975aa13ad7cffdf7a63fd",
+            "to_size": 1984186,
+            "url": "https://github.com/GTNewHorizons/ThaumicTinkerer/releases/download/2.13.8/ThaumicTinkerer-2.13.8.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/ThaumicTinkerer-2.13.8.jar"
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.6-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "165cfe50f21a70c13162da732a25d674311d188b3febc39b7dfa890e6de15ade",
+            "to_size": 19627055,
+            "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.6-GTNH/HardcoreEnderExpansion-1.14.6-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/HardcoreEnderExpansion-1.14.6-GTNH.jar"
+        },
+        {
+            "path": "mods/WitchingGadgets-1.9.6-GTNH.jar",
+            "from_hash": "f190f6bc7dea8a2e080e01360b1348c1dddccff13b0c2b4c0bd9c7c2fe6f3b84",
+            "from_size": 3984746,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/WitchingGadgets-1.9.7-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "41473d129a5836ec2530cf90569b03596ef1c765ca88b22cac15d51bfec5edd3",
+            "to_size": 3984401,
+            "url": "https://github.com/GTNewHorizons/WitchingGadgets/releases/download/1.9.7-GTNH/WitchingGadgets-1.9.7-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/WitchingGadgets-1.9.7-GTNH.jar"
+        },
+        {
+            "path": "mods/guidenh-1.4.16.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "1d7cbb67d7889f305a861e81da3f6a5b3a1ad3caa143c99b86929861ee8a2c84",
+            "to_size": 33314491,
+            "url": "https://github.com/GTNewHorizons/GuideNH/releases/download/1.4.16/guidenh-1.4.16.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/guidenh-1.4.16.jar"
+        },
+        {
+            "path": "mods/mobsinfo-0.6.2.jar",
+            "from_hash": "852935f5d9e1de9d5f447446f35b8dab6867855d1df902854f6056fd9d94a29d",
+            "from_size": 493683,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/mobsinfo-0.6.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "2e741d6893fbf605f3b531779034a9386acd631134ff0d6105aa112017aaf5f1",
+            "to_size": 494205,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/mobsinfo-0.6.3.jar"
+        },
+        {
+            "path": "mods/nei-recipe-panels-1.0.2.jar",
+            "from_hash": "081a525f5f6de162cd47fbc5b8254d5f10ef8e3111f2874b9d64779ddcbee911",
+            "from_size": 160320,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/guidenh-1.4.15.jar",
+            "from_hash": "9e6d55d9256c89884e0e4d7f528b131e1160f594b64bd05f0831c1e66f8af5ee",
+            "from_size": 33314172,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/nei-recipe-panels-1.0.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "2e4594495cb8f423fe4a6f926a1c7b53cc9e499ff444082093138e9beffbf918",
+            "to_size": 157678,
+            "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels/releases/download/1.0.3/nei-recipe-panels-1.0.3.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/nei-recipe-panels-1.0.3.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.78.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "dcbf7751eca0afdde1e549f32cff7e21602410d90f79a9986ab2b816c967272f",
+            "to_size": 67933551,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.78/gregtech-5.09.55.78.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/e459d18d1d5e10ef9476d21f353b49de9137db00/.minecraft/mods/gregtech-5.09.55.78.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.77.jar",
+            "from_hash": "b1d0cf1799b17d92496d22604ad1fa57c5ce71829a7869890cc293b84563a1c2",
+            "from_size": 67942876,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
