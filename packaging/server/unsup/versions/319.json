@@ -1,0 +1,221 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "0abefc94c5d80d34da710703130db9a482b1aa9f8d153e5135568e559727fb0b",
+            "from_size": 6289,
+            "to_hash": "3b7be8aa74431fafcaaefbdbb047c52ee0d1fe87855b21b244db41e386717319",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "89c251f1b62f5dcd483df221fd13b3d378b32c9efa0041e4d78e704e3cdb10af",
+            "from_size": 209,
+            "to_hash": "95c1206979eb3a289a22a7ec54dc10c7de3db200812c1273cbb79a8f790ade59",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/enderio/EnderIO.cfg",
+            "from_hash": "560bbf71c6a0e2770ee57fe273b2ead43ced867c561d3ab1c66b14d8da47c028",
+            "from_size": 49868,
+            "to_hash": "b27c8c848f565f8e481c05559238c4a8f9fa863a3ec776140ba1071d6811339a",
+            "to_size": 49918,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/enderio/EnderIO.cfg"
+        },
+        {
+            "path": "mods/AFSU-1.4.0-GTNH.jar",
+            "from_hash": "a2fcf64b4932acfb13e27322125efde741b9217d6dfb29fedaed80b8f3292833",
+            "from_size": 50029,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/AFSU-1.4.1-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e091a7bd4d52d2ec270459a6768a6599cc2de7148f325c5651c397c74fa3b2f8",
+            "to_size": 50030,
+            "url": "https://github.com/GTNewHorizons/AFSU/releases/download/1.4.1-GTNH/AFSU-1.4.1-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/AFSU-1.4.1-GTNH.jar"
+        },
+        {
+            "path": "mods/EnderIO-2.11.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7cb9fad1c8ad88747c2d11eb3b8cdcf9f855c90d4da7a2849592429c9e1442aa",
+            "to_size": 4945339,
+            "url": "https://github.com/GTNewHorizons/EnderIO/releases/download/2.11.5/EnderIO-2.11.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/EnderIO-2.11.5.jar"
+        },
+        {
+            "path": "mods/EnderIO-2.11.4.jar",
+            "from_hash": "654c8a46f5814b37c15a5d51d437458ded7c507b9fd2f6d73b4a092493fc977f",
+            "from_size": 4945336,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/TwilightForest-2.8.10.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b7c62d06bfb20f6a91199ecdc7df5229329304712bb9efa4ad8884811c1e4b29",
+            "to_size": 6052452,
+            "url": "https://github.com/GTNewHorizons/twilightforest/releases/download/2.8.10/TwilightForest-2.8.10.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/TwilightForest-2.8.10.jar"
+        },
+        {
+            "path": "mods/adventurebackpack-1.5.3-GTNH.jar",
+            "from_hash": "1106ed1577bd4b25ce449640128c52956d34cc98204f2b8bd3aca7f84720200d",
+            "from_size": 3239551,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/TwilightForest-2.8.8.jar",
+            "from_hash": "5e7fdba10ad0528b16f5a575c3cf57b6059da1e52b36a762f4f5542c20f7f451",
+            "from_size": 5973574,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.6.jar",
+            "from_hash": "0a7c0f0db91e97f1700a5f511c972f60bd6c233642b4633021d9f5acdd0c4124",
+            "from_size": 171148,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.8.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "1cb870775459c7c04695cce0ce43dafa8aa6ac6d93c2e06ceb0acd9b8abee2ed",
+            "to_size": 210336,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.8/aspectrecipeindex-1.2.8.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/aspectrecipeindex-1.2.8.jar"
+        },
+        {
+            "path": "mods/adventurebackpack-1.5.4-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "762102915f4ec624bf3a99168f3f4e753a17f52f2a37f1df5c6c228eab06e46f",
+            "to_size": 3239550,
+            "url": "https://github.com/GTNewHorizons/AdventureBackpack2/releases/download/1.5.4-GTNH/adventurebackpack-1.5.4-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/adventurebackpack-1.5.4-GTNH.jar"
+        },
+        {
+            "path": "mods/backhand-1.9.0.jar",
+            "from_hash": "99be3af39c56435329faed554c1ad246b5d208afc17535ce06565ea4f6d03dd1",
+            "from_size": 154774,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/backhand-1.9.2.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e73c45a1e4457242422e639e21d47b3289bb4618849e9560c614837e71641eeb",
+            "to_size": 156850,
+            "url": "https://github.com/GTNewHorizons/Backhand/releases/download/1.9.2/backhand-1.9.2.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/backhand-1.9.2.jar"
+        },
+        {
+            "path": "mods/binnie-mods-2.7.4.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "25fe0aba115aa32e554a50875336c0fea04abfb15d74c629d4f17115d874e25a",
+            "to_size": 4258013,
+            "url": "https://github.com/GTNewHorizons/Binnie/releases/download/2.7.4/binnie-mods-2.7.4.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/binnie-mods-2.7.4.jar"
+        },
+        {
+            "path": "mods/binnie-mods-2.7.3.jar",
+            "from_hash": "18a083652d405b565b2d5cc03f288b2c1ade70199bb935b42b7d520141dd7ec8",
+            "from_size": 4258194,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.19.jar",
+            "from_hash": "c56186b940b71171c6e307032fc99a06063df9eb93b16e3ffd2b19d103ec7e72",
+            "from_size": 1518315,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.20.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "afc6ef5a7ec0f937c77d32c13aa791b976172e663e63bf376d4978f0ab86831e",
+            "to_size": 1518352,
+            "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.20/gtnhlib-0.12.20.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/gtnhlib-0.12.20.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.26.jar",
+            "from_hash": "942814a8bd4751e8fc45e1660dbda4721bfccbe3ed07287de77daaf3538d1ed7",
+            "from_size": 1360617,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "config/guidenh/DefaultGuide.zip",
+            "from_hash": "cca0b7b2e56c9aab89012392193863fc692a2aae9617e463a39b05229cca350f",
+            "from_size": 46273291,
+            "to_hash": "d958c21e687efa8a54d5e6335bf322bdf08b0cdba39f7f763caf1384755e00bf",
+            "to_size": 46273324,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/guidenh/DefaultGuide.zip"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.28.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "db840d31c8c33290a340e4c4860a6b289f385f50265ad0444b0f03c816a87995",
+            "to_size": 1363247,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.28/hodgepodge-2.8.28.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/hodgepodge-2.8.28.jar"
+        },
+        {
+            "path": "mods/vendingmachine-0.5.6.jar",
+            "from_hash": "f0e04924f0e50138aa853a2a82fd65065d6a6e94ecd39e39fd7b7fdddd4dfbca",
+            "from_size": 2489114,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/vendingmachine-1.0.0.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "c33e6c6b703ae5fa5edc2fcfa435d7b092ec3da5d88b657a94a4d5853f38dad8",
+            "to_size": 2489109,
+            "url": "https://github.com/GTNewHorizons/VendingMachine/releases/download/1.0.0/vendingmachine-1.0.0.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/vendingmachine-1.0.0.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.87.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "93d31b2e97d9746b37f37703d5f88c8b57b16f2f95fc12aa0dbdf2e9a6f9e107",
+            "to_size": 67952869,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.87/gregtech-5.09.55.87.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/gregtech-5.09.55.87.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.84.jar",
+            "from_hash": "5c0c2a47eed76781f5a08a5a62933bc451cd763fa7d7c3443b5ebdad44469584",
+            "from_size": 67857815,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}

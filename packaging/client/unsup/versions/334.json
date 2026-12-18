@@ -1,0 +1,893 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": ".minecraft/config/DreamCoreMod.properties",
+            "from_hash": "89c251f1b62f5dcd483df221fd13b3d378b32c9efa0041e4d78e704e3cdb10af",
+            "from_size": 209,
+            "to_hash": "95c1206979eb3a289a22a7ec54dc10c7de3db200812c1273cbb79a8f790ade59",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": ".minecraft/GregTech_zh_CN.lang",
+            "from_hash": "238019ae58ffbe44166418a0cb0f1d3901642510fb395176f5c202524f4eb5a1",
+            "from_size": 271466,
+            "to_hash": "8d8ed77232b7d4a3d21a328db72a5f1c4d2d0358aefdcfa23384328bba223b7d",
+            "to_size": 271577,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/GregTech_zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "0abefc94c5d80d34da710703130db9a482b1aa9f8d153e5135568e559727fb0b",
+            "from_size": 6289,
+            "to_hash": "3b7be8aa74431fafcaaefbdbb047c52ee0d1fe87855b21b244db41e386717319",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": ".minecraft/config/enderio/EnderIO.cfg",
+            "from_hash": "560bbf71c6a0e2770ee57fe273b2ead43ced867c561d3ab1c66b14d8da47c028",
+            "from_size": 49868,
+            "to_hash": "b27c8c848f565f8e481c05559238c4a8f9fa863a3ec776140ba1071d6811339a",
+            "to_size": 49918,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/enderio/EnderIO.cfg"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/de_DE.lang",
+            "from_hash": "1e9ceae4c8ccf0824e36d50a3665021a414c648d7c0640596c084333d840e885",
+            "from_size": 49701,
+            "to_hash": "9f656e7a19c584dcd84c19a0512ba0abb7d98764769cd0d230758b9289ecd30a",
+            "to_size": 50013,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/forceload/betterquesting/lang/zh_CN.lang",
+            "from_hash": "158aee3000c5351998fd5189e620c3154217642e0e2c387924e13f665d434d53",
+            "from_size": 2103778,
+            "to_hash": "0000f189764d3ef90780038a2d7d6ebfc71f9492d1085f7678ea28df671577e3",
+            "to_size": 2103793,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/forceload/betterquesting/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/es_ES.lang",
+            "from_hash": "1e9ceae4c8ccf0824e36d50a3665021a414c648d7c0640596c084333d840e885",
+            "from_size": 49701,
+            "to_hash": "9f656e7a19c584dcd84c19a0512ba0abb7d98764769cd0d230758b9289ecd30a",
+            "to_size": 50013,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/es_ES.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/ja_JP.lang",
+            "from_hash": "93d9df49a3ddfa1d5714873f614ff158862aeec1be9594b427df05d17988f090",
+            "from_size": 57728,
+            "to_hash": "36b4ec11996716991cbe2eb60f71561c09f256883fc044ecf102775e76c3f751",
+            "to_size": 58040,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/ko_KR.lang",
+            "from_hash": "1c1e2b7217fca61c746d717c54cca185fbad040b6dbb3d297dfa5a8e14215257",
+            "from_size": 53463,
+            "to_hash": "407300bcd6ee1d03fb6ed711895c9731f6176028da715337aa114bec542bd5f1",
+            "to_size": 53775,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/ko_KR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/pl_PL.lang",
+            "from_hash": "f67d877ec7dd95d476ecc8f0f99455eac324896af8ca4bdc211033fec7494f9b",
+            "from_size": 50506,
+            "to_hash": "eea6b3a6a8f5e8a3688ced4ad3cc51c7afcfeee4274e72c5c3583b871fe0e28b",
+            "to_size": 50818,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/pl_PL.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/pt_BR.lang",
+            "from_hash": "57436439a62345bcab88c7495f8d9036f816a1de144c754c3ac77d7540b2cabb",
+            "from_size": 57864,
+            "to_hash": "d43012d5b83e55395b54b40778a81b82ae7c1d7491e8f4dd50def717927adbb3",
+            "to_size": 58176,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/forceload/betterquesting/lang/ru_RU.lang",
+            "from_hash": "6005614ffde6299b4953982ae0c514823391ac33ecc3885b80c27dc9a2bb9ab6",
+            "from_size": 3393536,
+            "to_hash": "6c8a3d89e255f28f8df3c0a6f83df593f4c113d3795474200191e06f2d363b73",
+            "to_size": 3393550,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/forceload/betterquesting/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/ru_RU.lang",
+            "from_hash": "b639a6100b58ba192c0b6f1e46855c27c601758b05aa8c283b6e467439d0070e",
+            "from_size": 73278,
+            "to_hash": "065b0b668d8a86c264fdf6332f4bb6b06d7d3a550977c9ce64fbc3875fc5ee48",
+            "to_size": 73590,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Angelica[angelica]/lang/tr_TR.lang",
+            "from_hash": "28074358e4f65ac256d223cd22674323bab3346057f4e5651ca4c46be4682b43",
+            "from_size": 54866,
+            "to_hash": "375f7237093060f2d93e6bc11f37b5c8d58c81e1d9b1c2a8e829112f9afa781e",
+            "to_size": 55178,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Angelica%5Bangelica%5D/lang/tr_TR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Applied Energistics 2[ae2fc]/lang/ru_RU.lang",
+            "from_hash": "97344d1c4ee9fda680327b94d6d1a56b8601e637af2d6868d7b660f6bdfa44e6",
+            "from_size": 20587,
+            "to_hash": "01c9572149de5ac4cb8e7a3e9448c36f76a26640c37c09d75fcb3c4e56060ea8",
+            "to_size": 20577,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Applied%20Energistics%202%5Bae2fc%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Applied Energistics 2[ae2wct]/lang/de_DE.lang",
+            "from_hash": "8aaadb3130dea1165e46678e0e002104bc74e21bdb4db827caaf20cc038216a1",
+            "from_size": 3544,
+            "to_hash": "55ee88fa31c4cf3e115384c969d99852e6b0ed26a249c309141ce83d03362dfb",
+            "to_size": 3640,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Applied%20Energistics%202%5Bae2wct%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Applied Energistics 2[appliedenergistics2]/lang/ru_RU.lang",
+            "from_hash": "7038377cc217b789a8654c14dc6db2acdf78d56958fb8367c13067ded1767a05",
+            "from_size": 123153,
+            "to_hash": "8395abed2b1502c7868d3d24c2759293dc851bb5ced4aa4f1e9888d28af6489c",
+            "to_size": 123108,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Applied%20Energistics%202%5Bappliedenergistics2%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/BetterQuesting[betterquesting]/lang/pt_BR.lang",
+            "from_hash": "277d7f00a54dcfa0e270f4102ff73d3910541067f4277a12721573980845c236",
+            "from_size": 30081,
+            "to_hash": "0e869d86ae1dfbae336fb2d43b2a2dc30e19833651b3a54bdfe57c2098abf4b6",
+            "to_size": 30083,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/BetterQuesting%5Bbetterquesting%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/de_DE.lang",
+            "from_hash": "fac010bb650c1bb89399c2b6fec1dc355e3366cfcc57e3236295183a69e1d2c3",
+            "from_size": 22928,
+            "to_hash": "b3210080667135ee58c00781be822b16e4a01cbd9d55124fa340ad28efa1cf61",
+            "to_size": 22998,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/es_ES.lang",
+            "from_hash": "fac010bb650c1bb89399c2b6fec1dc355e3366cfcc57e3236295183a69e1d2c3",
+            "from_size": 22928,
+            "to_hash": "b3210080667135ee58c00781be822b16e4a01cbd9d55124fa340ad28efa1cf61",
+            "to_size": 22998,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/es_ES.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/ja_JP.lang",
+            "from_hash": "13345dbf92258c3967b0bb327e74a8c2ed5906650ed9a0b76d26a598aafa9c60",
+            "from_size": 25213,
+            "to_hash": "c3592bd45c979611b95c4cc3865c0c1fcbd39b128f0397c2e3924df8654659cc",
+            "to_size": 25283,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/ko_KR.lang",
+            "from_hash": "66dcf2a5eaca7232e6ff1dcf00b8c93a9eb8406e9d63a77daf343843af0a7ed5",
+            "from_size": 24360,
+            "to_hash": "131bd5c94add2fb895e001adc89eedcd508b83fff5446b225edb1f973c67036b",
+            "to_size": 24430,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/ko_KR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/pl_PL.lang",
+            "from_hash": "fac010bb650c1bb89399c2b6fec1dc355e3366cfcc57e3236295183a69e1d2c3",
+            "from_size": 22928,
+            "to_hash": "b3210080667135ee58c00781be822b16e4a01cbd9d55124fa340ad28efa1cf61",
+            "to_size": 22998,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/pl_PL.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/pt_BR.lang",
+            "from_hash": "7a42cb21d50c163142aef23e3e744164d424ed07132d7c7f600a99072b04f18b",
+            "from_size": 22938,
+            "to_hash": "0fd5700b388980a586a359fce839fdbb3a927b336cd43f7b2e8565f6f5ce2d07",
+            "to_size": 23008,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/ru_RU.lang",
+            "from_hash": "7455cea355d30a802a4cd86aca345c8b9331cb17433abbde4b1e90ed6033139b",
+            "from_size": 29549,
+            "to_hash": "373ae6239f7d6dc8b80782349723c4543b11ad4579669f6278325edacbb69506",
+            "to_size": 29619,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[binniecore]/lang/tr_TR.lang",
+            "from_hash": "25a9f9351ce3ce0cc5a6d8caad0791902890508b4f1515a6f7f3489a090de147",
+            "from_size": 23928,
+            "to_hash": "e5db06a49e8c6ee34a25daacca0bbde5b4233b86b224f593fcd04b2d9e06aacf",
+            "to_size": 23998,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bbinniecore%5D/lang/tr_TR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Binnie Core[genetics]/lang/de_DE.lang",
+            "from_hash": "1b67e78b4c292510c2be7ce75e4f0dae7040c7f5effb234000b2e932ab559be7",
+            "from_size": 16087,
+            "to_hash": "c08831fed0aab26bf08d47441e89cbd7d9587bc73dc379883b53584e0e4c0a5a",
+            "to_size": 16087,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Binnie%20Core%5Bgenetics%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Draconic Evolution[draconicevolution]/lang/zh_CN.lang",
+            "from_hash": "cc28ef3abb893858b442cc9c869025b5b3b23d4b5abca3f9acd15452a41d1a32",
+            "from_size": 38039,
+            "to_hash": "c607cb654b51837a4f2c518f6bfa79b532fc18efbf842ae90a6a97a1ff0b3cf3",
+            "to_size": 38039,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Draconic%20Evolution%5Bdraconicevolution%5D/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/de_DE.lang",
+            "from_hash": "8bfff9f07003134a0d7e9f3b626707e0bdab4ff5ce1c6d0e4f06bb76cc64d4a4",
+            "from_size": 113940,
+            "to_hash": "e793e65d0894f0ba02f0e8792c72d98ae4dad5fc118bfca661245b72b070a38e",
+            "to_size": 114048,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/es_ES.lang",
+            "from_hash": "50ec50464fb6ca448d5b063c50fc2510da002059c0b8f5a81a296fc1e822d9c5",
+            "from_size": 113994,
+            "to_hash": "d38aa26758a9f53867b33e15919f738e442109b515ec6812c922c68dd530023a",
+            "to_size": 114102,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/es_ES.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/ja_JP.lang",
+            "from_hash": "adb69860563bc03ea1116cf397fea0a1c3907ca0f5904f5c58e7058579435145",
+            "from_size": 136405,
+            "to_hash": "395f8df5b6265da4dcb63076a9ea2fa3a03fdc9c20ad058500700c12d6e6c1ec",
+            "to_size": 136513,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/ko_KR.lang",
+            "from_hash": "e4b1d9075082b7a7e09a9ca531849833c79e60ac58242c1fdbd4984695070cc5",
+            "from_size": 130081,
+            "to_hash": "4bbc6485b4aa3afc37e7b9567cd0504add8d383746d18848794cc38f7374134d",
+            "to_size": 130189,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/ko_KR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/pl_PL.lang",
+            "from_hash": "46a106f6d2604000280c5a12e7cbaa6b3acbcf17f24c3c0ed855d1675ddcca65",
+            "from_size": 113964,
+            "to_hash": "cf484fa630a70ed6dff69669d28532eb63bff5c269ea6fcac01e397b2cabae2d",
+            "to_size": 114072,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/pl_PL.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/pt_BR.lang",
+            "from_hash": "98e91cfe7195d3e09d1ea28ae388c69b54cc5c73ac9cc4d14d9b7ca1edc1273a",
+            "from_size": 114078,
+            "to_hash": "8171ed5b100151750a6496516fa114f3182cf49f30e4693c85f50add382a921f",
+            "to_size": 114186,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/ru_RU.lang",
+            "from_hash": "2b6a9e78b1d014c0708b7d0f0335ea43c6708fbe1fd8bf32b25f990722823f2c",
+            "from_size": 162103,
+            "to_hash": "ae50c110adc973f6143d7e98581113c278f090ee9cb65601e94eb986440c817a",
+            "to_size": 162211,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Et Futurum Requiem[etfuturum]/lang/tr_TR.lang",
+            "from_hash": "77b1e3555a1564a0aad848319872e7029357b4adfc72a39e4455de2da068d7de",
+            "from_size": 122734,
+            "to_hash": "86fbf4b881acfed5f82d07d268d97108a985375f3a052b654cce3d15c6bfee5e",
+            "to_size": 122842,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Et%20Futurum%20Requiem%5Betfuturum%5D/lang/tr_TR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Forbidden Magic[forbidden]/lang/zh_CN.lang",
+            "from_hash": "03bcf812c92297a573e0267d3488b4c0c45e360daafd184ea01cf712de3d5558",
+            "from_size": 40923,
+            "to_hash": "e5be39d83214be9d1720498c6b1559732f3bc4a049151ecd5a813595dbe64bfc",
+            "to_size": 40914,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Forbidden%20Magic%5Bforbidden%5D/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Forestry[forestry]/lang/pt_BR.lang",
+            "from_hash": "fcacfb1aacc1dc1def5e79a5cddec7e494b609c5f85fc578b402175b2df8fe83",
+            "from_size": 101026,
+            "to_hash": "d4197ff04dabd353866792460372e978ed7a51f1c18ccb20904d77bacd5868c6",
+            "to_size": 101820,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Forestry%5Bforestry%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/guidenh/DefaultGuide.zip",
+            "from_hash": "cca0b7b2e56c9aab89012392193863fc692a2aae9617e463a39b05229cca350f",
+            "from_size": 46273291,
+            "to_hash": "d958c21e687efa8a54d5e6335bf322bdf08b0cdba39f7f763caf1384755e00bf",
+            "to_size": 46273324,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/guidenh/DefaultGuide.zip"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[bartworks]/lang/ja_JP.lang",
+            "from_hash": "ecd92ef2713e466d74a0c90db5a9f553c0d3bdb92a4876b5ad0de35bd79621e3",
+            "from_size": 18364,
+            "to_hash": "36a5cdebbdc9d5f87009461014cc86aa9e3223a3d895aa797c1f85ff4de76b5f",
+            "to_size": 18357,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bbartworks%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/de_DE.lang",
+            "from_hash": "5d41c5e224a71a58ddc0e44d62ef51caba19386997796e709d25f4541f6519dc",
+            "from_size": 2615,
+            "to_hash": "2cb9e0a9b6364717354d32c490bec60b84318be68d21690f1c46c58819150229",
+            "to_size": 2688,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/es_ES.lang",
+            "from_hash": "5d41c5e224a71a58ddc0e44d62ef51caba19386997796e709d25f4541f6519dc",
+            "from_size": 2615,
+            "to_hash": "2cb9e0a9b6364717354d32c490bec60b84318be68d21690f1c46c58819150229",
+            "to_size": 2688,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/es_ES.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/ja_JP.lang",
+            "from_hash": "0d15e0b975b3cac37f3b353d698b5924ec79d3efe90a8ff96908245c9358a6a1",
+            "from_size": 2912,
+            "to_hash": "88b1c4131ca8a73ea91e5a34eab8477584ee2e5e6f28fcec39bddc85714ca5d4",
+            "to_size": 2988,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/ko_KR.lang",
+            "from_hash": "5d41c5e224a71a58ddc0e44d62ef51caba19386997796e709d25f4541f6519dc",
+            "from_size": 2615,
+            "to_hash": "2cb9e0a9b6364717354d32c490bec60b84318be68d21690f1c46c58819150229",
+            "to_size": 2688,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/ko_KR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/pl_PL.lang",
+            "from_hash": "5d41c5e224a71a58ddc0e44d62ef51caba19386997796e709d25f4541f6519dc",
+            "from_size": 2615,
+            "to_hash": "2cb9e0a9b6364717354d32c490bec60b84318be68d21690f1c46c58819150229",
+            "to_size": 2688,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/pl_PL.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/pt_BR.lang",
+            "from_hash": "5c0c04d49e14fccf22b99ce6a76c33e32abde9aad4ba60aa0c8bcd40e0e3f1c3",
+            "from_size": 2631,
+            "to_hash": "582a8ad7a70cfa4026ef310e3bee44515481ef712e20fa306f7c543bb97f285e",
+            "to_size": 2692,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/ru_RU.lang",
+            "from_hash": "98970ffc411746f8599b514292db4a98965c0ca9c36df9f050ec45e608a41add",
+            "from_size": 3672,
+            "to_hash": "0c5caa3565cbe0c6d69abefb011c7266091851adc0259a8805301bbc9a17549e",
+            "to_size": 3720,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[detravscannermod]/lang/tr_TR.lang",
+            "from_hash": "3f92ec60a171eb0529df36fbb229838acccdbf5b87cb2e4d0d2360acacc3ac1e",
+            "from_size": 2811,
+            "to_hash": "0175a375f722d76dc852e69fa73449d2adbfa135a06ff3c9202cc2d161f939d2",
+            "to_size": 2879,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bdetravscannermod%5D/lang/tr_TR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[goodgenerator]/lang/ja_JP.lang",
+            "from_hash": "1bbd6be72538f8973c60ee5718ab17d122e1bea7f3cbe519b925684ee5cda3f4",
+            "from_size": 33074,
+            "to_hash": "0ef6b7bbbc1b4bc84523048f6ee7d29e60b7db188d6af19632bb4fcfa537949f",
+            "to_size": 33088,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgoodgenerator%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/de_DE.lang",
+            "from_hash": "937c1cffd6c18a0afc13e33306c75289352bb3316752c54c400e84b51e84e380",
+            "from_size": 657651,
+            "to_hash": "88a4f7dff77c90c6bd994f05c125e631ed6e2164dce77b990e59e515f6cb4167",
+            "to_size": 657672,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/es_ES.lang",
+            "from_hash": "1090b6e470d98d9ee72d0b0941d9ffcf9e740b98ee92d91eb09c76f075ed0f17",
+            "from_size": 657840,
+            "to_hash": "352b7edf649bbae2ddc3755716ec676f83e2267fe599f162a2ed00f0ea3e5ff0",
+            "to_size": 657861,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/es_ES.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/ja_JP.lang",
+            "from_hash": "8117b01c1d77249c9f16715a9c1588f26b1f967d1794bded700796736391c36a",
+            "from_size": 743378,
+            "to_hash": "61ed648a719dbc5aa77a3b0b012607a7b751965bd4814f14bfd1628fa3ac923e",
+            "to_size": 743372,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/pt_BR.lang",
+            "from_hash": "f4d57a02e6f26f6b0c0675bc2cab755feed18552281c857070ac5f8fc98b5ab3",
+            "from_size": 673371,
+            "to_hash": "4737d641f9059931f594332f25384e07f7701e8459a871258503d630976c05d4",
+            "to_size": 676925,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/pl_PL.lang",
+            "from_hash": "4b727d569f76c520f4e485a1a69feaeb2e757d9ef7a1795d245aa1aee7d53691",
+            "from_size": 657788,
+            "to_hash": "ac7f760ab8523b458b444345d8933130ec20bdcf3ba927aba6bef4af2f3fdc09",
+            "to_size": 657809,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/pl_PL.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/ko_KR.lang",
+            "from_hash": "b1775f7826b703f14e2ece065fad03ef62c50dcaa5221a7587e35717e8a2c3d5",
+            "from_size": 734875,
+            "to_hash": "211cb319ad4c607c030d8a54f9b185d2f4e06c4ecce3d15997a054943e274fe9",
+            "to_size": 734896,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/ko_KR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/ru_RU.lang",
+            "from_hash": "c9fde349f15c7de33f4ad187dd8a6dfb78cf66850cdf4c81186fd7df79e011b6",
+            "from_size": 955201,
+            "to_hash": "6edc8ca523feeea2bdd3b117fcc8ab02cc5fceb853d2e62c17f7bc77c0c8f85d",
+            "to_size": 955222,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gregtech]/lang/tr_TR.lang",
+            "from_hash": "475bfcccac3dcb6b100bc39faa5454407e1b30a38ff4c4efab0ad16729ffef58",
+            "from_size": 694322,
+            "to_hash": "b4767017b4de4aa2c98b2fe3ff16d8dbbb4879636e19e48d06af47d37d29f7f8",
+            "to_size": 694342,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgregtech%5D/lang/tr_TR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/de_DE.lang",
+            "from_hash": "7aaef459c5b8dd8f2aeb435299019ca801061dd9f6aa24977e9175baaadd60d6",
+            "from_size": 3284,
+            "to_hash": "eaef36ab64c3c929d205d72bf7fc6dfba12ccf7551b04d96d39e60ef0bc776d9",
+            "to_size": 3298,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/de_DE.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/ja_JP.lang",
+            "from_hash": "5108779a664d8772a799c2d56cee41417ff2b87e00a29af20604ea311bd81ee3",
+            "from_size": 3679,
+            "to_hash": "3326415e75cefe860bd83d979accea1ddb6d18e72318efd0f6be3ed51dabe9e0",
+            "to_size": 3702,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/es_ES.lang",
+            "from_hash": "7aaef459c5b8dd8f2aeb435299019ca801061dd9f6aa24977e9175baaadd60d6",
+            "from_size": 3284,
+            "to_hash": "eaef36ab64c3c929d205d72bf7fc6dfba12ccf7551b04d96d39e60ef0bc776d9",
+            "to_size": 3298,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/es_ES.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/ko_KR.lang",
+            "from_hash": "b62b1692e9d294637323412814eb078d194bb94ef9987a28e2c9a1d9998fba38",
+            "from_size": 3566,
+            "to_hash": "1d531aaae08d5eb1593696f7a24ebab92dde5cf726031f2f54047bb728d5d8b0",
+            "to_size": 3589,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/ko_KR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/pl_PL.lang",
+            "from_hash": "7aaef459c5b8dd8f2aeb435299019ca801061dd9f6aa24977e9175baaadd60d6",
+            "from_size": 3284,
+            "to_hash": "eaef36ab64c3c929d205d72bf7fc6dfba12ccf7551b04d96d39e60ef0bc776d9",
+            "to_size": 3298,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/pl_PL.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/pt_BR.lang",
+            "from_hash": "5c39f29c1387371e48d47fa1a365ec08cba5a3164aeecac466f463590633abd6",
+            "from_size": 3477,
+            "to_hash": "d580e690520fa9163f4e5fc53efd0e54ea26d2e825369fbd482c050d6050a273",
+            "to_size": 3493,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/pt_BR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/ru_RU.lang",
+            "from_hash": "4017d05e749cc3e874cb9406074ac6761811b7542202b46481fab9e1a57e3e49",
+            "from_size": 4122,
+            "to_hash": "f314040dae4f26c10d5180fd39680ef5218b003f5cd0b09875c27f19c2de7dc8",
+            "to_size": 4128,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/ru_RU.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtneioreplugin]/lang/tr_TR.lang",
+            "from_hash": "499a834912ae9054056e228f4d2903c749dc5b8efea52322ffe4d93b16b5691e",
+            "from_size": 3446,
+            "to_hash": "2c7d4bc48001fd92ee64a16aac615ea0e4305349b5d1d5bf0ef051bad12178f5",
+            "to_size": 3466,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtneioreplugin%5D/lang/tr_TR.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[gtnhlanth]/lang/ja_JP.lang",
+            "from_hash": "61ae1ea6f059d752a0f68fd9983da0686925f931f5c50c00fcdfbcfd8bf69577",
+            "from_size": 11413,
+            "to_hash": "d397209dcf423109e49352039f7f845ba4c1f954503f2eccc491e211ded0a9b8",
+            "to_size": 11410,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bgtnhlanth%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[kekztech]/lang/ja_JP.lang",
+            "from_hash": "1b6c058b29136a3b5c848f091ef32f289f45d20846eb68993b5a3cdfdd1af423",
+            "from_size": 15331,
+            "to_hash": "5fbe889c907dc6a6841095e91f85130a051b6fa73d698e74995697d23d9939bf",
+            "to_size": 15325,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bkekztech%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[kubatech]/lang/ja_JP.lang",
+            "from_hash": "04e04eceeab9066d4fad9990f52327a8eca18edbcb877a8d22141e7fd423a17e",
+            "from_size": 24539,
+            "to_hash": "c2e12e7c9a7924eb11402c7418577ad9c5834ffa893da3414cc985352d2d6109",
+            "to_size": 24556,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bkubatech%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/GregTech[miscutils]/lang/ja_JP.lang",
+            "from_hash": "01f2c72acb6fa6d73c51dc13e62e0b10bf3cdb8b87211e436e477428b70a3f1b",
+            "from_size": 272727,
+            "to_hash": "98cb148b2befd150777ac1c6044604ebdbd029a009fc9ba7fe1cd5a38299d3a9",
+            "to_size": 272722,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/GregTech%5Bmiscutils%5D/lang/ja_JP.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Iguana Tinker Tweaks[iguanatweakstconstruct]/lang/zh_CN.lang",
+            "from_hash": "8529bf02ab55254eefad084c913295b83cced82d539a8c541eae1859c4d937a6",
+            "from_size": 12536,
+            "to_hash": "9864436d36ae03cf361c76917b8acc3dd734894e0527b23f9a64b62aa79e0f10",
+            "to_size": 12537,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Iguana%20Tinker%20Tweaks%5Biguanatweakstconstruct%5D/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Random Boubles[randomboubles]/lang/zh_CN.lang",
+            "from_hash": "7b9b36923ecc56db8b1ce555eb5d78d6e99383eb26b0ade5fb91433fc152b3c5",
+            "from_size": 17731,
+            "to_hash": "fe9702dbd79ed2a97579b5a69be6fa966565d518e7e950078585c00761915aa3",
+            "to_size": 17734,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Random%20Boubles%5Brandomboubles%5D/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Thaumcraft[thaumcraft]/lang/zh_CN.lang",
+            "from_hash": "4861a2dd1a0a7b07b85de916814c29bdaf0ef23e4f192117994150aab60943c9",
+            "from_size": 169547,
+            "to_hash": "2ab464be6c2401230634baea9d5e6839f18b6a6cd14adc6520c8e265e7b0df61",
+            "to_size": 169673,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Thaumcraft%5Bthaumcraft%5D/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Thaumic Exploration[thaumicexploration]/lang/zh_CN.lang",
+            "from_hash": "dc53685b96c36c10eb1559d2ea46ab1428ac2c4074c3da38e56fb9d0c1f5b6d7",
+            "from_size": 27422,
+            "to_hash": "57f0c1205ac17e8602760afb834aab90922f92d6349313b14420c688ed0a0b65",
+            "to_size": 27428,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Thaumic%20Exploration%5Bthaumicexploration%5D/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/Witching Gadgets[witchinggadgets]/lang/zh_CN.lang",
+            "from_hash": "ca45c70e6dbada990b9cfd453b1cb25a2d7976d557540cdff18a610a7cf78745",
+            "from_size": 63268,
+            "to_hash": "9bd3cec08c80c03215ec4c482a2edd76a985f5f0308fb241be41b6b3365a43d3",
+            "to_size": 63271,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/Witching%20Gadgets%5Bwitchinggadgets%5D/lang/zh_CN.lang"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/gregtech/lang/de_DE/tooltip/antimatter-generator.md",
+            "from_hash": "1f4a1028f9ba91245a4068577b4684b4a2ffc371a2137f6f28d5ca27a3519e2a",
+            "from_size": 1263,
+            "to_hash": "badaf058708e56beed1c097aa018ea6f0713f77985e42f9d8b3bcc3441dd28ea",
+            "to_size": 1198,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/gregtech/lang/de_DE/tooltip/antimatter-generator.md"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/gregtech/lang/es_ES/tooltip/antimatter-generator.md",
+            "from_hash": "1f4a1028f9ba91245a4068577b4684b4a2ffc371a2137f6f28d5ca27a3519e2a",
+            "from_size": 1263,
+            "to_hash": "badaf058708e56beed1c097aa018ea6f0713f77985e42f9d8b3bcc3441dd28ea",
+            "to_size": 1198,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/gregtech/lang/es_ES/tooltip/antimatter-generator.md"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/gregtech/lang/ja_JP/tooltip/antimatter-generator.md",
+            "from_hash": "1f4a1028f9ba91245a4068577b4684b4a2ffc371a2137f6f28d5ca27a3519e2a",
+            "from_size": 1263,
+            "to_hash": "badaf058708e56beed1c097aa018ea6f0713f77985e42f9d8b3bcc3441dd28ea",
+            "to_size": 1198,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/gregtech/lang/ja_JP/tooltip/antimatter-generator.md"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/gregtech/lang/pl_PL/tooltip/antimatter-generator.md",
+            "from_hash": "1f4a1028f9ba91245a4068577b4684b4a2ffc371a2137f6f28d5ca27a3519e2a",
+            "from_size": 1263,
+            "to_hash": "badaf058708e56beed1c097aa018ea6f0713f77985e42f9d8b3bcc3441dd28ea",
+            "to_size": 1198,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/gregtech/lang/pl_PL/tooltip/antimatter-generator.md"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/gregtech/lang/pt_BR/tooltip/antimatter-generator.md",
+            "from_hash": "1f4a1028f9ba91245a4068577b4684b4a2ffc371a2137f6f28d5ca27a3519e2a",
+            "from_size": 1263,
+            "to_hash": "badaf058708e56beed1c097aa018ea6f0713f77985e42f9d8b3bcc3441dd28ea",
+            "to_size": 1198,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/gregtech/lang/pt_BR/tooltip/antimatter-generator.md"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/gregtech/lang/ru_RU/tooltip/so-fuel-cell-mk1.md",
+            "from_hash": "a91c97dbebb9ecf6e5b8792fa6aca1868594f2fa1fbd0faa33f6f860d4eea235",
+            "from_size": 661,
+            "to_hash": "cbeffa716f5d732ccfc121fd5587bb7fc4c46a60904e1bfc35515a4d8ecbc953",
+            "to_size": 597,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/gregtech/lang/ru_RU/tooltip/so-fuel-cell-mk1.md"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/gregtech/lang/ru_RU/tooltip/so-fuel-cell-mk2.md",
+            "from_hash": "0515a5540b81b453b706fea6dead3ea05c74494266cb20636a257f6125f4088c",
+            "from_size": 845,
+            "to_hash": "bc505c0f7b6714bc96c2c3a89a137d9180f92c9009dac6d158afc6c2d9098dda",
+            "to_size": 769,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/gregtech/lang/ru_RU/tooltip/so-fuel-cell-mk2.md"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/mainmenu/version.txt",
+            "from_hash": "2d29d0eb38218b5490f42f2895eceaf565cecb6fb5b1b190ecbfb36a5249c835",
+            "from_size": 36,
+            "to_hash": "5c5dc348b9a9e1996f290ecf3a4056b715924edaea3621beff65a5287edf298e",
+            "to_size": 36,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/config/txloader/load/mainmenu/version.txt"
+        },
+        {
+            "path": ".minecraft/mods/AFSU-1.4.0-GTNH.jar",
+            "from_hash": "a2fcf64b4932acfb13e27322125efde741b9217d6dfb29fedaed80b8f3292833",
+            "from_size": 50029,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/AFSU-1.4.1-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e091a7bd4d52d2ec270459a6768a6599cc2de7148f325c5651c397c74fa3b2f8",
+            "to_size": 50030,
+            "url": "https://github.com/GTNewHorizons/AFSU/releases/download/1.4.1-GTNH/AFSU-1.4.1-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/AFSU-1.4.1-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/EnderIO-2.11.4.jar",
+            "from_hash": "654c8a46f5814b37c15a5d51d437458ded7c507b9fd2f6d73b4a092493fc977f",
+            "from_size": 4945336,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/EnderIO-2.11.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7cb9fad1c8ad88747c2d11eb3b8cdcf9f855c90d4da7a2849592429c9e1442aa",
+            "to_size": 4945339,
+            "url": "https://github.com/GTNewHorizons/EnderIO/releases/download/2.11.5/EnderIO-2.11.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/EnderIO-2.11.5.jar"
+        },
+        {
+            "path": ".minecraft/mods/TwilightForest-2.8.10.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "b7c62d06bfb20f6a91199ecdc7df5229329304712bb9efa4ad8884811c1e4b29",
+            "to_size": 6052452,
+            "url": "https://github.com/GTNewHorizons/twilightforest/releases/download/2.8.10/TwilightForest-2.8.10.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/TwilightForest-2.8.10.jar"
+        },
+        {
+            "path": ".minecraft/mods/aspectrecipeindex-1.2.6.jar",
+            "from_hash": "0a7c0f0db91e97f1700a5f511c972f60bd6c233642b4633021d9f5acdd0c4124",
+            "from_size": 171148,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/TwilightForest-2.8.8.jar",
+            "from_hash": "5e7fdba10ad0528b16f5a575c3cf57b6059da1e52b36a762f4f5542c20f7f451",
+            "from_size": 5973574,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/adventurebackpack-1.5.4-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "762102915f4ec624bf3a99168f3f4e753a17f52f2a37f1df5c6c228eab06e46f",
+            "to_size": 3239550,
+            "url": "https://github.com/GTNewHorizons/AdventureBackpack2/releases/download/1.5.4-GTNH/adventurebackpack-1.5.4-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/adventurebackpack-1.5.4-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/aspectrecipeindex-1.2.8.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "1cb870775459c7c04695cce0ce43dafa8aa6ac6d93c2e06ceb0acd9b8abee2ed",
+            "to_size": 210336,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.8/aspectrecipeindex-1.2.8.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/aspectrecipeindex-1.2.8.jar"
+        },
+        {
+            "path": ".minecraft/mods/backhand-1.9.2.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e73c45a1e4457242422e639e21d47b3289bb4618849e9560c614837e71641eeb",
+            "to_size": 156850,
+            "url": "https://github.com/GTNewHorizons/Backhand/releases/download/1.9.2/backhand-1.9.2.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/backhand-1.9.2.jar"
+        },
+        {
+            "path": ".minecraft/mods/adventurebackpack-1.5.3-GTNH.jar",
+            "from_hash": "1106ed1577bd4b25ce449640128c52956d34cc98204f2b8bd3aca7f84720200d",
+            "from_size": 3239551,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/backhand-1.9.0.jar",
+            "from_hash": "99be3af39c56435329faed554c1ad246b5d208afc17535ce06565ea4f6d03dd1",
+            "from_size": 154774,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/chromatictooltipscompat-1.1.10-GTNH.jar",
+            "from_hash": "9faf11bc9ef1bd22fd263b67848d7121ed1765efda58ea582acdf6af7227aa54",
+            "from_size": 150372,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/chromatictooltipscompat-1.1.11-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "1ef549ab02c2c6f1e25bf47b1e61e4ce38931b3d1902165f436be783f1c9c1ef",
+            "to_size": 150173,
+            "url": "https://github.com/GTNewHorizons/ChromaticTooltipsCompat/releases/download/1.1.11-GTNH/chromatictooltipscompat-1.1.11-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/chromatictooltipscompat-1.1.11-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/dashboard-1.0.32.jar",
+            "from_hash": "570cafeb52e25e4eabb355f32083b033f3a86cfd7ea454af036ec172c57ca921",
+            "from_size": 1893784,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/binnie-mods-2.7.3.jar",
+            "from_hash": "18a083652d405b565b2d5cc03f288b2c1ade70199bb935b42b7d520141dd7ec8",
+            "from_size": 4258194,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/binnie-mods-2.7.4.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "25fe0aba115aa32e554a50875336c0fea04abfb15d74c629d4f17115d874e25a",
+            "to_size": 4258013,
+            "url": "https://github.com/GTNewHorizons/Binnie/releases/download/2.7.4/binnie-mods-2.7.4.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/binnie-mods-2.7.4.jar"
+        },
+        {
+            "path": ".minecraft/mods/dashboard-1.0.33.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "495f22331801d0e633bb1ff9022959f82fab2a8e56a03c60a74b4f88acbb7182",
+            "to_size": 1893738,
+            "url": "https://github.com/GTNewHorizons/Dashboard/releases/download/1.0.33/dashboard-1.0.33.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/dashboard-1.0.33.jar"
+        },
+        {
+            "path": ".minecraft/mods/gtnhlib-0.12.19.jar",
+            "from_hash": "c56186b940b71171c6e307032fc99a06063df9eb93b16e3ffd2b19d103ec7e72",
+            "from_size": 1518315,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/gtnhlib-0.12.20.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "afc6ef5a7ec0f937c77d32c13aa791b976172e663e63bf376d4978f0ab86831e",
+            "to_size": 1518352,
+            "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.20/gtnhlib-0.12.20.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/gtnhlib-0.12.20.jar"
+        },
+        {
+            "path": ".minecraft/mods/hodgepodge-2.8.26.jar",
+            "from_hash": "942814a8bd4751e8fc45e1660dbda4721bfccbe3ed07287de77daaf3538d1ed7",
+            "from_size": 1360617,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/hodgepodge-2.8.28.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "db840d31c8c33290a340e4c4860a6b289f385f50265ad0444b0f03c816a87995",
+            "to_size": 1363247,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.28/hodgepodge-2.8.28.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/hodgepodge-2.8.28.jar"
+        },
+        {
+            "path": ".minecraft/mods/plannh-0.4.0.jar",
+            "from_hash": "7f9dd2077e12d18159e392dd5577113ba98ceb6bd374ce70e114178e0a855a3a",
+            "from_size": 14931401,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/plannh-0.5.0.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f75141b73375864bc6280feb1c3a911c07fbe7fc726e2f14859d90a54400d4ae",
+            "to_size": 15031097,
+            "url": "https://github.com/GTNewHorizons/PlanNH/releases/download/0.5.0/plannh-0.5.0.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/plannh-0.5.0.jar"
+        },
+        {
+            "path": ".minecraft/mods/vendingmachine-0.5.6.jar",
+            "from_hash": "f0e04924f0e50138aa853a2a82fd65065d6a6e94ecd39e39fd7b7fdddd4dfbca",
+            "from_size": 2489114,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/vendingmachine-1.0.0.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "c33e6c6b703ae5fa5edc2fcfa435d7b092ec3da5d88b657a94a4d5853f38dad8",
+            "to_size": 2489109,
+            "url": "https://github.com/GTNewHorizons/VendingMachine/releases/download/1.0.0/vendingmachine-1.0.0.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/vendingmachine-1.0.0.jar"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.87.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "93d31b2e97d9746b37f37703d5f88c8b57b16f2f95fc12aa0dbdf2e9a6f9e107",
+            "to_size": 67952869,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.87/gregtech-5.09.55.87.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/c1924278587552a05fa235188870c792b319ec92/.minecraft/mods/gregtech-5.09.55.87.jar"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.84.jar",
+            "from_hash": "5c0c2a47eed76781f5a08a5a62933bc451cd763fa7d7c3443b5ebdad44469584",
+            "from_size": 67857815,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
