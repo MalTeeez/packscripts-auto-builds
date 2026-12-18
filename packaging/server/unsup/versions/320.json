@@ -1,0 +1,45 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "95c1206979eb3a289a22a7ec54dc10c7de3db200812c1273cbb79a8f790ade59",
+            "from_size": 209,
+            "to_hash": "c4484e106c9d568c5b89b4b174e2bbc32d0a9989c39292c91f374d44ebf36306",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4304bef6837344afa01906325871f122a1d9efed/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "3b7be8aa74431fafcaaefbdbb047c52ee0d1fe87855b21b244db41e386717319",
+            "from_size": 6289,
+            "to_hash": "908953bbfaec5d3161bc5220abb412c57eacb0079f7036471adc2b88d703b074",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4304bef6837344afa01906325871f122a1d9efed/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.8.jar",
+            "from_hash": "1cb870775459c7c04695cce0ce43dafa8aa6ac6d93c2e06ceb0acd9b8abee2ed",
+            "from_size": 210336,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.9.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "2aee118549bc6acb974cd0f3eb7fc1bf2e6eb367e5525d52fca19aa495891b9b",
+            "to_size": 214554,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.9/aspectrecipeindex-1.2.9.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/4304bef6837344afa01906325871f122a1d9efed/.minecraft/mods/aspectrecipeindex-1.2.9.jar"
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
