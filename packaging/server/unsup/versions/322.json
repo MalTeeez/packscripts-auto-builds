@@ -1,0 +1,93 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/ArchitectureCraft.cfg",
+            "from_hash": "50de4fae19e8862ace10fd6ea5db7a53c70b7354dd339d1863e48ed49e946e91",
+            "from_size": 1040,
+            "to_hash": "7ed2196398721c4aa8086f0d193a0caec9f7a32a04aac19b8fb1b855a55ed3ca",
+            "to_size": 1081,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8dff88153b9eed0f6a19357517f7606512e4bd33/.minecraft/config/ArchitectureCraft.cfg"
+        },
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "2141c35efe91663a57bc40b64c04d5187e0a1cd63a58c3c0f7b7d8b9a377659b",
+            "from_size": 209,
+            "to_hash": "a39443f985dce7c0d902e53f56c3850094ca5692c50833f4790c72875e24c63f",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8dff88153b9eed0f6a19357517f7606512e4bd33/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "94c05f1567994d4b9c09905eced4970910d717f721307f08a522bb38340db8f9",
+            "from_size": 6289,
+            "to_hash": "00ee4a37ce932f85a2ae15378f00818d050953a113e97f910e9e3107b0e6d958",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8dff88153b9eed0f6a19357517f7606512e4bd33/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.32-GTNH.jar",
+            "from_hash": "3399e9db02cb0e655c35ff4e8fe305449fa73a8a8a8afc0a41aaf717ef9ecec0",
+            "from_size": 1900516,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.10.jar",
+            "from_hash": "ddc959ccd1d99ccad6164143206dbed0c8f2362be2c0a17563993e7bc3382fdc",
+            "from_size": 225978,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.33-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "0fe1812f0d6664511f55b2b531aa4766eee6f5c44138fedebfbddf8b5f711035",
+            "to_size": 1902720,
+            "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.33-GTNH/NotEnoughItems-2.9.33-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8dff88153b9eed0f6a19357517f7606512e4bd33/.minecraft/mods/NotEnoughItems-2.9.33-GTNH.jar"
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.11.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "46ebf3095df8410ea70a0d7d2cde3f232cec70cdeae93852b1f16ccf32a77891",
+            "to_size": 236984,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.11/aspectrecipeindex-1.2.11.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8dff88153b9eed0f6a19357517f7606512e4bd33/.minecraft/mods/aspectrecipeindex-1.2.11.jar"
+        },
+        {
+            "path": "serverutilities/serverutilities.cfg",
+            "from_hash": "e14e90734cca0edf25072f07c45ae415e21260753893af01bf63584ed1a96468",
+            "from_size": 21072,
+            "to_hash": "d221fdce972781bf1b2a484f55a7a5ddbf43ebb9187438f745e62a84d73a4956",
+            "to_size": 21021,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8dff88153b9eed0f6a19357517f7606512e4bd33/.minecraft/serverutilities/serverutilities.cfg"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.88.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "ed840ca073e17ff0840aa74574a1e768ed74daa7709b23a12b4ed283b5ad2cb8",
+            "to_size": 67955844,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.88/gregtech-5.09.55.88.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8dff88153b9eed0f6a19357517f7606512e4bd33/.minecraft/mods/gregtech-5.09.55.88.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.87.jar",
+            "from_hash": "93d31b2e97d9746b37f37703d5f88c8b57b16f2f95fc12aa0dbdf2e9a6f9e107",
+            "from_size": 67952869,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
