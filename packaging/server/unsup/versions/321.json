@@ -1,0 +1,92 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "c4484e106c9d568c5b89b4b174e2bbc32d0a9989c39292c91f374d44ebf36306",
+            "from_size": 209,
+            "to_hash": "2141c35efe91663a57bc40b64c04d5187e0a1cd63a58c3c0f7b7d8b9a377659b",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/7984008a4a489e770a574bb846549ce6adb3ac17/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "908953bbfaec5d3161bc5220abb412c57eacb0079f7036471adc2b88d703b074",
+            "from_size": 6289,
+            "to_hash": "94c05f1567994d4b9c09905eced4970910d717f721307f08a522bb38340db8f9",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/7984008a4a489e770a574bb846549ce6adb3ac17/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/CodeChickenCore-1.5.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "95f40043e641c6a68b0055b11df956c3e10770f50a79d7a80fd83a065ec80594",
+            "to_size": 454500,
+            "url": "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.5.3/CodeChickenCore-1.5.3.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/7984008a4a489e770a574bb846549ce6adb3ac17/.minecraft/mods/CodeChickenCore-1.5.3.jar"
+        },
+        {
+            "path": "mods/CodeChickenCore-1.5.2.jar",
+            "from_hash": "e392627e5850388e137d59e0695a3d98dc7a36e8f0001b7732fa489d94438193",
+            "from_size": 454335,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.10.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "ddc959ccd1d99ccad6164143206dbed0c8f2362be2c0a17563993e7bc3382fdc",
+            "to_size": 225978,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.10/aspectrecipeindex-1.2.10.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/7984008a4a489e770a574bb846549ce6adb3ac17/.minecraft/mods/aspectrecipeindex-1.2.10.jar"
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.9.jar",
+            "from_hash": "2aee118549bc6acb974cd0f3eb7fc1bf2e6eb367e5525d52fca19aa495891b9b",
+            "from_size": 214554,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.20.jar",
+            "from_hash": "afc6ef5a7ec0f937c77d32c13aa791b976172e663e63bf376d4978f0ab86831e",
+            "from_size": 1518352,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.21.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7e26774f66957a9f313097f330abde28a07f1fea810df4879a7803be9d2575ca",
+            "to_size": 1518364,
+            "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.21/gtnhlib-0.12.21.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/7984008a4a489e770a574bb846549ce6adb3ac17/.minecraft/mods/gtnhlib-0.12.21.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.27.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "79fb414265795c27d53308b5e6a87fd5ae57484a4a4df043c7ab069666e286ec",
+            "to_size": 8091603,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/7984008a4a489e770a574bb846549ce6adb3ac17/.minecraft/mods/appliedenergistics2-1.0.27.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.26.jar",
+            "from_hash": "519cbd4bfe0f0e3da54cf0563b26c931b4a4449a53b2beded1246a5e340aab40",
+            "from_size": 8080643,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.1",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.1"
+    }
+}
