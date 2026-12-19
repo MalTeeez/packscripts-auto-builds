@@ -566,12 +566,12 @@
         }
     },
     "CodeChickenCore": {
-        "file_path": "./.minecraft/mods/CodeChickenCore-1.5.2.jar",
+        "file_path": "./.minecraft/mods/CodeChickenCore-1.5.3.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.5.2/CodeChickenCore-1.5.2.jar",
+        "source": "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.5.3/CodeChickenCore-1.5.3.jar",
         "notes": "",
         "wanted_by": [
             "adventurebackpack",
@@ -587,14 +587,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.5.2",
+            "version": "1.5.3",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "e392627e5850388e137d59e0695a3d98dc7a36e8f0001b7732fa489d94438193"
+            "sha256_sum": "95f40043e641c6a68b0055b11df956c3e10770f50a79d7a80fd83a065ec80594"
         }
     },
     "DraconicEvolution": {
@@ -3075,7 +3075,7 @@
         }
     },
     "appliedenergistics2": {
-        "file_path": "./.minecraft/mods/appliedenergistics2-1.0.26.jar",
+        "file_path": "./.minecraft/mods/appliedenergistics2-1.0.27.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
@@ -3106,14 +3106,14 @@
             "betterp2p"
         ],
         "update_state": {
-            "version": "1.0.26",
+            "version": "1.0.27",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "519cbd4bfe0f0e3da54cf0563b26c931b4a4449a53b2beded1246a5e340aab40"
+            "sha256_sum": "79fb414265795c27d53308b5e6a87fd5ae57484a4a4df043c7ab069666e286ec"
         }
     },
     "archaicfix": {
@@ -3168,12 +3168,12 @@
         }
     },
     "aspectrecipeindex": {
-        "file_path": "./.minecraft/mods/aspectrecipeindex-1.2.9.jar",
+        "file_path": "./.minecraft/mods/aspectrecipeindex-1.2.10.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.9/aspectrecipeindex-1.2.9.jar",
+        "source": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.10/aspectrecipeindex-1.2.10.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [
@@ -3186,14 +3186,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.2.9",
+            "version": "1.2.10",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "2aee118549bc6acb974cd0f3eb7fc1bf2e6eb367e5525d52fca19aa495891b9b"
+            "sha256_sum": "ddc959ccd1d99ccad6164143206dbed0c8f2362be2c0a17563993e7bc3382fdc"
         }
     },
     "avaritiaddons": {
@@ -3367,25 +3367,27 @@
         }
     },
     "betterloadingscreen": {
-        "file_path": "./.minecraft/mods/betterloadingscreen-1.8.0-GTNH.jar",
+        "file_path": "./.minecraft/mods/betterloadingscreen-1.8.1-GTNH.jar",
         "tags": [
             "SIDE.CLIENT"
         ],
-        "source": "https://github.com/GTNewHorizons/BetterLoadingScreen/releases/download/1.8.0-GTNH/betterloadingscreen-1.8.0-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/BetterLoadingScreen/releases/download/1.8.1-GTNH/betterloadingscreen-1.8.1-GTNH.jar",
         "notes": "",
         "wanted_by": [],
-        "wants": [],
+        "wants": [
+            "gtnhlib"
+        ],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.8.0-GTNH",
+            "version": "1.8.1-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "fde114fa7e1f71a76e686b64af735ba3e199bb7676e0fefe3f08f50dfaf09624"
+            "sha256_sum": "9109c016296e189deef8894e16ff9f47685494d4d819f4c5874f520d29835a65"
         }
     },
     "betterquesting": {
@@ -4599,12 +4601,12 @@
         }
     },
     "gtnhlib": {
-        "file_path": "./.minecraft/mods/gtnhlib-0.12.20.jar",
+        "file_path": "./.minecraft/mods/gtnhlib-0.12.21.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.20/gtnhlib-0.12.20.jar",
+        "source": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.21/gtnhlib-0.12.21.jar",
         "notes": "",
         "wanted_by": [
             "ae2stuff",
@@ -4664,20 +4666,21 @@
             "dashboard",
             "tempora",
             "nei-recipe-panels",
-            "compactkineticgenerators"
+            "compactkineticgenerators",
+            "betterloadingscreen"
         ],
         "wants": [],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "0.12.20",
+            "version": "0.12.21",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "afc6ef5a7ec0f937c77d32c13aa791b976172e663e63bf376d4978f0ab86831e"
+            "sha256_sum": "7e26774f66957a9f313097f330abde28a07f1fea810df4879a7803be9d2575ca"
         }
     },
     "gtnhtcwands": {
