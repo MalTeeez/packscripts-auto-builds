@@ -1,0 +1,204 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "00ee4a37ce932f85a2ae15378f00818d050953a113e97f910e9e3107b0e6d958",
+            "from_size": 6289,
+            "to_hash": "534ad7b06bda880942f4cbbb0e84c0c88afae0db075ed251c0b7b702f7bed2d1",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "a39443f985dce7c0d902e53f56c3850094ca5692c50833f4790c72875e24c63f",
+            "from_size": 209,
+            "to_hash": "a81171dfab4baea196f7266d17693bdd3296fd068715d24d0474bfccea918b70",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests.json.gz",
+            "from_hash": "9f6886bf62c69bbb82ff5d11af1f7470854f91b9a8087984a53285184095154d",
+            "from_size": 1297369,
+            "to_hash": "84a5d108339890cb0f6d978eab612543d52acaf8883df9979f5ebd78287fe062",
+            "to_size": 1298957,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/config/betterquesting/DefaultQuests.json.gz"
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.33-GTNH.jar",
+            "from_hash": "0fe1812f0d6664511f55b2b531aa4766eee6f5c44138fedebfbddf8b5f711035",
+            "from_size": 1902720,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.35-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f6831be7a6110aab68801066ae13e413cd6b41c2c7a258ff72281061486fad42",
+            "to_size": 1906800,
+            "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.35-GTNH/NotEnoughItems-2.9.35-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/NotEnoughItems-2.9.35-GTNH.jar"
+        },
+        {
+            "path": "mods/SpecialMobs-3.8.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "053ecb1ce0fde5664c62ea562221283b20a7e200c7aabc95c2d399aa6e30beca",
+            "to_size": 1097080,
+            "url": "https://github.com/GTNewHorizons/SpecialMobs/releases/download/3.8.3/SpecialMobs-3.8.3.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/SpecialMobs-3.8.3.jar"
+        },
+        {
+            "path": "mods/SpecialMobs-3.8.2.jar",
+            "from_hash": "9075fc6848c40d61d080d97ea24107eeac785b41f0b8b52101de3436aac01e9b",
+            "from_size": 1096873,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.27.jar",
+            "from_hash": "79fb414265795c27d53308b5e6a87fd5ae57484a4a4df043c7ab069666e286ec",
+            "from_size": 8091603,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.28.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "730ed3b41d9a165f24529743a4e23dc34908d7a73b9a659fdaf813eab2beb97d",
+            "to_size": 48447877,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.28/GTNewHorizonsCoreMod-2.10.28.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/GTNewHorizonsCoreMod-2.10.28.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.28.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "85e170adfe38e431030152cbe6393c62c253647d172c6ee7965b485a34811395",
+            "to_size": 8106185,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/appliedenergistics2-1.0.28.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.26.jar",
+            "from_hash": "efe3c8a91efdc89178a5a0be3a54091ff0039cb3a62f2f967fcde4b40ee85e84",
+            "from_size": 48447875,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/liquidlogged-0.3.0.jar",
+            "from_hash": "0647d145b5ea8fb9efae55645d187fe4973b21e0151f1e6069824a30c20a1f07",
+            "from_size": 108508,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/liquidlogged-0.3.1.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "0264a61c79294d4faca4358ef27fefd1b513a2eab668a2261ce5db0c1b45ab4e",
+            "to_size": 108696,
+            "url": "https://github.com/GTNewHorizons/LiquidLogged/releases/download/0.3.1/liquidlogged-0.3.1.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/liquidlogged-0.3.1.jar"
+        },
+        {
+            "path": "mods/littletiles-1.7.15.jar",
+            "from_hash": "79d46e06eabfa0066817cf70fd7266ff4c73c9076febec12544234c1970f37b3",
+            "from_size": 884872,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/littletiles-1.7.16.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "a7412b5337ff0305070eefd20a696d9e52578e255c7f67903e16de66597278c3",
+            "to_size": 884959,
+            "url": "https://github.com/GTNewHorizons/LittleTiles/releases/download/1.7.16/littletiles-1.7.16.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/littletiles-1.7.16.jar"
+        },
+        {
+            "path": "mods/lwjgl3ify-3.1.1.jar",
+            "from_hash": "3ff9690475bf08def34eeb19a0224314fa52953bdd9b19097a9b940601ce0645",
+            "from_size": 8284429,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/lwjgl3ify-3.1.2.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "748712cbaa2e3ba10a14a853bc961758e3939d8c3a7f7c2f92f3010b3083687e",
+            "to_size": 8284562,
+            "url": "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.1.2/lwjgl3ify-3.1.2.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/lwjgl3ify-3.1.2.jar"
+        },
+        {
+            "path": "mods/salisarcana-1.1.72-GTNH.jar",
+            "from_hash": "14a2340abf0dc9ab9e6eb691f30148b3726503825da8155c82bb45666e815ce8",
+            "from_size": 747925,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/salisarcana-1.1.74-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "806d6ef5faa7881e34b33411cea64dcf9bf9cf05300e453b250b00583e92d250",
+            "to_size": 749643,
+            "url": "https://github.com/GTNewHorizons/Salis-Arcana/releases/download/1.1.74-GTNH/salisarcana-1.1.74-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/salisarcana-1.1.74-GTNH.jar"
+        },
+        {
+            "path": "mods/tempora-1.1.2.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7f2ab8610a3cf18c98eab87c2d99ce69722ffd385c6482710510151ad561633c",
+            "to_size": 12754193,
+            "url": "https://github.com/GTNewHorizons/Tempora/releases/download/1.1.2/tempora-1.1.2.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/tempora-1.1.2.jar"
+        },
+        {
+            "path": "mods/tempora-1.1.0.jar",
+            "from_hash": "79d161f7351a4dfdca940b3e3d901ce612d4f8a24f817373b3d7b5cb5072e93d",
+            "from_size": 12752244,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "lwjgl3ify-forgePatches.jar",
+            "from_hash": "aad561d310c09aee25553fd43ba06ecda02023efe2dd12a12de81704cf9977f7",
+            "from_size": 7907046,
+            "to_hash": "f2d6c5ea99db1dce1644548bd59ecda4eb6724a4489e20305453675ab39b597a",
+            "to_size": 7907046,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/packaging/server/lwjgl3ify-forgePatches.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.96.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "20d260186993722dd42bf1b64ac62f90dc634b10e544e02866cbf287cce95fe4",
+            "to_size": 67962043,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.96/gregtech-5.09.55.96.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/b7b26af5afee8729876b5ad7392849c7694b6be9/.minecraft/mods/gregtech-5.09.55.96.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.88.jar",
+            "from_hash": "ed840ca073e17ff0840aa74574a1e768ed74daa7709b23a12b4ed283b5ad2cb8",
+            "from_size": 67955844,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.2",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.2"
+    }
+}
