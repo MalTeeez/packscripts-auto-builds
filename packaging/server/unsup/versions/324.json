@@ -1,0 +1,61 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "a81171dfab4baea196f7266d17693bdd3296fd068715d24d0474bfccea918b70",
+            "from_size": 209,
+            "to_hash": "3c506d7c62cbf3586a63ae66e33dc18708989a038eeed6e002c5717207460c1f",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/a7fde7f2f37941b2413c4779a29ac6e38af117dd/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "534ad7b06bda880942f4cbbb0e84c0c88afae0db075ed251c0b7b702f7bed2d1",
+            "from_size": 6289,
+            "to_hash": "d2bcb505da0e12bfe2089c86fe52eed5e98a070a2e5e432a9b8e4be2b4551b50",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/a7fde7f2f37941b2413c4779a29ac6e38af117dd/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/matter-manipulator-0.2.12-GTNH.jar",
+            "from_hash": "10983eedd678f549e8f7b34991416d075b593ac17cb2cba09b4eaa629e8a4fc5",
+            "from_size": 877146,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/matter-manipulator-0.2.13-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "9b8712ad75317dd7726d1beb51774d757be3ff93c0389137bcc74a97b76275cf",
+            "to_size": 877425,
+            "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.13-GTNH/matter-manipulator-0.2.13-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/a7fde7f2f37941b2413c4779a29ac6e38af117dd/.minecraft/mods/matter-manipulator-0.2.13-GTNH.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.97.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "c80b493c108fcf0c98ea6e2ecb884892d0c670b711bc41fec43c35861285a283",
+            "to_size": 68006317,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.97/gregtech-5.09.55.97.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/a7fde7f2f37941b2413c4779a29ac6e38af117dd/.minecraft/mods/gregtech-5.09.55.97.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.96.jar",
+            "from_hash": "20d260186993722dd42bf1b64ac62f90dc634b10e544e02866cbf287cce95fe4",
+            "from_size": 67962043,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.2",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.2"
+    }
+}
