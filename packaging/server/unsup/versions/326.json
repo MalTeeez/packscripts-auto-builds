@@ -1,0 +1,76 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "5a654c45f8ee5dee2b4409453b365909d055bc2c25e6f00243781b9d0ff57167",
+            "from_size": 209,
+            "to_hash": "29e8fd0e00b67d8b1f5a246aec01f8bb9832dbb672709fd9e2c50792740d47e4",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "fcb0914f17ab5d076133e2fd6a3b9fb1f28978ba2957b3c40dc4baaacd91acde",
+            "from_size": 6289,
+            "to_hash": "5aca89bb2438e2e6d4521640e5c00943403eb65e843886d5cc3952893e729000",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.11.jar",
+            "from_hash": "46ebf3095df8410ea70a0d7d2cde3f232cec70cdeae93852b1f16ccf32a77891",
+            "from_size": 236984,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.12.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "619025dcdb5f1c6e58cb4aca721122907f616bc7361d98646b605751df1b9b93",
+            "to_size": 237174,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.12/aspectrecipeindex-1.2.12.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/aspectrecipeindex-1.2.12.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.29.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "20a8ec7770f4f3056b9f0e9992862dd5dbd4694bafe59fccc82b0a57128387cc",
+            "to_size": 8106230,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/appliedenergistics2-1.0.29.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.28.jar",
+            "from_hash": "85e170adfe38e431030152cbe6393c62c253647d172c6ee7965b485a34811395",
+            "from_size": 8106185,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gregtech-5.09.55.98.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "cdd65eee5cbc9c22d770302e9bf2d6b6dd496bc677ce5b6231fe13db19f0370b",
+            "to_size": 68012332,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.98/gregtech-5.09.55.98.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/gregtech-5.09.55.98.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.97.jar",
+            "from_hash": "c80b493c108fcf0c98ea6e2ecb884892d0c670b711bc41fec43c35861285a283",
+            "from_size": 68006317,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.2",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.2"
+    }
+}

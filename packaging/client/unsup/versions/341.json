@@ -1,0 +1,116 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": ".minecraft/config/DreamCoreMod.properties",
+            "from_hash": "5a654c45f8ee5dee2b4409453b365909d055bc2c25e6f00243781b9d0ff57167",
+            "from_size": 209,
+            "to_hash": "29e8fd0e00b67d8b1f5a246aec01f8bb9832dbb672709fd9e2c50792740d47e4",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": ".minecraft/config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "fcb0914f17ab5d076133e2fd6a3b9fb1f28978ba2957b3c40dc4baaacd91acde",
+            "from_size": 6289,
+            "to_hash": "5aca89bb2438e2e6d4521640e5c00943403eb65e843886d5cc3952893e729000",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/mainmenu/version.txt",
+            "from_hash": "c6cf17587d995ddf328f8c5914291cc8156013f56d5a65f08eb72faccf9edac9",
+            "from_size": 36,
+            "to_hash": "e08adb04999a33818ed1486f5074f249938a91873368543028fa2cc759c19179",
+            "to_size": 36,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/config/txloader/load/mainmenu/version.txt"
+        },
+        {
+            "path": ".minecraft/mods/Schematica-1.13.4-GTNH.jar",
+            "from_hash": "4baa5bef5ee25c96f6149af0bba92f93b14886254d981d253890cfa0ecf61da0",
+            "from_size": 375647,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/Schematica-1.13.5-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "9e0a969a430aedfa1cdfb17df213b8ac14869faf88399478b2d73a5f678cca57",
+            "to_size": 375271,
+            "url": "https://github.com/GTNewHorizons/Schematica/releases/download/1.13.5-GTNH/Schematica-1.13.5-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/Schematica-1.13.5-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/aspectrecipeindex-1.2.12.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "619025dcdb5f1c6e58cb4aca721122907f616bc7361d98646b605751df1b9b93",
+            "to_size": 237174,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.12/aspectrecipeindex-1.2.12.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/aspectrecipeindex-1.2.12.jar"
+        },
+        {
+            "path": ".minecraft/mods/aspectrecipeindex-1.2.11.jar",
+            "from_hash": "46ebf3095df8410ea70a0d7d2cde3f232cec70cdeae93852b1f16ccf32a77891",
+            "from_size": 236984,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/controlling-2.2.4.jar",
+            "from_hash": "1dfaed9a244f55b96b1bbd5550364b90a92fb2a3a30a227b14ef19d44dfe887e",
+            "from_size": 67827,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/controlling-2.2.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "6593638563cd64d0aeab191012b8fa989ce5cd23710153a161a19813c172f44a",
+            "to_size": 68252,
+            "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.5/controlling-2.2.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/controlling-2.2.5.jar"
+        },
+        {
+            "path": ".minecraft/mods/appliedenergistics2-1.0.28.jar",
+            "from_hash": "85e170adfe38e431030152cbe6393c62c253647d172c6ee7965b485a34811395",
+            "from_size": 8106185,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/appliedenergistics2-1.0.29.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "20a8ec7770f4f3056b9f0e9992862dd5dbd4694bafe59fccc82b0a57128387cc",
+            "to_size": 8106230,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/appliedenergistics2-1.0.29.jar"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.98.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "cdd65eee5cbc9c22d770302e9bf2d6b6dd496bc677ce5b6231fe13db19f0370b",
+            "to_size": 68012332,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.98/gregtech-5.09.55.98.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2abc4adeae169a5e8a79e5be07e5ebd6fc534944/.minecraft/mods/gregtech-5.09.55.98.jar"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.97.jar",
+            "from_hash": "c80b493c108fcf0c98ea6e2ecb884892d0c670b711bc41fec43c35861285a283",
+            "from_size": 68006317,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.2",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.2"
+    }
+}
