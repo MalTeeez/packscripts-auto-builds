@@ -861,12 +861,12 @@
         }
     },
     "ForgeMultipart": {
-        "file_path": "./.minecraft/mods/ForgeMultipart-2.0.1.jar",
+        "file_path": "./.minecraft/mods/ForgeMultipart-2.0.3.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/ForgeMultipart/releases/download/2.0.1/ForgeMultipart-2.0.1.jar",
+        "source": "https://github.com/GTNewHorizons/ForgeMultipart/releases/download/2.0.3/ForgeMultipart-2.0.3.jar",
         "notes": "",
         "wanted_by": [
             "RelocationFMP",
@@ -883,14 +883,14 @@
             "ForgeMicroblock"
         ],
         "update_state": {
-            "version": "2.0.1",
+            "version": "2.0.3",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "5fbe908abd47e91353c77afa168bea79025d6f3626d7a2139f2c44f370513325"
+            "sha256_sum": "aef187b00f2c074ff9ec1f7c11f49a3f1a82184e9233cbb659d5cb749cdca1d5"
         }
     },
     "ForgeRelocation": {
@@ -1725,12 +1725,12 @@
         }
     },
     "OpenComputers": {
-        "file_path": "./.minecraft/mods/OpenComputers-1.13.5-GTNH.jar",
+        "file_path": "./.minecraft/mods/OpenComputers-1.13.6-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.5-GTNH/OpenComputers-1.13.5-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.6-GTNH/OpenComputers-1.13.6-GTNH.jar",
         "notes": "",
         "wanted_by": [
             "openglasses",
@@ -1743,14 +1743,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.13.5-GTNH",
+            "version": "1.13.6-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "e6439c8fec63dfd009c644aca23502034b1d3d2ca5ae72b0e00f7e3b65b657b1"
+            "sha256_sum": "38031b942629a2c4e0348a8e66b55c64821156c7c1018a8782cfd9ffe1087ba7"
         }
     },
     "OpenMods": {
@@ -3020,11 +3020,11 @@
         }
     },
     "angelica": {
-        "file_path": "./.minecraft/mods/angelica-2.2.57.jar",
+        "file_path": "./.minecraft/mods/angelica-2.2.59.jar",
         "tags": [
             "SIDE.CLIENT"
         ],
-        "source": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.57/angelica-2.2.57.jar",
+        "source": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.59/angelica-2.2.59.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [
@@ -3037,14 +3037,14 @@
             "mcpatcherforge"
         ],
         "update_state": {
-            "version": "2.2.57",
+            "version": "2.2.59",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "7e878477e604aa56f4fb5511eebb1f2e5a6c8b2817cfe90d2018ed53ab269f6d"
+            "sha256_sum": "5007a19267d7843232e3d98ade6abdbbbe88d07367f98d6033b223c96277bd1f"
         }
     },
     "angermod": {
@@ -4062,12 +4062,12 @@
         }
     },
     "dreamcraft": {
-        "file_path": "./.minecraft/mods/GTNewHorizonsCoreMod-2.10.28.jar",
+        "file_path": "./.minecraft/mods/GTNewHorizonsCoreMod-2.10.30.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.28/GTNewHorizonsCoreMod-2.10.28.jar",
+        "source": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.30/GTNewHorizonsCoreMod-2.10.30.jar",
         "notes": "",
         "wanted_by": [
             "WitchingGadgets",
@@ -4082,14 +4082,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.10.28",
+            "version": "2.10.30",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "730ed3b41d9a165f24529743a4e23dc34908d7a73b9a659fdaf813eab2beb97d"
+            "sha256_sum": "55b6cf76eb24756801785786137d3db33a49fe525dffc12c19f067f3c9b0e01c"
         }
     },
     "duradisplay": {
@@ -5855,6 +5855,29 @@
             "source_type": "GITHUB",
             "file_pattern": "",
             "sha256_sum": "45baff067f9823bb18d84af1473d7c8af7a6f8f709942821ff7c3331686a07de"
+        }
+    },
+    "sparkNH": {
+        "file_path": "./.minecraft/mods/sparkNH-1.0.5.jar",
+        "tags": [
+            "SIDE.CLIENT",
+            "SIDE.SERVER"
+        ],
+        "source": "https://github.com/GTNewHorizons/sparkNH/releases/download/1.0.5/sparkNH-1.0.5.jar",
+        "notes": "",
+        "wanted_by": [],
+        "wants": [],
+        "enabled": true,
+        "other_mod_ids": [],
+        "update_state": {
+            "version": "1.0.5",
+            "disable_check": false,
+            "frequency": "EOL",
+            "last_status": "200",
+            "last_updated_at": "",
+            "source_type": "GITHUB",
+            "file_pattern": "",
+            "sha256_sum": "dfc0bf2055e9da18c301fbb120019a1fddbf9d2ba73b672c98e22e6c2055f2de"
         }
     },
     "structurecompat": {
