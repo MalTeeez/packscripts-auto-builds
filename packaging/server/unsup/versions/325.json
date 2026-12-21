@@ -1,0 +1,86 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "d2bcb505da0e12bfe2089c86fe52eed5e98a070a2e5e432a9b8e4be2b4551b50",
+            "from_size": 6289,
+            "to_hash": "fcb0914f17ab5d076133e2fd6a3b9fb1f28978ba2957b3c40dc4baaacd91acde",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/bef662c601d7ce6b1a997369ddd7e04bccc27b33/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "3c506d7c62cbf3586a63ae66e33dc18708989a038eeed6e002c5717207460c1f",
+            "from_size": 209,
+            "to_hash": "5a654c45f8ee5dee2b4409453b365909d055bc2c25e6f00243781b9d0ff57167",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/bef662c601d7ce6b1a997369ddd7e04bccc27b33/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "mods/ForgeMultipart-2.0.1.jar",
+            "from_hash": "5fbe908abd47e91353c77afa168bea79025d6f3626d7a2139f2c44f370513325",
+            "from_size": 678948,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ForgeMultipart-2.0.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "aef187b00f2c074ff9ec1f7c11f49a3f1a82184e9233cbb659d5cb749cdca1d5",
+            "to_size": 680675,
+            "url": "https://github.com/GTNewHorizons/ForgeMultipart/releases/download/2.0.3/ForgeMultipart-2.0.3.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/bef662c601d7ce6b1a997369ddd7e04bccc27b33/.minecraft/mods/ForgeMultipart-2.0.3.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.30.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "55b6cf76eb24756801785786137d3db33a49fe525dffc12c19f067f3c9b0e01c",
+            "to_size": 48451223,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.30/GTNewHorizonsCoreMod-2.10.30.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/bef662c601d7ce6b1a997369ddd7e04bccc27b33/.minecraft/mods/GTNewHorizonsCoreMod-2.10.30.jar"
+        },
+        {
+            "path": "mods/OpenComputers-1.13.5-GTNH.jar",
+            "from_hash": "e6439c8fec63dfd009c644aca23502034b1d3d2ca5ae72b0e00f7e3b65b657b1",
+            "from_size": 17095968,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.28.jar",
+            "from_hash": "730ed3b41d9a165f24529743a4e23dc34908d7a73b9a659fdaf813eab2beb97d",
+            "from_size": 48447877,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/OpenComputers-1.13.6-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "38031b942629a2c4e0348a8e66b55c64821156c7c1018a8782cfd9ffe1087ba7",
+            "to_size": 17095427,
+            "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.6-GTNH/OpenComputers-1.13.6-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/bef662c601d7ce6b1a997369ddd7e04bccc27b33/.minecraft/mods/OpenComputers-1.13.6-GTNH.jar"
+        },
+        {
+            "path": "mods/sparkNH-1.0.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "dfc0bf2055e9da18c301fbb120019a1fddbf9d2ba73b672c98e22e6c2055f2de",
+            "to_size": 5413869,
+            "url": "https://github.com/GTNewHorizons/sparkNH/releases/download/1.0.5/sparkNH-1.0.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/bef662c601d7ce6b1a997369ddd7e04bccc27b33/.minecraft/mods/sparkNH-1.0.5.jar"
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.2",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.2"
+    }
+}
