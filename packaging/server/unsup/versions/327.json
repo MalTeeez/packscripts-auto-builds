@@ -1,0 +1,181 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "29e8fd0e00b67d8b1f5a246aec01f8bb9832dbb672709fd9e2c50792740d47e4",
+            "from_size": 209,
+            "to_hash": "b8d8cbca5f39403936764fc4100c0a41fb018b700c538ce899361064bab56101",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "5aca89bb2438e2e6d4521640e5c00943403eb65e843886d5cc3952893e729000",
+            "from_size": 6289,
+            "to_hash": "137083f056769137dcc1aa75a2f3bf3ff8417615382738c0a5f41694f4b45dfe",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "config/IguanaTinkerTweaks/BlockOverride.cfg",
+            "from_hash": "84b52ceb80bf338533d897bbf989ea99c18d7a1d55003d89184eb86c3946c169",
+            "from_size": 2962,
+            "to_hash": "247f9380c2d0d725b0bb1ceef0ede04b5a17570ce1663a0dd23c2fceb038e359",
+            "to_size": 3013,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/config/IguanaTinkerTweaks/BlockOverride.cfg"
+        },
+        {
+            "path": "config/betterquesting/DefaultQuests.json.gz",
+            "from_hash": "84a5d108339890cb0f6d978eab612543d52acaf8883df9979f5ebd78287fe062",
+            "from_size": 1298957,
+            "to_hash": "9e69598bcd1853a92e59e72a2eeedcd7a8bc86baf4d2bd53aa0ce94e79b992db",
+            "to_size": 1299003,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/config/betterquesting/DefaultQuests.json.gz"
+        },
+        {
+            "path": "config/hodgepodge.cfg",
+            "from_hash": "53f021be8d92626c7f2c71919cc6996b67af2e8f2b3d3b6ee9a9814d5769e74a",
+            "from_size": 72471,
+            "to_hash": "d106eae305334978ec442c11d8f17ca3c16193e3d1fddd209a6ada237b048d5d",
+            "to_size": 72470,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/config/hodgepodge.cfg"
+        },
+        {
+            "path": "mods/akashictome-1.3.1.jar",
+            "from_hash": "5d4e14249e78a1c64e9d0ab64a73c94383ae41d5d32fe558e87bba58ec2e8575",
+            "from_size": 54265,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/akashictome-1.3.2.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "489b216b388b82a47bc6fc0fc7e0de90f39ef162d5e0df7211f2fe461bf0ad1f",
+            "to_size": 54499,
+            "url": "https://github.com/GTNewHorizons/AkashicTome/releases/download/1.3.2/akashictome-1.3.2.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/akashictome-1.3.2.jar"
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.2.12.jar",
+            "from_hash": "619025dcdb5f1c6e58cb4aca721122907f616bc7361d98646b605751df1b9b93",
+            "from_size": 237174,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/aspectrecipeindex-1.3.0.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "49233676422e772781437fef813fa6526e4638022fadcf13edd2144bc6a4ea09",
+            "to_size": 247730,
+            "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.3.0/aspectrecipeindex-1.3.0.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/aspectrecipeindex-1.3.0.jar"
+        },
+        {
+            "path": "mods/coretweaks-0.3.6.1-GTNH.jar",
+            "from_hash": "ab2321a2b89cafd0d20eb7eaa9fc72fb31070685dcd3e99d84480586cf312a67",
+            "from_size": 786976,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/coretweaks-0.3.7-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "2e3cb5437191085904da79389b057f7963e168a9617d0465af929ed932828365",
+            "to_size": 787014,
+            "url": "https://github.com/GTNewHorizons/CoreTweaks/releases/download/0.3.7-GTNH/coretweaks-0.3.7-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/coretweaks-0.3.7-GTNH.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.31.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "91abc8548430c0808cae3dfaa67d6db0b3bc3391cb47844669a479e3dc3763f1",
+            "to_size": 1375124,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.31/hodgepodge-2.8.31.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/hodgepodge-2.8.31.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.28.jar",
+            "from_hash": "db840d31c8c33290a340e4c4860a6b289f385f50265ad0444b0f03c816a87995",
+            "from_size": 1363247,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/matter-manipulator-0.2.13-GTNH.jar",
+            "from_hash": "9b8712ad75317dd7726d1beb51774d757be3ff93c0389137bcc74a97b76275cf",
+            "from_size": 877425,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/matter-manipulator-0.2.14-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7d8eacec7fc84c1780722ebc857c9b39cddafab89b1b08988f2fd3d67f303db5",
+            "to_size": 904854,
+            "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.14-GTNH/matter-manipulator-0.2.14-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/matter-manipulator-0.2.14-GTNH.jar"
+        },
+        {
+            "path": "mods/nei-recipe-panels-1.0.4.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "de26a28cd62221aa0ae49dbff19be200548994190b173ffad42c342ae7977b0d",
+            "to_size": 157690,
+            "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels/releases/download/1.0.4/nei-recipe-panels-1.0.4.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/nei-recipe-panels-1.0.4.jar"
+        },
+        {
+            "path": "mods/nei-recipe-panels-1.0.3.jar",
+            "from_hash": "2e4594495cb8f423fe4a6f926a1c7b53cc9e499ff444082093138e9beffbf918",
+            "from_size": 157678,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/visualprospecting-1.6.0.jar",
+            "from_hash": "253962a9b16040668e94c1b11644ec585555019fec369543fca0e6890f52f4b2",
+            "from_size": 250384,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/visualprospecting-1.6.1.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "a71fe8e0d1092365f4f22d2c94495676a8a09add05799a2dc73854a886cf0d06",
+            "to_size": 250839,
+            "url": "https://github.com/GTNewHorizons/VisualProspecting/releases/download/1.6.1/visualprospecting-1.6.1.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/visualprospecting-1.6.1.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.99.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "d71782f3bba7c7c8235e8bf70c2cf2cd900789e3351342fe07a1ada9f1259de4",
+            "to_size": 68012814,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.99/gregtech-5.09.55.99.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f9762a854a5fbe924cb6ca8eb875e40d183f4760/.minecraft/mods/gregtech-5.09.55.99.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.98.jar",
+            "from_hash": "cdd65eee5cbc9c22d770302e9bf2d6b6dd496bc677ce5b6231fe13db19f0370b",
+            "from_size": 68012332,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.2",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.2"
+    }
+}
