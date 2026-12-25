@@ -1,0 +1,125 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "d0264d5ea779a8cf03694a38a0598e9bc63b08546890d6c6a299d546dc60f3ba",
+            "from_size": 209,
+            "to_hash": "5582335a18b6ed73608dce982f5feda96910ea4875ea27a8227e3133020c2cb5",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "dd259ae1e0d7e501e41c4ddc97f2f23d72e65570ff5468ceff57f1eae9af9a44",
+            "from_size": 6289,
+            "to_hash": "64cc19f78c54fe0dba8e059af37a148b773f4f4bff0327dc373c31917468faae",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/Forestry-4.12.3.jar",
+            "from_hash": "08eafe6989d744d2469fd0c1945e4347e0d300e9048f0290c8de03ef504219b5",
+            "from_size": 3396868,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/OpenBlocks-1.13.6-GTNH.jar",
+            "from_hash": "32bb13253c45231100cb4f1f16bd95610354f230b848304b7e5b82a4d61af47a",
+            "from_size": 3479793,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/OpenBlocks-1.13.7-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f69a7cf298ca49d97835241dfc8005ff952aaa914a7acf9b065f6da22a62d9f6",
+            "to_size": 3480578,
+            "url": "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.13.7-GTNH/OpenBlocks-1.13.7-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/mods/OpenBlocks-1.13.7-GTNH.jar"
+        },
+        {
+            "path": "mods/Forestry-4.12.4.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "dcc09855250587b3be120ee97fe7d4717a3084dfc13660211c8b6ec558368572",
+            "to_size": 3396987,
+            "url": "https://github.com/GTNewHorizons/ForestryMC/releases/download/4.12.4/Forestry-4.12.4.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/mods/Forestry-4.12.4.jar"
+        },
+        {
+            "path": "mods/OpenComputers-1.13.8-GTNH.jar",
+            "from_hash": "cb2ce6aa2f3eaab94998326da2e8151bb1955dcc20a721732464c26ec7b00977",
+            "from_size": 17115791,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.23.jar",
+            "from_hash": "c8b3160a220127746f894f27e780a78adf871cf90f33a2751852c1165d0fdfec",
+            "from_size": 1537012,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.25.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "3c4701ed40360cdda8866cee1e4264a65003c3f818334eae81d34e481d0ffe59",
+            "to_size": 1581768,
+            "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.25/gtnhlib-0.12.25.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/mods/gtnhlib-0.12.25.jar"
+        },
+        {
+            "path": "mods/OpenComputers-1.13.9-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "97d58d8397969834d3a4c966a9af3524f2c4d341d94ddab6f63cad756cecffd5",
+            "to_size": 17195846,
+            "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.9-GTNH/OpenComputers-1.13.9-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/mods/OpenComputers-1.13.9-GTNH.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.32.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "d5ef7f5fa10e02e3ea9a564c0f5b1bfa0e2000b76963ad582b6a780d9fa6a2ef",
+            "to_size": 1377405,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.32/hodgepodge-2.8.32.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/mods/hodgepodge-2.8.32.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.31.jar",
+            "from_hash": "91abc8548430c0808cae3dfaa67d6db0b3bc3391cb47844669a479e3dc3763f1",
+            "from_size": 1375124,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gregtech-5.09.55.104.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "86c0d4b9f2745a83bc5ffc9b782a1fb7fda0015c3925db2ff0536bdab8ffb89c",
+            "to_size": 68051485,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.104/gregtech-5.09.55.104.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/8d2e87fd20f04bf9bd39696cc5d0e4fea5a20c67/.minecraft/mods/gregtech-5.09.55.104.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.103.jar",
+            "from_hash": "6389fa37b84951f9b5ba22e293cdc08ec07d982a634c5181f96395a0250c7e28",
+            "from_size": 68035360,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.3",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.3"
+    }
+}
