@@ -830,12 +830,12 @@
         }
     },
     "Forestry": {
-        "file_path": "./.minecraft/mods/Forestry-4.12.3.jar",
+        "file_path": "./.minecraft/mods/Forestry-4.12.4.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/ForestryMC/releases/download/4.12.3/Forestry-4.12.3.jar",
+        "source": "https://github.com/GTNewHorizons/ForestryMC/releases/download/4.12.4/Forestry-4.12.4.jar",
         "notes": "",
         "wanted_by": [
             "beebetteratbees",
@@ -850,14 +850,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "4.12.3",
+            "version": "4.12.4",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "08eafe6989d744d2469fd0c1945e4347e0d300e9048f0290c8de03ef504219b5"
+            "sha256_sum": "dcc09855250587b3be120ee97fe7d4717a3084dfc13660211c8b6ec558368572"
         }
     },
     "ForgeMultipart": {
@@ -1698,12 +1698,12 @@
         }
     },
     "OpenBlocks": {
-        "file_path": "./.minecraft/mods/OpenBlocks-1.13.6-GTNH.jar",
+        "file_path": "./.minecraft/mods/OpenBlocks-1.13.7-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.13.6-GTNH/OpenBlocks-1.13.6-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.13.7-GTNH/OpenBlocks-1.13.7-GTNH.jar",
         "notes": "",
         "wanted_by": [
             "gregtech"
@@ -1714,23 +1714,23 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.13.6-GTNH",
+            "version": "1.13.7-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "32bb13253c45231100cb4f1f16bd95610354f230b848304b7e5b82a4d61af47a"
+            "sha256_sum": "f69a7cf298ca49d97835241dfc8005ff952aaa914a7acf9b065f6da22a62d9f6"
         }
     },
     "OpenComputers": {
-        "file_path": "./.minecraft/mods/OpenComputers-1.13.8-GTNH.jar",
+        "file_path": "./.minecraft/mods/OpenComputers-1.13.9-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.8-GTNH/OpenComputers-1.13.8-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.9-GTNH/OpenComputers-1.13.9-GTNH.jar",
         "notes": "",
         "wanted_by": [
             "openglasses",
@@ -1743,14 +1743,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.13.8-GTNH",
+            "version": "1.13.9-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "cb2ce6aa2f3eaab94998326da2e8151bb1955dcc20a721732464c26ec7b00977"
+            "sha256_sum": "97d58d8397969834d3a4c966a9af3524f2c4d341d94ddab6f63cad756cecffd5"
         }
     },
     "OpenMods": {
@@ -3972,11 +3972,11 @@
         }
     },
     "dashboard": {
-        "file_path": "./.minecraft/mods/dashboard-1.0.37.jar",
+        "file_path": "./.minecraft/mods/dashboard-1.0.38.jar",
         "tags": [
             "SIDE.CLIENT"
         ],
-        "source": "https://github.com/GTNewHorizons/Dashboard/releases/download/1.0.37/dashboard-1.0.37.jar",
+        "source": "https://github.com/GTNewHorizons/Dashboard/releases/download/1.0.38/dashboard-1.0.38.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [
@@ -3985,14 +3985,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.0.37",
+            "version": "1.0.38",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "03db336f337d07220c5b87b9cdd3a87b51369a5dc062006e2b14d01e4b6f6668"
+            "sha256_sum": "62fc608b64c9db0863fe98511f746ab6c856993fec1586a7cb4d078c4300d57e"
         }
     },
     "defaultkeys": {
@@ -4470,12 +4470,12 @@
         }
     },
     "gregtech": {
-        "file_path": "./.minecraft/mods/gregtech-5.09.55.103.jar",
+        "file_path": "./.minecraft/mods/gregtech-5.09.55.104.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.103/gregtech-5.09.55.103.jar",
+        "source": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.104/gregtech-5.09.55.104.jar",
         "notes": "",
         "wanted_by": [
             "botanichorizons",
@@ -4545,14 +4545,14 @@
             "gtnhintergalactic"
         ],
         "update_state": {
-            "version": "5.09.55.103",
+            "version": "5.09.55.104",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "6389fa37b84951f9b5ba22e293cdc08ec07d982a634c5181f96395a0250c7e28"
+            "sha256_sum": "86c0d4b9f2745a83bc5ffc9b782a1fb7fda0015c3925db2ff0536bdab8ffb89c"
         }
     },
     "gtnhcredits": {
@@ -4601,12 +4601,12 @@
         }
     },
     "gtnhlib": {
-        "file_path": "./.minecraft/mods/gtnhlib-0.12.23.jar",
+        "file_path": "./.minecraft/mods/gtnhlib-0.12.25.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.23/gtnhlib-0.12.23.jar",
+        "source": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.25/gtnhlib-0.12.25.jar",
         "notes": "",
         "wanted_by": [
             "ae2stuff",
@@ -4673,14 +4673,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "0.12.23",
+            "version": "0.12.25",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "c8b3160a220127746f894f27e780a78adf871cf90f33a2751852c1165d0fdfec"
+            "sha256_sum": "3c4701ed40360cdda8866cee1e4264a65003c3f818334eae81d34e481d0ffe59"
         }
     },
     "gtnhtcwands": {
@@ -4761,12 +4761,12 @@
         }
     },
     "hodgepodge": {
-        "file_path": "./.minecraft/mods/hodgepodge-2.8.31.jar",
+        "file_path": "./.minecraft/mods/hodgepodge-2.8.32.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.31/hodgepodge-2.8.31.jar",
+        "source": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.32/hodgepodge-2.8.32.jar",
         "notes": "",
         "wanted_by": [
             "supernova"
@@ -4779,14 +4779,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.8.31",
+            "version": "2.8.32",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "91abc8548430c0808cae3dfaa67d6db0b3bc3391cb47844669a479e3dc3763f1"
+            "sha256_sum": "d5ef7f5fa10e02e3ea9a564c0f5b1bfa0e2000b76963ad582b6a780d9fa6a2ef"
         }
     },
     "holoinventory": {
