@@ -1,0 +1,164 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "37fdd8bc51783a1a07c097a69c79aa9b5bbeaf6c489576875ea06900c2b2afe1",
+            "from_size": 209,
+            "to_hash": "4da5837ca6d18fa51b71fbc71d2beebfb5d1c32b88b1092f35d000f6af05393c",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "381aeafe3b5c02ad0b508b86164b92a31fdef5a6e35b6d28c4a61fc3cdbbc52f",
+            "from_size": 6289,
+            "to_hash": "570a0c0473a81a7c7af99dbeea634898e2c04dfa5e41ac6c2771f8bcb3393dae",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "config/rwg2.cfg",
+            "from_hash": "a3759ac1bffd8f66b7e938b337e3f5f5e88d8bca77284c71c8f3f4c6bcd035be",
+            "from_size": 13027,
+            "to_hash": "08d38a4d4a5ff5e0c7865defdb0a4dd4ac15f89d21979847361ae3675c76d3c8",
+            "to_size": 13028,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/config/rwg2.cfg"
+        },
+        {
+            "path": "mods/Forestry-4.12.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "27bde828b9ab0f422bd006edda6c5d8dee17947ab36c6b1f7f3816ec8a58c9ad",
+            "to_size": 3397602,
+            "url": "https://github.com/GTNewHorizons/ForestryMC/releases/download/4.12.5/Forestry-4.12.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/Forestry-4.12.5.jar"
+        },
+        {
+            "path": "mods/Forestry-4.12.4.jar",
+            "from_hash": "dcc09855250587b3be120ee97fe7d4717a3084dfc13660211c8b6ec558368572",
+            "from_size": 3396987,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.8-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "1a199fee7e2df9c0824c6dc7392a2285eaed4283db013af0ef7e52f9f246343a",
+            "to_size": 19596005,
+            "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.8-GTNH/HardcoreEnderExpansion-1.14.8-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/HardcoreEnderExpansion-1.14.8-GTNH.jar"
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.7-GTNH.jar",
+            "from_hash": "6bbfd000a4c8a151b424f12de840e370ffb60c2aeb83239adefcc100812b5fef",
+            "from_size": 19627080,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.38-GTNH.jar",
+            "from_hash": "263c9d698a8c81b67b37868784260d1b15b2005644e0f03824809fb50263f3b8",
+            "from_size": 1907643,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.39-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "d0108004d53f392207b5168a01e3625f6262578cba60ec27af664c68819b0810",
+            "to_size": 1907937,
+            "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.39-GTNH/NotEnoughItems-2.9.39-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/NotEnoughItems-2.9.39-GTNH.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.34.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "6544661e630526118405fe5420ae999018c43b0dbae99c54d5825b70482618ac",
+            "to_size": 48451888,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.34/GTNewHorizonsCoreMod-2.10.34.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/GTNewHorizonsCoreMod-2.10.34.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.33.jar",
+            "from_hash": "915653d5fb5572f3e6adc5d96280cfbe9d73c49fead44011a7b69f73bed9ffca",
+            "from_size": 48451730,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.36.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "cf95961f64bbdcb084a136eff3abcd5b315114a26191e92d22d9b2cf7ae5500d",
+            "to_size": 11653064,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/appliedenergistics2-1.0.36.jar"
+        },
+        {
+            "path": "mods/etfuturum-2.7.12-GTNH.jar",
+            "from_hash": "f23b0a993570fe43deed5e9b0854809194728adbffa526d64e5174e2541de42a",
+            "from_size": 5544108,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/etfuturum-2.7.13-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e1862f5c2b85ffa7a91c534113b72b0718995bcc869d8c26ba5ded8f3d57ba2d",
+            "to_size": 5545566,
+            "url": "https://github.com/GTNewHorizons/Et-Futurum-Requiem/releases/download/2.7.13-GTNH/etfuturum-2.7.13-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/etfuturum-2.7.13-GTNH.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.35.jar",
+            "from_hash": "215afd14dde0e3cfafc2f94fe5408fd419fd0b27d8e556f7e47bbd4c7855fad8",
+            "from_size": 11653011,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.26.jar",
+            "from_hash": "b5d585d49700acb8df97132f7e6762350e498a6f92768ec741c22d8ff4d5871d",
+            "from_size": 1582064,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/gtnhlib-0.12.27.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "46d9b20a283bc0218f23d08c2f1eb0fec369635887324f67b58df70ebc5aa555",
+            "to_size": 1582935,
+            "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.27/gtnhlib-0.12.27.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/gtnhlib-0.12.27.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.111.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "bcc0b05f882a07bd7c445711709b379ac6d546a44ecaa7fe2e7e7d3e81cc02c1",
+            "to_size": 68010531,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.111/gregtech-5.09.55.111.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/648426443c7fe5dbadbb7e6cb88e84fa48145edc/.minecraft/mods/gregtech-5.09.55.111.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.109.jar",
+            "from_hash": "b7e94f5f1e65cb3ee325aa3cf7f4ec7a822a5383b054d2c6eacc563073ab7da0",
+            "from_size": 68007620,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.3",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.3"
+    }
+}
