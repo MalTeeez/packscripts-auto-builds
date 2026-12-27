@@ -778,26 +778,26 @@
         }
     },
     "FloodLights": {
-        "file_path": "./.minecraft/mods/FloodLights-1.6.0.jar",
+        "file_path": "./.minecraft/mods/FloodLights-1.6.1.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/FloodLights/releases/download/1.6.0/FloodLights-1.6.0.jar",
+        "source": "https://github.com/GTNewHorizons/FloodLights/releases/download/1.6.1/FloodLights-1.6.1.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.6.0",
+            "version": "1.6.1",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "c420bac326fafdb4d05a7779c47e86e988e4ec4bfd71f4cf2abeb580600b4b36"
+            "sha256_sum": "d1cedcc9439cdd9f07b6569e62a0be028a04e2d69406b887fc94ee2e279a6b39"
         }
     },
     "ForbiddenMagic": {
@@ -972,12 +972,12 @@
         }
     },
     "GalacticraftCore": {
-        "file_path": "./.minecraft/mods/Galacticraft-3.5.8-GTNH.jar",
+        "file_path": "./.minecraft/mods/Galacticraft-3.5.10-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/Galacticraft/releases/download/3.5.8-GTNH/Galacticraft-3.5.8-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/Galacticraft/releases/download/3.5.10-GTNH/Galacticraft-3.5.10-GTNH.jar",
         "notes": "",
         "wanted_by": [
             "GalacticraftAmunRa",
@@ -991,14 +991,14 @@
             "GalacticraftMars"
         ],
         "update_state": {
-            "version": "3.5.8-GTNH",
+            "version": "3.5.10-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "8eec3b6c982b68daae53139a437ecfe6aeb94b19f0496231f8bec1be1d2292d5"
+            "sha256_sum": "ad4daaf8e68e31c42c19f82e4108f98d83aa51068b603b98569c70d807e8c96f"
         }
     },
     "GalaxySpace": {
@@ -1548,12 +1548,12 @@
         }
     },
     "NEIAddons": {
-        "file_path": "./.minecraft/mods/NEIAddons-1.19.0.jar",
+        "file_path": "./.minecraft/mods/NEIAddons-1.19.1.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/neiaddons/releases/download/1.19.0/NEIAddons-1.19.0.jar",
+        "source": "https://github.com/GTNewHorizons/neiaddons/releases/download/1.19.1/NEIAddons-1.19.1.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [],
@@ -1569,14 +1569,14 @@
             "NEIAddons|ExNihilo"
         ],
         "update_state": {
-            "version": "1.19.0",
+            "version": "1.19.1",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "aac04031e90f4accd003b4579eaa35b44024ff678dee1f7fa76baa82dc173b78"
+            "sha256_sum": "48485b783a8af578d31209d14f656881c1833b69d92987692e761c98839d913f"
         }
     },
     "Natura": {
@@ -1801,31 +1801,6 @@
             "source_type": "GITHUB",
             "file_pattern": "",
             "sha256_sum": "add47b452a3f2b7212ad2fc2d93415161ec30ff447593abf7c1fb532497df333"
-        }
-    },
-    "PlayerAPI": {
-        "file_path": "./.minecraft/mods/PlayerAPI-1.6.0.jar",
-        "tags": [
-            "SIDE.CLIENT",
-            "SIDE.SERVER"
-        ],
-        "source": "https://github.com/makamys/PlayerAPI",
-        "notes": "",
-        "wanted_by": [
-            "gregtech"
-        ],
-        "wants": [],
-        "enabled": true,
-        "other_mod_ids": [],
-        "update_state": {
-            "version": "1.6.0",
-            "disable_check": false,
-            "frequency": "EOL",
-            "last_status": "200",
-            "last_updated_at": "",
-            "source_type": "GITHUB",
-            "file_pattern": "",
-            "sha256_sum": "0d115622c23a20abd7551d73f37d79f80f3c3fe28ec70d4c72310a43a7cac781"
         }
     },
     "ProjRed|Core": {
@@ -2082,26 +2057,26 @@
         }
     },
     "SpecialMobs": {
-        "file_path": "./.minecraft/mods/SpecialMobs-3.8.3.jar",
+        "file_path": "./.minecraft/mods/SpecialMobs-3.8.4.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/SpecialMobs/releases/download/3.8.3/SpecialMobs-3.8.3.jar",
+        "source": "https://github.com/GTNewHorizons/SpecialMobs/releases/download/3.8.4/SpecialMobs-3.8.4.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "3.8.3",
+            "version": "3.8.4",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "053ecb1ce0fde5664c62ea562221283b20a7e200c7aabc95c2d399aa6e30beca"
+            "sha256_sum": "4824a975e8d849021b7e9d7a5ad240d9004334f5c6907db23b53a149e5d918ed"
         }
     },
     "SpiceOfLife": {
@@ -2156,7 +2131,7 @@
         }
     },
     "StevesCarts": {
-        "file_path": "./.minecraft/mods/StevesCarts-2.4.0.jar",
+        "file_path": "./.minecraft/mods/StevesCarts-2.4.1.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
@@ -2170,23 +2145,23 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.4.0",
+            "version": "2.4.1",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "OTHER",
             "file_pattern": "",
-            "sha256_sum": "27f22fddfefe51ee6ee70db226d2a279f84094e4eebf23c811d45f1e6f656fdc"
+            "sha256_sum": "1c56596cd8a8c079e009069fd72bc3c8db05dc13e899176c55b48b71cfc13cd1"
         }
     },
     "StevesFactoryManager": {
-        "file_path": "./.minecraft/mods/StevesFactoryManager-1.4.1-GTNH.jar",
+        "file_path": "./.minecraft/mods/StevesFactoryManager-1.4.2-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/Steve-s-Factory-Manager/releases/download/1.4.1-GTNH/StevesFactoryManager-1.4.1-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/Steve-s-Factory-Manager/releases/download/1.4.2-GTNH/StevesFactoryManager-1.4.2-GTNH.jar",
         "notes": "",
         "wanted_by": [
             "StevesAddons"
@@ -2195,14 +2170,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.4.1-GTNH",
+            "version": "1.4.2-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "082193b712b0e8aeecf1560550756ccaec6d1674b75035e9e29357813c9b9599"
+            "sha256_sum": "5e64c59bd2d19d67a80bbe8a7795f299024d63f19f135f0cfa1a5d3a047d5796"
         }
     },
     "StorageDrawers": {
@@ -2508,12 +2483,12 @@
         }
     },
     "ThaumicExploration": {
-        "file_path": "./.minecraft/mods/Thaumic-Exploration-1.6.0-GTNH.jar",
+        "file_path": "./.minecraft/mods/Thaumic-Exploration-1.6.1-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/Thaumic_Exploration/releases/download/1.6.0-GTNH/Thaumic-Exploration-1.6.0-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/Thaumic_Exploration/releases/download/1.6.1-GTNH/Thaumic-Exploration-1.6.1-GTNH.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [
@@ -2522,14 +2497,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.6.0-GTNH",
+            "version": "1.6.1-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "bec79c651ec564fdc1b7fb18b82fee7ed5425f5f82e888ddc14e846eaa401a93"
+            "sha256_sum": "c53a952eaf6fd4eb68d4f24c269515492b2b7791cef7f40675af84fd8ae9803b"
         }
     },
     "ThaumicHorizons": {
@@ -2662,12 +2637,12 @@
         }
     },
     "TwilightForest": {
-        "file_path": "./.minecraft/mods/TwilightForest-2.8.10.jar",
+        "file_path": "./.minecraft/mods/TwilightForest-2.8.11.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/twilightforest/releases/download/2.8.10/TwilightForest-2.8.10.jar",
+        "source": "https://github.com/GTNewHorizons/twilightforest/releases/download/2.8.11/TwilightForest-2.8.11.jar",
         "notes": "",
         "wanted_by": [
             "gtnhtcwands"
@@ -2676,14 +2651,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.8.10",
+            "version": "2.8.11",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "b7c62d06bfb20f6a91199ecdc7df5229329304712bb9efa4ad8884811c1e4b29"
+            "sha256_sum": "3c1f4fc04f31b5393ff7200b6f9b302c014a00f07d7ba40c290c8bf9553ddcf0"
         }
     },
     "VillageNames": {
@@ -2842,12 +2817,12 @@
         }
     },
     "WitchingGadgets": {
-        "file_path": "./.minecraft/mods/WitchingGadgets-1.9.7-GTNH.jar",
+        "file_path": "./.minecraft/mods/WitchingGadgets-1.9.8-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/WitchingGadgets/releases/download/1.9.7-GTNH/WitchingGadgets-1.9.7-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/WitchingGadgets/releases/download/1.9.8-GTNH/WitchingGadgets-1.9.8-GTNH.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [
@@ -2858,14 +2833,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.9.7-GTNH",
+            "version": "1.9.8-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "41473d129a5836ec2530cf90569b03596ef1c765ca88b22cac15d51bfec5edd3"
+            "sha256_sum": "801f9a84a45c9fac390c4a2ef31edf842085a0e6561f3ac70d090437bdb3dce8"
         }
     },
     "YAMCore": {
@@ -2970,12 +2945,12 @@
         }
     },
     "alchgrate": {
-        "file_path": "./.minecraft/mods/alchgrate-1.4.2-GTNH.jar",
+        "file_path": "./.minecraft/mods/alchgrate-1.4.3-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/AlchemyGrate/releases/download/1.4.2-GTNH/alchgrate-1.4.2-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/AlchemyGrate/releases/download/1.4.3-GTNH/alchgrate-1.4.3-GTNH.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [
@@ -2984,14 +2959,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.4.2-GTNH",
+            "version": "1.4.3-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "c8332ba3ccdaa2feac83023fe020fd38d0434cf7153b3e1b2487d37768d89cc0"
+            "sha256_sum": "040e9c722c6b9e8d2ba8f29edf53f63fdbb325155607dc17f2fc8856225a0764"
         }
     },
     "amazingtrophies": {
@@ -3322,26 +3297,26 @@
         }
     },
     "betterbuilderswands": {
-        "file_path": "./.minecraft/mods/BetterBuildersWands-0.14.1-GTNH.jar",
+        "file_path": "./.minecraft/mods/BetterBuildersWands-0.14.2-GTNH.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/BetterBuildersWands/releases/download/0.14.1-GTNH/BetterBuildersWands-0.14.1-GTNH.jar",
+        "source": "https://github.com/GTNewHorizons/BetterBuildersWands/releases/download/0.14.2-GTNH/BetterBuildersWands-0.14.2-GTNH.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "0.14.1-GTNH",
+            "version": "0.14.2-GTNH",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "f371e3b9a9425111197b0ea4203a712725c8b64bc6969dbd1bcb5451b5212343"
+            "sha256_sum": "e8b15e7713b99f3b2a6d0756d929fa6677fe5c239d84319c534b4ecd43218a3b"
         }
     },
     "bettercrashes": {
@@ -3898,12 +3873,12 @@
         }
     },
     "cropsnh": {
-        "file_path": "./.minecraft/mods/cropsnh-2.1.3.jar",
+        "file_path": "./.minecraft/mods/cropsnh-2.1.4.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/CropsNH/releases/download/2.1.3/cropsnh-2.1.3.jar",
+        "source": "https://github.com/GTNewHorizons/CropsNH/releases/download/2.1.4/cropsnh-2.1.4.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [
@@ -3913,14 +3888,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.1.3",
+            "version": "2.1.4",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "c98804b7434ab6e58759615e52eedce73da17a6270b5f18573294cfeb48d8aad"
+            "sha256_sum": "73386a2ff36d45753e114e2ae60bece84f5a520557f70f3580bd5199a3c2f448"
         }
     },
     "custommainmenu": {
@@ -4062,12 +4037,12 @@
         }
     },
     "dreamcraft": {
-        "file_path": "./.minecraft/mods/GTNewHorizonsCoreMod-2.10.32.jar",
+        "file_path": "./.minecraft/mods/GTNewHorizonsCoreMod-2.10.33.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.32/GTNewHorizonsCoreMod-2.10.32.jar",
+        "source": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.33/GTNewHorizonsCoreMod-2.10.33.jar",
         "notes": "",
         "wanted_by": [
             "WitchingGadgets",
@@ -4082,14 +4057,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.10.32",
+            "version": "2.10.33",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "44a62049297b026feb7c162099080f8443c6071c8d5b4d3b7ab03e8aa8bdba91"
+            "sha256_sum": "915653d5fb5572f3e6adc5d96280cfbe9d73c49fead44011a7b69f73bed9ffca"
         }
     },
     "duradisplay": {
@@ -4470,12 +4445,12 @@
         }
     },
     "gregtech": {
-        "file_path": "./.minecraft/mods/gregtech-5.09.55.107.jar",
+        "file_path": "./.minecraft/mods/gregtech-5.09.55.109.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.107/gregtech-5.09.55.107.jar",
+        "source": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.109/gregtech-5.09.55.109.jar",
         "notes": "",
         "wanted_by": [
             "botanichorizons",
@@ -4545,14 +4520,14 @@
             "gtnhintergalactic"
         ],
         "update_state": {
-            "version": "5.09.55.107",
+            "version": "5.09.55.109",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "d716e6356b28f40a09c918739b6c2e503b0fcc54634d9326e9d507fab2fd2b2a"
+            "sha256_sum": "b7e94f5f1e65cb3ee325aa3cf7f4ec7a822a5383b054d2c6eacc563073ab7da0"
         }
     },
     "gtnhcredits": {
@@ -4761,12 +4736,12 @@
         }
     },
     "hodgepodge": {
-        "file_path": "./.minecraft/mods/hodgepodge-2.8.34.jar",
+        "file_path": "./.minecraft/mods/hodgepodge-2.8.36.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.34/hodgepodge-2.8.34.jar",
+        "source": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.36/hodgepodge-2.8.36.jar",
         "notes": "",
         "wanted_by": [
             "supernova"
@@ -4779,14 +4754,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.8.34",
+            "version": "2.8.36",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "c383a3825c01cd392d0447a1278ef61a988582f17b1f0d82141173c67fb186d7"
+            "sha256_sum": "5077aea0c273986c2f0ae6846dda36e047be4f4c8583dec7f9dcca05e663802e"
         }
     },
     "holoinventory": {
@@ -5760,12 +5735,12 @@
         }
     },
     "serverutilities": {
-        "file_path": "./.minecraft/mods/ServerUtilities-2.5.14.jar",
+        "file_path": "./.minecraft/mods/ServerUtilities-2.5.15.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.5.14/ServerUtilities-2.5.14.jar",
+        "source": "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.5.15/ServerUtilities-2.5.15.jar",
         "notes": "",
         "wanted_by": [
             "sharedprospecting"
@@ -5776,14 +5751,14 @@
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "2.5.14",
+            "version": "2.5.15",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "9a90b58170a26301c92650ef9fc1c2a3165fe9acb36086c8398b20df0f1255ea"
+            "sha256_sum": "22593446654cbea0ac443bdf07db0269d3faf6feddca1112967cf8f5c1beb71b"
         }
     },
     "sharewhereiam": {
@@ -5858,26 +5833,26 @@
         }
     },
     "sparkNH": {
-        "file_path": "./.minecraft/mods/sparkNH-1.0.6.jar",
+        "file_path": "./.minecraft/mods/sparkNH-1.0.7.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/sparkNH/releases/download/1.0.6/sparkNH-1.0.6.jar",
+        "source": "https://github.com/GTNewHorizons/sparkNH/releases/download/1.0.7/sparkNH-1.0.7.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.0.6",
+            "version": "1.0.7",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "b313a8cb8897b57ee889d3d27544378128f52d8e6401da2c0217fa69d4378179"
+            "sha256_sum": "23ac046164e3343237f703e82542afa2fa3f433d930fd439ad73436bd3a8e7ed"
         }
     },
     "structurecompat": {
@@ -6299,26 +6274,26 @@
         }
     },
     "vendingmachine": {
-        "file_path": "./.minecraft/mods/vendingmachine-1.0.0.jar",
+        "file_path": "./.minecraft/mods/vendingmachine-1.0.1.jar",
         "tags": [
             "SIDE.CLIENT",
             "SIDE.SERVER"
         ],
-        "source": "https://github.com/GTNewHorizons/VendingMachine/releases/download/1.0.0/vendingmachine-1.0.0.jar",
+        "source": "https://github.com/GTNewHorizons/VendingMachine/releases/download/1.0.1/vendingmachine-1.0.1.jar",
         "notes": "",
         "wanted_by": [],
         "wants": [],
         "enabled": true,
         "other_mod_ids": [],
         "update_state": {
-            "version": "1.0.0",
+            "version": "1.0.1",
             "disable_check": false,
             "frequency": "EOL",
             "last_status": "200",
             "last_updated_at": "",
             "source_type": "GITHUB",
             "file_pattern": "",
-            "sha256_sum": "c33e6c6b703ae5fa5edc2fcfa435d7b092ec3da5d88b657a94a4d5853f38dad8"
+            "sha256_sum": "faa4b4ec3ccf384fefa5c936a2417690efda25040bd21f7af58b2a131e0537c9"
         }
     },
     "visualprospecting": {
