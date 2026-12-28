@@ -1,0 +1,236 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "4da5837ca6d18fa51b71fbc71d2beebfb5d1c32b88b1092f35d000f6af05393c",
+            "from_size": 209,
+            "to_hash": "afbd6a6ecd78619f8153252d541ceec49de10d60f50757d957a21e0dd6d7545e",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "570a0c0473a81a7c7af99dbeea634898e2c04dfa5e41ac6c2771f8bcb3393dae",
+            "from_size": 6289,
+            "to_hash": "7f967a5528c3baab409d35155df87072075af4855dc7b075ade599439872c833",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/EnderIO-2.11.6.jar",
+            "from_hash": "8a992188abae293b5d307a6795a333b5571cf6d0cf120bdb47b724de58951c18",
+            "from_size": 4944012,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/Draconic-Evolution-1.6.5-GTNH.jar",
+            "from_hash": "43bf7bc23fb679ae6b01cec7514f59ba8134a3e87731d2153975a4335fe9359c",
+            "from_size": 6760687,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/EnderIO-2.11.7.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "399513e8cdb69e3abe1800c6624727a5d650f6aba4eac79a4745d329de10102a",
+            "to_size": 4945865,
+            "url": "https://github.com/GTNewHorizons/EnderIO/releases/download/2.11.7/EnderIO-2.11.7.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/EnderIO-2.11.7.jar"
+        },
+        {
+            "path": "mods/InGameInfoXML-2.10.4.jar",
+            "from_hash": "414006c1b1e0ccead07565b5a7a324931496c42f55130cf05ed8fd0ccbaa0646",
+            "from_size": 331174,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/Draconic-Evolution-1.6.6-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "17acde6f664492efa2d46935ba340cd91cbaea959e408d47c8f7d68d1c0635bf",
+            "to_size": 6761890,
+            "url": "https://github.com/GTNewHorizons/Draconic-Evolution/releases/download/1.6.6-GTNH/Draconic-Evolution-1.6.6-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/Draconic-Evolution-1.6.6-GTNH.jar"
+        },
+        {
+            "path": "mods/InGameInfoXML-2.10.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "a83ee9179b474e50f7b14dbfa8f19de55cdef58321fbc1b93f0acafacf0e4bc5",
+            "to_size": 331920,
+            "url": "https://github.com/GTNewHorizons/InGame-Info-XML/releases/download/2.10.5/InGameInfoXML-2.10.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/InGameInfoXML-2.10.5.jar"
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.39-GTNH.jar",
+            "from_hash": "d0108004d53f392207b5168a01e3625f6262578cba60ec27af664c68819b0810",
+            "from_size": 1907937,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/NotEnoughItems-2.9.42-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "466252faa7ec62c8ebfd82825cfce773d205039f358336482664d1f670036b64",
+            "to_size": 1908715,
+            "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.42-GTNH/NotEnoughItems-2.9.42-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/NotEnoughItems-2.9.42-GTNH.jar"
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.11-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "3d8803bc24496f205daf57df961ffeb7d9cf0afa07c9cae8416e790e27f70b08",
+            "to_size": 19569218,
+            "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.11-GTNH/HardcoreEnderExpansion-1.14.11-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/HardcoreEnderExpansion-1.14.11-GTNH.jar"
+        },
+        {
+            "path": "mods/bdlib-1.12.0-GTNH.jar",
+            "from_hash": "ef8a2f26e83f85da205b3cd53d36fdcd1cc4c98ed36f77756235b697b1494879",
+            "from_size": 1537671,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/HardcoreEnderExpansion-1.14.8-GTNH.jar",
+            "from_hash": "1a199fee7e2df9c0824c6dc7392a2285eaed4283db013af0ef7e52f9f246343a",
+            "from_size": 19596005,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/bogosorter-1.4.2-GTNH.jar",
+            "from_hash": "f1315295cc34b3d1fd6d52ed3c30fd00ff40b5dfcad7198275a433133e2ac5b3",
+            "from_size": 485706,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/bdlib-1.12.1-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "ae524e19195d4a25f4e6b92910ba086775fc9f4475d658eab34dab24a9ed1808",
+            "to_size": 1539857,
+            "url": "https://github.com/GTNewHorizons/bdlib/releases/download/1.12.1-GTNH/bdlib-1.12.1-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/bdlib-1.12.1-GTNH.jar"
+        },
+        {
+            "path": "mods/bogosorter-1.4.3-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f01c9f52fcc9e3db5b03a76fc0022f1dcd403bc7280ee51793703efc20bfd8da",
+            "to_size": 486048,
+            "url": "https://github.com/GTNewHorizons/InventoryBogoSorter/releases/download/1.4.3-GTNH/bogosorter-1.4.3-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/bogosorter-1.4.3-GTNH.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.36.jar",
+            "from_hash": "cf95961f64bbdcb084a136eff3abcd5b315114a26191e92d22d9b2cf7ae5500d",
+            "from_size": 11653064,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/cropsnh-2.1.4.jar",
+            "from_hash": "73386a2ff36d45753e114e2ae60bece84f5a520557f70f3580bd5199a3c2f448",
+            "from_size": 2087312,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/cropsnh-2.1.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "25fb36a660df62dcd0602771c3680b103abcb2e644402cf617702c98351592d6",
+            "to_size": 2088759,
+            "url": "https://github.com/GTNewHorizons/CropsNH/releases/download/2.1.5/cropsnh-2.1.5.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/cropsnh-2.1.5.jar"
+        },
+        {
+            "path": "mods/appliedenergistics2-1.0.37.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "117878dc603c2813c4dbe46ed05810898a33772ce45d79fd2c24c416002d8b13",
+            "to_size": 11653080,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/appliedenergistics2-1.0.37.jar"
+        },
+        {
+            "path": "mods/etfuturum-2.7.14-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "81f8bca76664548de17f533d4c27ece85eb73dcd729081c9ec95e823640a0a10",
+            "to_size": 3186144,
+            "url": "https://github.com/GTNewHorizons/Et-Futurum-Requiem/releases/download/2.7.14-GTNH/etfuturum-2.7.14-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/etfuturum-2.7.14-GTNH.jar"
+        },
+        {
+            "path": "mods/hodgepodge-2.8.36.jar",
+            "from_hash": "5077aea0c273986c2f0ae6846dda36e047be4f4c8583dec7f9dcca05e663802e",
+            "from_size": 1406639,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/etfuturum-2.7.13-GTNH.jar",
+            "from_hash": "e1862f5c2b85ffa7a91c534113b72b0718995bcc869d8c26ba5ded8f3d57ba2d",
+            "from_size": 5545566,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/hodgepodge-2.8.38.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "66afc8ad3df0ee2d6f23fc14e665a484c6f4ed65fa4258a899b1db13112bd88e",
+            "to_size": 1411332,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.38/hodgepodge-2.8.38.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/hodgepodge-2.8.38.jar"
+        },
+        {
+            "path": "mods/logisticspipes-1.6.2-GTNH.jar",
+            "from_hash": "3d8e6aafb73ac038b9d4321fe6d34c8141f01927b9a6985efc0dd5fa069b10de",
+            "from_size": 2904850,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/logisticspipes-1.6.3-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "47da4098fbc5122c74193c85f425268caa661a3c2b0cbb886ab59f5e21cd5132",
+            "to_size": 2906081,
+            "url": "https://github.com/GTNewHorizons/LogisticsPipes/releases/download/1.6.3-GTNH/logisticspipes-1.6.3-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/logisticspipes-1.6.3-GTNH.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.112.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "61ad4094b6672301ad08d91aa7bcd8d52d8f8fb77de8bf999c88ca27e69ba78b",
+            "to_size": 68010549,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.112/gregtech-5.09.55.112.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/f763ea35ff6f177e5825e25abc44107443b1e262/.minecraft/mods/gregtech-5.09.55.112.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.111.jar",
+            "from_hash": "bcc0b05f882a07bd7c445711709b379ac6d546a44ecaa7fe2e7e7d3e81cc02c1",
+            "from_size": 68010531,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.3",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.3"
+    }
+}
