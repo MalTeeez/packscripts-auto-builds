@@ -1,0 +1,283 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": ".minecraft/config/Betterloadingscreen/betterloadingscreen.cfg",
+            "from_hash": "7209c8fe82e32f09b07a12d22744b17d2a39ebbbfcee081d129fea34f539171f",
+            "from_size": 9698,
+            "to_hash": "8892d371393128eb35c714ee0f019415818cc55734d463580165022fd196cfb1",
+            "to_size": 10017,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/config/Betterloadingscreen/betterloadingscreen.cfg"
+        },
+        {
+            "path": ".minecraft/config/DreamCoreMod.properties",
+            "from_hash": "a4d0a7d2f13656e875ab337bb60575d7ec5df93e836536ca2c113dbbaab66b74",
+            "from_size": 209,
+            "to_hash": "e90590d90135f08b03a595e54b32e439574f582008343c7baa7909f8236e4721",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": ".minecraft/config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "90683c8574bbd66a0268c69fb6d639f020a7c8d91a3be63421ee8f09bbc4c03d",
+            "from_size": 6289,
+            "to_hash": "2f6c03fb352a9c4d5f1e77474fe59604e020ae5488f9886e710d843218f2f934",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": ".minecraft/config/gtnhlib-number-formatting.cfg",
+            "from_hash": "ad64ab3650ef0803a3c19e309f47afb2ae7374466fba9ef88bf094348043eb25",
+            "from_size": 2728,
+            "to_hash": "c1aa9d56abf0a62eac472f35483b51aa8a92472974ab6819c5d76b1c88fc2db2",
+            "to_size": 2727,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/config/gtnhlib-number-formatting.cfg"
+        },
+        {
+            "path": ".minecraft/config/txloader/load/mainmenu/version.txt",
+            "from_hash": "7ed80d389f03528b2db33143e164affe590db9c5ea0ebc645debdeb398c0cfbe",
+            "from_size": 36,
+            "to_hash": "5db75193ad1284c02fef0634bee1ca051356b47d043fa8d902fbfbdfbe0f8b7a",
+            "to_size": 36,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/config/txloader/load/mainmenu/version.txt"
+        },
+        {
+            "path": ".minecraft/mods/ForgeMultipart-2.1.0.jar",
+            "from_hash": "75021dccb5538aa9a97dc2586dcd86d84fb709704dbb86d3cc5a04a7bca7f827",
+            "from_size": 396193,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/ForgeMultipart-2.1.2.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f8b812aefefe528498fd0cd29a45a77e4ee04f1e984ad2f02339b0b38ad3bea5",
+            "to_size": 414216,
+            "url": "https://github.com/GTNewHorizons/ForgeMultipart/releases/download/2.1.2/ForgeMultipart-2.1.2.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/ForgeMultipart-2.1.2.jar"
+        },
+        {
+            "path": ".minecraft/mods/Thaumic-Based-1.10.2.jar",
+            "from_hash": "bcdb0abf4888009cb1c54a9176c5f6fa3dda237cc410004bb65b6c321bb5eab5",
+            "from_size": 1639658,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/Thaumic-Based-1.10.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "d92240ccd187a3284498ea26d3dfa9a5f89e83fb367e3abb841d6f128fd3bce7",
+            "to_size": 1640600,
+            "url": "https://github.com/GTNewHorizons/ThaumicBases/releases/download/1.10.3/Thaumic-Based-1.10.3.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/Thaumic-Based-1.10.3.jar"
+        },
+        {
+            "path": ".minecraft/mods/Botania-1.14.5-GTNH.jar",
+            "from_hash": "cd4b141726140438fb59cf5ba35d413ddedb26371a2f242c02cc8a68837bb94c",
+            "from_size": 16900735,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/WR-CBE-1.8.5.jar",
+            "from_hash": "bb5519a4fddd091fee0e705838ec43718caf175e748124069ea5f5f019848c7f",
+            "from_size": 342611,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/Botania-1.14.6-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "373be077e3abf89a72ad4b83b8ddf4b13fac88d4232e3a51140c599151fee2a6",
+            "to_size": 16902615,
+            "url": "https://github.com/GTNewHorizons/Botania/releases/download/1.14.6-GTNH/Botania-1.14.6-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/Botania-1.14.6-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/WR-CBE-1.8.6.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "9bdbbf30400ac5f409966e6626b09169f031fcd3594fb0e236bf0dd85c5d51e9",
+            "to_size": 345124,
+            "url": "https://github.com/GTNewHorizons/WirelessRedstone-CBE/releases/download/1.8.6/WR-CBE-1.8.6.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/WR-CBE-1.8.6.jar"
+        },
+        {
+            "path": ".minecraft/mods/Waila-1.20.5.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "3ac41580b4f105feca1a9cae4954a67204966dc8b61d080dbb66f7e12e0dcced",
+            "to_size": 559304,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/Waila-1.20.5.jar"
+        },
+        {
+            "path": ".minecraft/mods/Waila-1.20.4.jar",
+            "from_hash": "eb3b52f9f566f20f04b2d599bddae5bac6f0c3fd2bb6919126dd78229ea61e32",
+            "from_size": 559079,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/config/guidenh/DefaultGuide.zip",
+            "from_hash": "d958c21e687efa8a54d5e6335bf322bdf08b0cdba39f7f763caf1384755e00bf",
+            "from_size": 46273324,
+            "to_hash": "4cf50fb0c668b92898ded0ac7b28eea8c71b26bad22b2f54fd877db2e4e95732",
+            "to_size": 46273320,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/config/guidenh/DefaultGuide.zip"
+        },
+        {
+            "path": ".minecraft/mods/buildcraft-7.2.3.jar",
+            "from_hash": "57010f1925ea186acabf710eb78459a2422611f8ceb40559773a76cdb25708e6",
+            "from_size": 2694460,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/buildcraft-7.2.4.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "c9436a292329ed68d32e55074d07285bdcd41330b2ed37971678b3348fbd10d8",
+            "to_size": 2695468,
+            "url": "https://github.com/GTNewHorizons/BuildCraft/releases/download/7.2.4/buildcraft-7.2.4.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/buildcraft-7.2.4.jar"
+        },
+        {
+            "path": ".minecraft/mods/controlling-2.2.7.jar",
+            "from_hash": "bddbe3dd1014a9499dd2c3e5ae8d01e83810922100c23705bd10a6f5a27dc63c",
+            "from_size": 72856,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/controlling-2.2.8.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "4f58b27d84d4f373bd9628f864bfddad794418008332bf1f6cdfa3a1d5a7553b",
+            "to_size": 72869,
+            "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.8/controlling-2.2.8.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/controlling-2.2.8.jar"
+        },
+        {
+            "path": ".minecraft/mods/appliedenergistics2-1.0.40.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7a074f8e078e22f529bd7ec24f131eaa78089f21fc2cca32fba99a5d3da5f9db",
+            "to_size": 11695156,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/appliedenergistics2-1.0.40.jar"
+        },
+        {
+            "path": ".minecraft/mods/etfuturum-2.7.15-GTNH.jar",
+            "from_hash": "a86accb8e9aea5dcad95afcb5d5fff157058ed81162ae0b84e6b23ca49c0d695",
+            "from_size": 3186556,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/appliedenergistics2-1.0.39.jar",
+            "from_hash": "9301cd58ffd23617ad1380566a11f957e08e8beb2eca2f5f391df196aa702ed1",
+            "from_size": 11669619,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/etfuturum-2.7.17-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "87c6fa561541e02da55d36c0f67360460d4a341ecd2794661cc53085b24663bb",
+            "to_size": 3209877,
+            "url": "https://github.com/GTNewHorizons/Et-Futurum-Requiem/releases/download/2.7.17-GTNH/etfuturum-2.7.17-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/etfuturum-2.7.17-GTNH.jar"
+        },
+        {
+            "path": ".minecraft/mods/gtnhlib-0.12.29.jar",
+            "from_hash": "73dc1427d0dd4512536fa8e550152c196b4df7386020be1fcdc95078d81fc71e",
+            "from_size": 1603662,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/gtnhlib-0.12.31.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "aaa25b956a4325c3c098fef5af5403b6c5c8d27d45b1e570e72245e6640ad7cd",
+            "to_size": 1668719,
+            "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.31/gtnhlib-0.12.31.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/gtnhlib-0.12.31.jar"
+        },
+        {
+            "path": ".minecraft/mods/hodgepodge-2.8.41.jar",
+            "from_hash": "12234ac6c76a0d9b3c7a6863907049f4ba752c6163713db2b5db46d4780f50cd",
+            "from_size": 1428317,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/littletiles-1.7.20.jar",
+            "from_hash": "7712244d497cede44dbe0222565776192bf82af01cf8193042e89922add47cc4",
+            "from_size": 887847,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/hodgepodge-2.8.42.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "6b97b565fc06f7ba612e799b7a3e90e188f1ce4d0b3d77885f0c137709669ee0",
+            "to_size": 1433848,
+            "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.42/hodgepodge-2.8.42.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/hodgepodge-2.8.42.jar"
+        },
+        {
+            "path": ".minecraft/mods/littletiles-1.7.21.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "75a07a261ec56a4b906c80e571df67250f745c8deb7263445b2417ee261269b1",
+            "to_size": 888877,
+            "url": "https://github.com/GTNewHorizons/LittleTiles/releases/download/1.7.21/littletiles-1.7.21.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/littletiles-1.7.21.jar"
+        },
+        {
+            "path": ".minecraft/mods/thaumicinsurgence-0.4.1.jar",
+            "from_hash": "0fe98f8e0b07a1749ad518954e00b7322d4f78b36dac6ff6da79962ac7b512e8",
+            "from_size": 787289,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": ".minecraft/mods/thaumicinsurgence-0.5.0.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "e00227bd89ee8a8aea48a0b3ff9badc1dd696526c57065041d1d3339dc4fd7d2",
+            "to_size": 787297,
+            "url": "https://github.com/GTNewHorizons/ThaumicInsurgence/releases/download/0.5.0/thaumicinsurgence-0.5.0.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/thaumicinsurgence-0.5.0.jar"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.116.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "6c68f22da548939f6651345148c7968aabcb95d2eca669ab7c125d26ce1d12d2",
+            "to_size": 68029982,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.116/gregtech-5.09.55.116.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/2a4f4fe29a4b566607a8b6fa9325914edd5e5e49/.minecraft/mods/gregtech-5.09.55.116.jar"
+        },
+        {
+            "path": ".minecraft/mods/gregtech-5.09.55.115.jar",
+            "from_hash": "a95bd666714bcab7e32147f676bf870231c4bce61796c2b1272569ba35b97b1c",
+            "from_size": 68004532,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.3",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.3"
+    }
+}
