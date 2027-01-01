@@ -1,0 +1,93 @@
+{
+    "unsup_manifest": "update-1",
+    "hash_function": "SHA-2 256",
+    "changes": [
+        {
+            "path": "config/DreamCoreMod.properties",
+            "from_hash": "0f454e0e3dbd3bb4bde843581deebd1ba8af36c3e79089c2f5e49df713de3cc1",
+            "from_size": 209,
+            "to_hash": "31ce49d5da11a4b17ba2cabc6fcafa051892231a96e6ef5a5e10dad5fb521ef2",
+            "to_size": 209,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/df2c91ca2cf9c12f3d00017fc20678e27e0c914e/.minecraft/config/DreamCoreMod.properties"
+        },
+        {
+            "path": "config/GTNewHorizons/dreamcraft.cfg",
+            "from_hash": "2166ee459939594cc92754bbe01725a9d543c2e8a2ecc8a102622d6bdfc16e47",
+            "from_size": 6289,
+            "to_hash": "65ba6e2d73c44c9d8dcdfb98f86574ee422c36a1aab11fe5a9ffe3c19bee0479",
+            "to_size": 6289,
+            "url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/df2c91ca2cf9c12f3d00017fc20678e27e0c914e/.minecraft/config/GTNewHorizons/dreamcraft.cfg"
+        },
+        {
+            "path": "mods/ProjRed-4.13.7-GTNH.jar",
+            "from_hash": "1bc173092afa90e8623d4526ec217e352d84c11256f4984c5a5325e568eaef78",
+            "from_size": 10373671,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/ProjRed-4.13.8-GTNH.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "f1ee8df9e8970d25d65e52927af930f79015892d069d2cd8707c5b957f56a4ab",
+            "to_size": 10377218,
+            "url": "https://github.com/GTNewHorizons/ProjectRed/releases/download/4.13.8-GTNH/ProjRed-4.13.8-GTNH.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/df2c91ca2cf9c12f3d00017fc20678e27e0c914e/.minecraft/mods/ProjRed-4.13.8-GTNH.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.37.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "094ed3145eb11555e05cb2a34d257d943b440746b98896746210476fc6d62933",
+            "to_size": 48452070,
+            "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.37/GTNewHorizonsCoreMod-2.10.37.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/df2c91ca2cf9c12f3d00017fc20678e27e0c914e/.minecraft/mods/GTNewHorizonsCoreMod-2.10.37.jar"
+        },
+        {
+            "path": "mods/GTNewHorizonsCoreMod-2.10.35.jar",
+            "from_hash": "081907976da7f3406d689b41bf77885f88d92e8257ba5f61b899ca922ada10aa",
+            "from_size": 48452056,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/vendingmachine-1.0.2.jar",
+            "from_hash": "223d159cec82f611d8d5fabe6956a38d2c3414a208b08326fd920c8ac378992b",
+            "from_size": 2488963,
+            "to_hash": null,
+            "to_size": 0
+        },
+        {
+            "path": "mods/vendingmachine-1.0.3.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "7349ed1fae1dee51131b59ff876c12f664ff524b912bb273b5cdb0af80d74eaa",
+            "to_size": 2487573,
+            "url": "https://github.com/GTNewHorizons/VendingMachine/releases/download/1.0.3/vendingmachine-1.0.3.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/df2c91ca2cf9c12f3d00017fc20678e27e0c914e/.minecraft/mods/vendingmachine-1.0.3.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.121.jar",
+            "from_hash": null,
+            "from_size": 0,
+            "to_hash": "402537a25f51d1febad5511cf437d314a3563deeb5fec649d5881b498b2dffb5",
+            "to_size": 68057093,
+            "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.121/gregtech-5.09.55.121.jar",
+            "mirror_url": "https://raw.githubusercontent.com/malteeez/packscripts-auto-builds/df2c91ca2cf9c12f3d00017fc20678e27e0c914e/.minecraft/mods/gregtech-5.09.55.121.jar"
+        },
+        {
+            "path": "mods/gregtech-5.09.55.120.jar",
+            "from_hash": "9ad0bfb904ea489639a36067eac8151d875736dca09c5e95e8f3d99a5a3eef71",
+            "from_size": 68056372,
+            "to_hash": null,
+            "to_size": 0
+        }
+    ],
+    "component_versions": {
+        "org.lwjgl3": "3.4.3",
+        "net.minecraft": "1.7.10",
+        "me.eigenraven.lwjgl3ify.forgepatches": "3.1.3",
+        "net.minecraftforge": "10.13.4.1614",
+        "me.eigenraven.lwjgl3ify.launchargs": "3.1.3"
+    }
+}
